@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="叙光内容变现地图。比较小说推文、短剧推广、B 端服务与版权发行的投入、结算和风险，查阅全球平台与 GitHub 创作工具。">
+  <title>叙光 · 小说推文与短剧推广变现地图</title>
+  <link rel="preload" href="cover.webp" as="image">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="icons.js"></script>
+  <script defer src="library.js"></script>
+  <script defer src="resources.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#methods">跳转到变现方式</a>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="#overview"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>叙光</a>
+    <nav aria-label="主导航" id="menu">
+      <a href="#overview" aria-current="location">行业总览</a>
+      <a href="#methods">变现方式</a>
+      <a href="#paths">入门路径</a>
+      <a href="#platforms">全球平台</a>
+      <a href="#tools">开源工具</a>
+      <a href="#risks">风险合规</a>
+    </nav>
+    <div class="actions">
+      <button aria-label="搜索全站" title="搜索全站" data-act="search" data-icon="Search"></button>
+      <button aria-label="我的收藏" title="我的收藏" data-act="saved" data-icon="Bookmark" id="saved"></button>
+      <span></span>
+      <a aria-label="GitHub 源码" title="GitHub 源码" href="https://github.com/wulinjun007/income-opportunity-atlas/tree/main/story-atlas" target="_blank" rel="noopener" data-icon="Github"></a>
+      <button aria-label="导航菜单" title="导航菜单" aria-controls="menu" aria-expanded="false" id="burger" data-icon="Menu"></button>
+    </div>
+  </div>
+</header>
+<main>
+  <div id="overview">
+    <section class="hero">
+      <img src="cover.webp" fetchpriority="high" alt="敞开的小说书页间延伸出一卷金色胶片，映出山河与古装短剧人物。AI 生成插图">
+      <div class="wrap">
+        <div class="eyebrow"><i></i>2026 年度指南</div>
+        <h1>小说推文 <small>×</small> 短剧推广<br><strong>变现地图</strong></h1>
+        <p>从个人创作到 IP 发行，拆解 <span id="total"></span> 种变现方式，<br class="small">看清投入、回报机制与风险。</p>
+        <div class="buttons">
+          <a href="#methods" class="primary">探索变现方式 <i data-icon="ArrowRight"></i></a>
+          <a href="#paths" class="secondary"><i data-icon="Route"></i>新手入门路径</a>
+        </div>
+      </div>
+    </section>
+    <section class="chain">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>产业链全景</h2>
+          <button class="more" data-act="chain">查看完整流程 <i data-icon="ChevronRight"></i></button>
+        </div>
+        <ol id="stages"></ol>
+      </div>
+    </section>
+  </div>
+  <section class="wrap block" id="methods">
+    <div class="section-head"><h2>变现方式 <small id="amount" aria-live="polite"></small></h2>
+      <button class="more" data-act="scale"><i data-icon="Info"></i>评估标准</button>
+    </div>
+    <div class="options">
+      <div id="categories" role="group" aria-label="选择分类"></div>
+      <label class="sort"><i data-icon="ListFilter"></i><select aria-label="排序" id="sort">
+        <option value="default">综合排序</option><option value="cost">成本从低到高</option><option value="difficulty">难度从低到高</option><option value="ceiling">天花板优先</option>
+      </select><i data-icon="ChevronDown"></i></label>
+    </div>
+    <div class="filters"><div id="filters" role="group" aria-label="条件交集"></div><button data-act="reset" id="reset">重置</button></div>
+    <div class="listhead"><span>变现方式</span><span>收入模式</span><span>启动成本</span><span>难度</span><span>天花板</span></div>
+    <div id="results"></div><div class="pagination" id="pagination"></div>
+  </section>
+  <section class="band" id="paths"><div class="block wrap">
+    <div class="section-head"><h2>普通人优先路径</h2></div>
+    <div class="paths" id="route-list"></div>
+  </div></section>
+  <section class="wrap block" id="platforms">
+    <div class="section-head"><h2>全球平台</h2><div id="regions" role="group" aria-label="平台地区"></div></div>
+    <p class="note">任务、佣金及地区资格随账号和时间变化。推广前请在平台内核对授权、有效期和结算条件。</p>
+    <div id="platform-list"></div>
+  </section>
+  <section class="band" id="tools"><div class="block wrap">
+    <div class="section-head"><h2>GitHub 开源工具</h2>
+      <button class="more" data-act="ranking">查看检索榜单 <i data-icon="ChevronRight"></i></button></div>
+    <p class="note">按创作环节选用。使用前请核对项目许可、模型商用条款和接口费用。</p>
+    <div class="tool-list" id="tool-list"></div>
+  </div></section>
+  <section class="wrap block" id="risks">
+    <div class="section-head"><h2>风险与合规红线</h2><button class="more" id="expand">全部展开 <i data-icon="ChevronDown"></i></button></div>
+    <div id="rules"></div>
+  </section>
+</main>
+<footer><div class="wrap">
+  <span>叙光 · 资料整理于 2026.12.13</span>
+  <span>插图由 AI 生成 · 评级仅供比较，收益存在不确定性</span>
+  <a href="#overview">回到顶部 <i data-icon="ArrowUp"></i></a>
+</div></footer>
+<dialog id="overlay" aria-labelledby="dialog-title">
+  <button data-act="close" aria-label="关闭" title="关闭" class="close" data-icon="X"></button>
+  <div id="panel"></div>
+</dialog>
+<noscript>请在浏览器启用 JavaScript 以显示方法和平台。</noscript>
+</body>
+</html>
