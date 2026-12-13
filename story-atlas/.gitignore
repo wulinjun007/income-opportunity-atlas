@@ -1,0 +1,6 @@
+__pycache__/
+trial-records/
+*.sqlite
+*.sqlite-*
+.env
+.DS_Store

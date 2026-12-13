@@ -1,0 +1,377 @@
+{
+  "sample": "第三格 · 原创文本",
+  "scope": "脚本级实验，不能代表客户端速度。模型输出未经人改。不含第三方原始提示词。",
+  "runs": [
+    {
+      "id": "18f4c237885aa001ced3884457a995ebc11d139d812fc950045e4d08e7d75930",
+      "step": "baseline",
+      "model": "qwen3:4b",
+      "route": "local",
+      "event": "start"
+    },
+    {
+      "id": "18f4c237885aa001ced3884457a995ebc11d139d812fc950045e4d08e7d75930",
+      "step": "baseline",
+      "model": "qwen3:4b",
+      "route": "local",
+      "seconds": 4.018,
+      "usage": [
+        160,
+        130
+      ],
+      "output": {
+        "镜一": "闭馆前的林澈，侧影，手扶冰凉的玻璃门，背景是空荡的博物馆展厅",
+        "镜二": "特写：黄铜钥匙在掌心，蓝线在钥匙孔处若隐若现，钥匙微微晃动",
+        "镜三": "中景：失物柜第三格锁孔泛着冷光，柜门紧闭，门把手无任何痕迹",
+        "镜四": "俯拍：玻璃柜内纸条被微风轻晃，字迹模糊，隐约可见'明天'二字"
+      },
+      "sha256": "a16bc54d630dbeaae2d0ab48fd57e4d01e0c16776d77058d1106c10988ae9d3b",
+      "event": "complete"
+    },
+    {
+      "id": "18d83390dd7891b7a84e0a99f981f5e0bcd3a1231b383e2680c8e4f94c5868b7",
+      "step": "toon-writer",
+      "model": "qwen3:4b",
+      "route": "local",
+      "event": "start"
+    },
+    {
+      "id": "18d83390dd7891b7a84e0a99f981f5e0bcd3a1231b383e2680c8e4f94c5868b7",
+      "step": "toon-writer",
+      "model": "qwen3:4b",
+      "route": "local",
+      "seconds": 1.98,
+      "usage": [
+        475,
+        58
+      ],
+      "output": {
+        "镜一": "闭馆前的林澈",
+        "镜二": "捡到蓝线黄铜钥匙",
+        "镜三": "第三格已锁",
+        "镜四": "隔玻璃看到写着明天才会说的话的纸条"
+      },
+      "sha256": "35151bf2f1d3b57e8c1c44bc35adc0a83f4b3980efd81e17523c12cf1ed3fe0b",
+      "event": "complete"
+    },
+    {
+      "id": "59b03e72e877ef2087041ee22a792c52d096dc608274ed1d42c3e423ed70815c",
+      "step": "toon-reviewer",
+      "model": "qwen3:4b",
+      "route": "local",
+      "event": "start"
+    },
+    {
+      "id": "59b03e72e877ef2087041ee22a792c52d096dc608274ed1d42c3e423ed70815c",
+      "step": "toon-reviewer",
+      "model": "qwen3:4b",
+      "route": "local",
+      "seconds": 3.053,
+      "usage": [
+        250,
+        83
+      ],
+      "output": {
+        "结论": "无问题",
+        "证据": "导演提供的分镜草稿中，四镜顺序合理，动作描述清晰，时长自洽，关键剧情无遗漏。林澈捡到钥匙、失物柜第三格锁上、隔玻璃看到纸条的逻辑连贯，符合闭馆前场景设定。",
+        "最小修改": "无需修改"
+      },
+      "sha256": "bf678939741bbaa4e2feb2bee9ea1ccc3e6da146e20bf5dab9572cebad4a3bf8",
+      "event": "complete"
+    },
+    {
+      "id": "585292b87995ec312e40de129d10e6c9fd01e97d49506b8205aff416d0ef5e4f",
+      "step": "claw-writer",
+      "model": "qwen3:4b",
+      "route": "local",
+      "event": "start"
+    },
+    {
+      "id": "585292b87995ec312e40de129d10e6c9fd01e97d49506b8205aff416d0ef5e4f",
+      "step": "claw-writer",
+      "model": "qwen3:4b",
+      "route": "local",
+      "seconds": 2.913,
+      "usage": [
+        175,
+        59
+      ],
+      "output": {
+        "镜一": "闭馆前的林澈",
+        "镜二": "捡到蓝线黄铜钥匙",
+        "镜三": "第三格已锁",
+        "镜四": "隔玻璃看到写着明天才会说的话的纸:条"
+      },
+      "sha256": "fd502959752c02bbb548b32b73fe220bfc565f47d9e999877c8f75d822bbc88e",
+      "event": "complete"
+    },
+    {
+      "id": "0f3980af33b84ebb4531865c489aaa7daef829ecfdc34e9b404b9113a020fd8b",
+      "step": "claw-reviewer",
+      "model": "qwen3:4b",
+      "route": "local",
+      "event": "start"
+    },
+    {
+      "id": "0f3980af33b84ebb4531865c489aaa7daef829ecfdc34e9b404b9113a020fd8b",
+      "step": "claw-reviewer",
+      "model": "qwen3:4b",
+      "route": "local",
+      "seconds": 3.413,
+      "usage": [
+        405,
+        74
+      ],
+      "output": {
+        "结论": "staging_unclear",
+        "证据": "镜四描述不清晰，纸条内容与时间逻辑矛盾（明天才会说的话）",
+        "最小修改": "删除镜四，改成隔玻璃看到已锁的失物柜第三格纸条，保留镜三，不要修改镜一和镜二"
+      },
+      "sha256": "d44b03008092bed1f9557352bcbba8dd34925023013235c80349bf82eb9d6bb1",
+      "event": "complete"
+    },
+    {
+      "id": "c0a4cb2bb87cac679bf1b2fbe2c8696ca4524d0284c5d7925b2ed956e1d21d3f",
+      "step": "skills-writer",
+      "model": "qwen3:4b",
+      "route": "local",
+      "event": "start"
+    },
+    {
+      "id": "c0a4cb2bb87cac679bf1b2fbe2c8696ca4524d0284c5d7925b2ed956e1d21d3f",
+      "step": "skills-writer",
+      "model": "qwen3:4b",
+      "route": "local",
+      "seconds": 2.048,
+      "usage": [
+        793,
+        58
+      ],
+      "output": {
+        "镜一": "闭馆前的林澈",
+        "镜二": "捡到蓝线黄铜钥匙",
+        "镜三": "第三格已锁",
+        "镜四": "隔玻璃看到写着明天才会说的话的纸条"
+      },
+      "sha256": "35151bf2f1d3b57e8c1c44bc35adc0a83f4b3980efd81e17523c12cf1ed3fe0b",
+      "event": "complete"
+    },
+    {
+      "id": "bddcd79e08a13f5740a2b45721907b7aa4b69ecc7a7742eb5f126eb7e8711f14",
+      "step": "skills-reviewer",
+      "model": "qwen3:4b",
+      "route": "local",
+      "event": "start"
+    },
+    {
+      "id": "bddcd79e08a13f5740a2b45721907b7aa4b69ecc7a7742eb5f126eb7e8711f14",
+      "step": "skills-reviewer",
+      "model": "qwen3:4b",
+      "route": "local",
+      "seconds": 1.714,
+      "usage": [
+        546,
+        46
+      ],
+      "output": {
+        "结论": "短剧审查通过",
+        "证据": "镜一至镜四逻辑连贯，无跨场/跨镜连戏问题",
+        "最小修改": "无需修改"
+      },
+      "sha256": "31b80df17388f55e9803cd09a6fe743f6e3dd6cc1edea3715005442aca652f54",
+      "event": "complete"
+    },
+    {
+      "id": "7006253b09056c1007110d396910971eb7bcbeedfca0cace557075c9add498ff",
+      "step": "writer",
+      "model": "qwen3:4b",
+      "route": "local",
+      "event": "start"
+    },
+    {
+      "id": "7006253b09056c1007110d396910971eb7bcbeedfca0cace557075c9add498ff",
+      "step": "writer",
+      "model": "qwen3:4b",
+      "route": "local",
+      "seconds": 4.885,
+      "usage": [
+        166,
+        153
+      ],
+      "output": {
+        "镜一": "闭馆前，林澈在空荡的博物馆走廊，手扶冰凉的铜制栏杆，目光扫过散落的展品",
+        "镜二": "林澈弯腰拾起一把缀着细蓝线的黄铜钥匙，指尖轻触钥匙表面，发出细微的金属碰撞声",
+        "镜三": "林:失物柜第三格的锁孔泛着微光，金属门微微开启一缝，门把手静止在锁闭状态",
+        "镜四": "林澈隔着玻璃窗，手指轻抚纸条边缘，纸条上'明天才会说的话'的字迹在夕阳下泛着淡蓝光晕"
+      },
+      "sha256": "770ead977d8cc4b7e25b18b9e34dc57b7617c1eecbf8b3d996e63a134c22eed2",
+      "event": "complete"
+    },
+    {
+      "id": "6fdabef991b1fbb104480d8c2db12aa1ea69e8a990cf0f3808320e6075aae570",
+      "step": "reviewer",
+      "model": "qwen3:4b",
+      "route": "local",
+      "event": "start"
+    },
+    {
+      "id": "6fdabef991b1fbb104480d8c2db12aa1ea69e8a990cf0f3808320e6075aae570",
+      "step": "reviewer",
+      "model": "qwen3:4b",
+      "route": "local",
+      "seconds": 0.965,
+      "usage": [
+        251,
+        20
+      ],
+      "output": {
+        "结论": "无",
+        "证据": "无",
+        "最小修改": "无"
+      },
+      "sha256": "0bd1f13222f961da35e9f8feadc93d762ff04d03f9dfa2bd49ddd1e765a1f558",
+      "event": "complete"
+    },
+    {
+      "id": "9a6a57ae2d179d813db71934f0d42d62525b28da1a15e6ffb8681ced80381bfe",
+      "step": "writer-fix",
+      "model": "qwen3:4b",
+      "route": "local",
+      "event": "start"
+    },
+    {
+      "id": "9a6a57ae2d179d813db71934f0d42d62525b28da1a15e6ffb8681ced80381bfe",
+      "step": "writer-fix",
+      "model": "qwen3:4b",
+      "route": "local",
+      "seconds": 1.311,
+      "usage": [
+        243,
+        33
+      ],
+      "output": {
+        "镜四": "隔着玻璃，纸条上'明天才会说的话'的字迹在夕阳下泛着淡蓝光晕"
+      },
+      "sha256": "12f45665457eaa12774a8612c85c51f35b74f6d3b8b21da6f7d82cea21293b44",
+      "event": "complete"
+    },
+    {
+      "id": "7006253b09056c1007110d396910971eb7bcbeedfca0cace557075c9add498ff",
+      "step": "writer",
+      "model": "qwen3:4b",
+      "route": "local",
+      "event": "reuse"
+    },
+    {
+      "id": "6fdabef991b1fbb104480d8c2db12aa1ea69e8a990cf0f3808320e6075aae570",
+      "step": "reviewer",
+      "model": "qwen3:4b",
+      "route": "local",
+      "event": "reuse"
+    },
+    {
+      "id": "9a6a57ae2d179d813db71934f0d42d62525b28da1a15e6ffb8681ced80381bfe",
+      "step": "writer-fix",
+      "model": "qwen3:4b",
+      "route": "local",
+      "event": "reuse"
+    },
+    {
+      "id": "61a6b6c15d29bf994bc7afd0dc429705fe1efeca211759217333175890f585d9",
+      "step": "timeout-test",
+      "model": "qwen3:4b",
+      "route": "local",
+      "event": "start"
+    },
+    {
+      "id": "61a6b6c15d29bf994bc7afd0dc429705fe1efeca211759217333175890f585d9",
+      "step": "timeout-test",
+      "model": "qwen3:4b",
+      "route": "local",
+      "event": "uncertain",
+      "reason": "TimeoutError",
+      "seconds": 0.007
+    },
+    {
+      "id": "61a6b6c15d29bf994bc7afd0dc429705fe1efeca211759217333175890f585d9",
+      "step": "timeout-test",
+      "model": "qwen3:4b",
+      "route": "local",
+      "event": "blocked"
+    }
+  ],
+  "duration": [
+    {
+      "counts": {
+        "action_paragraphs": 4,
+        "dialogue_characters": 0,
+        "dialogue_lines": 0,
+        "production_tag_lines": 0,
+        "voiced_characters": 0,
+        "voiced_words": 0,
+        "voiceover_characters": 0
+      },
+      "delta_ratio": 0,
+      "delta_seconds": 0,
+      "note": "informational only: the suite sets no tolerance band, because the right spread depends on the project's own scenes",
+      "rates": {
+        "declared": true,
+        "on_screen_text_characters_per_second": null,
+        "seconds_per_action_paragraph": 5,
+        "spoken_characters_per_second": 4,
+        "spoken_words_per_second": null
+      },
+      "seconds": 20,
+      "speech_seconds": 0,
+      "speech_share": 0,
+      "target_seconds": 20
+    },
+    {
+      "counts": {
+        "action_paragraphs": 5,
+        "dialogue_characters": 0,
+        "dialogue_lines": 0,
+        "production_tag_lines": 0,
+        "voiced_characters": 0,
+        "voiced_words": 0,
+        "voiceover_characters": 0
+      },
+      "delta_ratio": 0.25,
+      "delta_seconds": 5,
+      "note": "informational only: the suite sets no tolerance band, because the right spread depends on the project's own scenes",
+      "rates": {
+        "declared": true,
+        "on_screen_text_characters_per_second": null,
+        "seconds_per_action_paragraph": 5,
+        "spoken_characters_per_second": 4,
+        "spoken_words_per_second": null
+      },
+      "seconds": 25,
+      "speech_seconds": 0,
+      "speech_share": 0,
+      "target_seconds": 20
+    }
+  ],
+  "labels": {
+    "正常": {
+      "row_count": 1,
+      "valid": true,
+      "warning_count": 0,
+      "low_quality_count": 0,
+      "warnings": []
+    },
+    "空指令": {
+      "row_count": 1,
+      "valid": false,
+      "warning_count": 0,
+      "low_quality_count": 0,
+      "warnings": [],
+      "error_count": 1,
+      "errors": [
+        "line 1: revise rows must have non-empty edit_instruction"
+      ]
+    }
+  },
+  "remote": "无真实请求，仅用独立本地模拟测试协议。",
+  "edits": "最终展示四镜由编辑另行编排，未将实际模型输出当作成片。"
+}

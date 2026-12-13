@@ -95,7 +95,7 @@ function showChain(focus){
 }
 function showRoute(id){
   const [name,topic,tag,steps,metric,method]=paths[id];
-  show("route",name,'<div class="art art'+id+'"></div><h3>'+topic+'</h3><ol>'+steps.map(step=>'<li>'+step+'</li>').join("")+'</ol><h3>复盘指标</h3><p>'+metric+'</p><button class="more" data-open="'+method+'">了解'+methods[method].name+icon("ChevronRight")+'</button>');
+  show("route",name,'<div class="art art'+id+'"></div><h3>'+topic+'</h3><ol>'+steps.map(step=>'<li>'+step+'</li>').join("")+'</ol><h3>复盘指标</h3><p>'+metric+'</p><button class="more" data-open="'+method+'">了解'+methods[method].name+icon("ChevronRight")+'</button><a class="more" href="lab.html#cost">估算试单成本 →</a>');
 }
 function showScale(){
   show("scale","评估标准",'<p>评级是编辑根据资源需求做的相对判断，适用于比较不同工作方式。个人收益还受授权条件、内容质量和流量影响。</p><h3>启动成本</h3><p>低指已有手机或电脑即可试做。中指另需软件、素材或小型设备。中高指持续的模型消耗、制作或协作支出。高指需要版权、团队或投放预算。均未折算个人工时。</p><h3>难度与天花板</h3><p>难度从入门到专业共五级，综合技术、合规和协作要求。天花板按可复制性、客户规模和版权复用空间分五级，高天花板指四级及以上。高评级也可能伴随更大亏损。</p><h3>收入怎么算</h3><p>CPA 按有效行动数乘单价。CPS 按符合条件的销售净额乘分成比例。广告分成按可分配广告收入计算，CPM 则以每千次有效展示计价。服务费按合同验收，发行分成还要核对回款顺序。</p><h3>其他条件</h3><p>个人可做指核心工作可独立交付。AI 可辅助指可用于改写、分镜、制作或分析。适合新手指有小规模验证路径。综合排序优先展示不同类别的代表方式。</p>');
@@ -127,6 +127,8 @@ function search(){
       ...methods.filter(x=>has(x.name,x.model,x.play,x.people,x.risk,categories[x.group])).map(x=>choice(x.name,x.model,'data-open="'+x.id+'"')),
       ...platforms.filter(p=>has(...p.slice(0,5))).map(displayPlatform),
       ...tools.filter(t=>has(...t)).map(toolCard),
+      ...projects.filter(t=>has(t.name,t.role,t.mode)&&!tools.some(x=>x[1].toLowerCase()===t.id.toLowerCase())).map(t=>'<a class="choice" href="lab.html#p-'+t.id+'"><span>'+t.id+'<small>'+t.role+'</small></span>→</a>'),
+      ...["分镜工作台","试单成本","工作流对比"].flatMap((title,i)=>has(title)?['<a class="choice" href="lab.html'+["","#cost","#catalog"][i]+'">'+title+' →</a>']:[]),
       ...rules.flatMap(([n,p],i)=>has(n,p)?[choice(n,"风险与合规",'data-rule="'+i+'"')]:[]),
       ...paths.flatMap(([n,t,k,steps],i)=>has(n,t,k,steps)?[choice(n,"入门路径",'data-route="'+i+'"')]:[]),
       ...stages.flatMap(([ico,n,s,t],i)=>has(n,s,t)?[choice(n,"产业链",'data-stage="'+i+'"')]:[])
@@ -195,7 +197,7 @@ document.addEventListener("keydown",e=>{
 function expanded(){return all("details").every(el=>el.open);}
 all("details").forEach(el=>el.ontoggle=()=>{$("#expand").innerHTML=expanded()?"全部收起"+icon("ChevronUp"):"全部展开"+icon("ChevronDown");});
 $("#expand").onclick=()=>{const next=!expanded();all("details").forEach(el=>el.open=next);};
-const anchors=all("nav a");
+const anchors=all('nav a[href^="#"]');
 function track(){
   const current=window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-3?anchors.at(-1):
     anchors.filter(a=>$(a.hash).getBoundingClientRect().top<130).at(-1);

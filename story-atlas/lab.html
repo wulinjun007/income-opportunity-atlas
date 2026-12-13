@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080809">
+<title>分镜工作台 · 叙光</title>
+<meta name="description" content="跟着《第三格》拆出一组四镜分镜。演练审批、超时、退回和试单核算，查看 20 个 GitHub 工作流的证据。">
+<link rel="preload" as="image" href="key.webp">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="lab.css">
+<script defer src="evidence.js"></script><script defer src="lab.js"></script>
+</head>
+<body>
+<a class="skip" href="#story">跳到分镜</a>
+<header><div class="top wrap">
+<a class="brand" href="index.html"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>叙光</a>
+<div class="labnav"><a href="#story">分镜</a><a href="#run">流程演练</a><a href="#cost">算成本</a><a href="#catalog">工作流榜单</a></div>
+<a href="index.html#methods" class="back">变现地图 ↗</a>
+</div></header>
+<main>
+<section class="wrap" id="story">
+<div class="intro">
+<div><div class="eyebrow"><i></i>分镜工作台</div><h1>第三格</h1><p id="source">闭馆前，林澈捡到一把缀着蓝线的黄铜钥匙。失物柜第三格已经锁上。隔着玻璃，里面的纸条写着她明天才会说的话。</p>
+<div class="byline">20 秒静帧预演 · AI 生成插图 · 原创音效</div>
+<div class="buttons"><button id="play" class="primary"><span aria-hidden="true">▶</span> 播放短片</button><button class="secondary export">导出分镜表</button></div></div>
+<div class="monitor"><div id="still" role="img"></div><div class="timecode"><span id="frame"></span><span>00:20</span></div>
+<video controls playsinline preload="none" hidden aria-label="第三格，二十秒静帧预演" src="key.mp4"></video>
+</div>
+</div>
+<div class="strip" role="group" aria-label="选择镜头"></div>
+<div id="direction" aria-live="polite"></div>
+<div class="links media"><a href="#run">试着退回一个镜头 ↓</a><a href="key.mp4" download>下载短片</a><a href="key.vtt" download>中文字幕</a></div>
+</section>
+<section class="band" id="run"><div class="wrap block">
+<div class="section-head"><h2>从初稿到交付</h2><button class="more" id="restart">重新演练 ↺</button></div>
+<p class="note">如果第四镜写错了，前三镜还要重做吗？选一种情况试试看。演练不调用模型，进度仅存当前浏览器。</p>
+<div class="segments" role="group" aria-label="切换演练路径"><button data-route="0">正常执行</button><button data-route="1">模型超时</button><button data-route="2">人工退回</button></div>
+<ol id="steps"></ol>
+<div id="revision" hidden>
+<div class="compare"><div class="shot" style="background-position:100% 100%"></div><div><small>退回前　镜 04</small><p>她看见纸条上的<del>“明天”二字</del>。</p><small>修改后　镜 04</small><p>纸上写着她<ins>明天才会说的话</ins>。</p></div></div>
+<div class="reuse"><span>01　沿用</span><span>02　沿用</span><span>03　沿用</span><span>04　改写</span></div>
+</div>
+<div class="console">
+<div aria-live="polite"><span class="eyebrow" id="state"></span><h3 id="task"></h3><p id="hint"></p></div>
+<button class="primary" id="next"></button>
+</div>
+<div id="events"></div>
+<div class="report">
+<h3>模型漏掉了什么</h3><p class="note">本地 qwen3:4b 的第二轮单样本测试。每条用同一段原文，秒数为生成与审阅请求耗时之和。推理有冷热差异，不能据此比较整套产品速度。</p>
+<div class="trials">
+<div><b>单模型基线</b><em>4.018 秒</em><p>凭空添加了纸上可读的“明天”二字。应把信息放在字幕里。</p></div>
+<div><b>Toonflow 角色</b><em>5.033 秒</em><p>故事顺序正确，审稿人却放过了缺少景别的四行提纲。</p></div>
+<div><b>DramaClaw 规则</b><em>6.326 秒</em><p>将预言当成逻辑错误，建议删掉悬念。退回标签校验能拦截空指令。</p></div>
+<div><b>drama-skills 规则</b><em>3.762 秒</em><p>提纲未写机位。估时脚本按每段五秒算出 20 秒，增加一段变成 25 秒。</p></div></div>
+<p class="note">三项均为组件或规则试跑，完整客户端和真实远程服务未验证。样题画面由编辑另行设计。馆舍风格、服装和镜头语言属于创意补充。</p>
+<div class="links"><a href="trial.py" download>下载本地试跑脚本 ↓</a><a href="README.md" target="_blank" rel="noopener">配置与复现说明 ↗</a><a href="receipts.json" target="_blank" rel="noopener">核对本地回执 ↗</a></div>
+</div>
+</div></section>
+<section class="wrap block" id="cost">
+<div class="section-head"><h2>这单值得接吗</h2><button class="more" id="defaults">还原示例 ↺</button></div>
+<p class="note">以一次四镜文本试单为例，全部数字均为可修改的假设，单位为人民币。按实际回款核对时，将验收回款概率改为 100%。</p>
+<div class="math">
+<form id="inputs" onsubmit="return false">
+<label>单笔报价（元）<input id="quote" type="number" min="0" value="240" step="any" required></label>
+<label>验收且回款概率（%）<input id="prob" type="number" min="0" max="100" value="80" step="any" required></label>
+<label>首次交付（小时）<input id="hours" type="number" min="0" value="2" step="any" required></label>
+<label>返工与沟通（小时）<input id="rev" type="number" min="0" value="0.5" step="any" required></label>
+<label>个人时间单价（元／小时）<input id="rate" type="number" min="0" value="60" step="any" required></label>
+<label>素材、接口等支出（元）<input id="spend" type="number" min="0" value="20" step="any" required></label>
+</form>
+<div class="summary" aria-live="polite"><p>扣除工时后的期望结余</p><output id="margin"></output><div class="meter" aria-hidden="true"></div><div id="numbers"></div><p id="impact"></p></div>
+</div>
+<p class="note">期望结余 = 报价 × 验收且回款概率 − 总工时 × 时间单价 − 现金支出。假设全部成本均先发生，税费与渠道费可计入支出。若完全收不到款，会损失已投入的时间与现金。</p>
+<div class="gate"><h3>决定是否继续</h3><ol>
+<li><b>先验授权</b>确认原文、改编、公开范围、期限与模型处理许可。缺一项就先用原创练习。</li>
+<li><b>只交一个场景</b>写清四镜、一次修改、验收人和付款时间。拿到可核实的反馈或首款后再扩集。</li>
+<li><b>复盘每次退回</b>保存修改理由、耗时和净回款。若连续两次都在修同类问题，先补检查规则。</li>
+</ol></div>
+</section>
+<section class="band" id="catalog"><div class="wrap block">
+<h2>20 个工作流，按任务选</h2>
+<div class="links"><a href="#p-Toonflow-app">想找人审分镜</a><a href="#p-LocalMiniDrama">想在本机写稿</a><a href="#p-dramaclaw">任务中断了</a><a href="#p-langgraph">想自己搭审批流程</a></div>
+<p class="note">2026.12.13 · 从原著到分镜，也收录能承接审批、存档和恢复的通用框架。按业务 40、协同 30、恢复 20、维护与许可 10 评分，同分按 Stars 排序。分数为编辑判断，展开看依据。</p>
+<div class="find"><input type="search" id="query" aria-label="查找工作流" placeholder="搜索项目、Ollama、断点…"><select id="select" aria-label="工作流类型"><option value="all">全部工作流</option><option value="local">明确提及本地推理</option><option value="tested">有组件试跑</option><option value="ui">有官方截图或演示</option><option value="framework">通用框架</option></select><span id="count" aria-live="polite"></span></div>
+<div id="ranking"></div>
+<p class="note">可复制指令供已配置对应项目的助手或操作者使用。首次运行先确认模型来源、费用和许可。图解依据固定版本重绘，截图另链项目原图。各项目对接范围不同。</p>
+</div></section>
+</main>
+<footer><div class="wrap"><a href="index.html">← 返回变现地图</a><span>叙光 · 仅供创作验证</span><a href="#story">回到顶部 ↑</a></div></footer>
+</body></html>

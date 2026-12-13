@@ -11,6 +11,7 @@
   <script defer src="icons.js"></script>
   <script defer src="library.js"></script>
   <script defer src="resources.js"></script>
+  <script defer src="evidence.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -22,6 +23,7 @@
       <a href="#overview" aria-current="location">行业总览</a>
       <a href="#methods">变现方式</a>
       <a href="#paths">入门路径</a>
+      <a class="studio-link" href="lab.html">分镜工作台</a>
       <a href="#platforms">全球平台</a>
       <a href="#tools">开源工具</a>
       <a href="#risks">风险合规</a>
@@ -40,19 +42,19 @@
     <section class="hero">
       <img src="cover.webp" fetchpriority="high" alt="敞开的小说书页间延伸出一卷金色胶片，映出山河与古装短剧人物。AI 生成插图">
       <div class="wrap">
-        <div class="eyebrow"><i></i>2026 年度指南</div>
+        <div class="eyebrow"><i></i>2026　创作者手册</div>
         <h1>小说推文 <small>×</small> 短剧推广<br><strong>变现地图</strong></h1>
-        <p>从个人创作到 IP 发行，拆解 <span id="total"></span> 种变现方式，<br class="small">看清投入、回报机制与风险。</p>
+        <p>推一本书，剪一段戏，谁会付钱？<br>对照 <span id="total"></span> 种做法，看看哪种适合你。</p>
         <div class="buttons">
-          <a href="#methods" class="primary">探索变现方式 <i data-icon="ArrowRight"></i></a>
-          <a href="#paths" class="secondary"><i data-icon="Route"></i>新手入门路径</a>
+          <a href="#methods" class="primary">比较变现方式 <i data-icon="ArrowRight"></i></a>
+          <a href="lab.html" class="secondary"><i data-icon="Clapperboard"></i>看 20 秒分镜</a>
         </div>
       </div>
     </section>
     <section class="chain">
       <div class="wrap">
         <div class="section-head">
-          <h2>产业链全景</h2>
+          <h2>一笔佣金怎么到账</h2>
           <button class="more" data-act="chain">查看完整流程 <i data-icon="ChevronRight"></i></button>
         </div>
         <ol id="stages"></ol>
@@ -76,6 +78,7 @@
   <section class="band" id="paths"><div class="block wrap">
     <div class="section-head"><h2>普通人优先路径</h2></div>
     <div class="paths" id="route-list"></div>
+    <a href="lab.html" class="feature"><span class="thumb"></span><span><strong>从一段小说，到四个镜头</strong><small>查看分镜、退回修改，算一笔试单成本。</small></span><i data-icon="ArrowRight"></i></a>
   </div></section>
   <section class="wrap block" id="platforms">
     <div class="section-head"><h2>全球平台</h2><div id="regions" role="group" aria-label="平台地区"></div></div>
@@ -87,6 +90,7 @@
       <button class="more" data-act="ranking">查看检索榜单 <i data-icon="ChevronRight"></i></button></div>
     <p class="note">按创作环节选用。使用前请核对项目许可、模型商用条款和接口费用。</p>
     <div class="tool-list" id="tool-list"></div>
+    <a class="more studio-link" href="lab.html#catalog">按任务比较 20 个 GitHub 工作流 <i data-icon="ArrowRight"></i></a>
   </div></section>
   <section class="wrap block" id="risks">
     <div class="section-head"><h2>风险与合规红线</h2><button class="more" id="expand">全部展开 <i data-icon="ChevronDown"></i></button></div>
