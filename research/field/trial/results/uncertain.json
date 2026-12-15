@@ -1,0 +1,21 @@
+{
+  "model": "qwen3:4b",
+  "read_deadline_ms": 1,
+  "request_key": "32fd184a6cf21bb5310aba3b1b883aeeabfca6fcff52117942193311f8ce8f35",
+  "draft_sha": "a869c1f1e847e5c2c85dc340b34f6368c5ab201387026cfee57166e3b0f5fe60",
+  "events": [
+    {
+      "event": "request_sent"
+    },
+    {
+      "event": "unknown",
+      "seconds": 0.001219
+    },
+    {
+      "event": "blocked",
+      "because": "unknown"
+    }
+  ],
+  "calls": 1,
+  "draft_unchanged": true
+}

@@ -1,0 +1,2051 @@
+{
+  "date": "2026-12-13",
+  "timezone": "Asia/Shanghai",
+  "note": "各检索样本按 Stars 降序，分层人工筛选并按仓库全名去重。50 项按 Stars 降序重排。同星按全名排序。排序只表示检索当日的关注量。",
+  "queries": {
+    "design": {
+      "label": "设计规范",
+      "query": "topic:design-system archived:false fork:false",
+      "api": "https://api.github.com/search/repositories?q=topic%3Adesign-system+archived%3Afalse+fork%3Afalse&sort=stars&order=desc&per_page=50",
+      "search": "https://github.com/search?q=topic%3Adesign-system+archived%3Afalse+fork%3Afalse&type=repositories&s=stars&o=desc",
+      "total": 10597,
+      "incomplete": false,
+      "items": [
+        {
+          "repo": "donnemartin/system-design-primer",
+          "stars": 380240,
+          "url": "https://github.com/donnemartin/system-design-primer"
+        },
+        {
+          "repo": "VoltAgent/awesome-design-md",
+          "stars": 139870,
+          "url": "https://github.com/VoltAgent/awesome-design-md"
+        },
+        {
+          "repo": "Leonxlnx/taste-skill",
+          "stars": 128820,
+          "url": "https://github.com/Leonxlnx/taste-skill"
+        },
+        {
+          "repo": "mui/material-ui",
+          "stars": 99484,
+          "url": "https://github.com/mui/material-ui"
+        },
+        {
+          "repo": "saadeghi/daisyui",
+          "stars": 43192,
+          "url": "https://github.com/saadeghi/daisyui"
+        },
+        {
+          "repo": "chakra-ui/chakra-ui",
+          "stars": 40796,
+          "url": "https://github.com/chakra-ui/chakra-ui"
+        },
+        {
+          "repo": "onlook-dev/onlook",
+          "stars": 28301,
+          "url": "https://github.com/onlook-dev/onlook"
+        },
+        {
+          "repo": "gztchan/awesome-design",
+          "stars": 17899,
+          "url": "https://github.com/gztchan/awesome-design"
+        },
+        {
+          "repo": "stenciljs/core",
+          "stars": 13168,
+          "url": "https://github.com/stenciljs/core"
+        },
+        {
+          "repo": "primer/css",
+          "stars": 13068,
+          "url": "https://github.com/primer/css"
+        },
+        {
+          "repo": "markmead/hyperui",
+          "stars": 12294,
+          "url": "https://github.com/markmead/hyperui"
+        },
+        {
+          "repo": "jdan/98.css",
+          "stars": 11670,
+          "url": "https://github.com/jdan/98.css"
+        },
+        {
+          "repo": "mui/base-ui",
+          "stars": 11629,
+          "url": "https://github.com/mui/base-ui"
+        },
+        {
+          "repo": "material-components/material-web",
+          "stars": 11537,
+          "url": "https://github.com/material-components/material-web"
+        },
+        {
+          "repo": "DouyinFE/semi-design",
+          "stars": 10714,
+          "url": "https://github.com/DouyinFE/semi-design"
+        },
+        {
+          "repo": "akveo/react-native-ui-kitten",
+          "stars": 10670,
+          "url": "https://github.com/akveo/react-native-ui-kitten"
+        },
+        {
+          "repo": "carbon-design-system/carbon",
+          "stars": 9691,
+          "url": "https://github.com/carbon-design-system/carbon"
+        },
+        {
+          "repo": "themesberg/flowbite",
+          "stars": 9415,
+          "url": "https://github.com/themesberg/flowbite"
+        },
+        {
+          "repo": "nuejs/nue",
+          "stars": 8799,
+          "url": "https://github.com/nuejs/nue"
+        },
+        {
+          "repo": "grommet/grommet",
+          "stars": 8350,
+          "url": "https://github.com/grommet/grommet"
+        },
+        {
+          "repo": "dickwu/apple-design-skill",
+          "stars": 8031,
+          "url": "https://github.com/dickwu/apple-design-skill"
+        },
+        {
+          "repo": "rebassjs/rebass",
+          "stars": 7896,
+          "url": "https://github.com/rebassjs/rebass"
+        },
+        {
+          "repo": "react95-io/React95",
+          "stars": 7310,
+          "url": "https://github.com/react95-io/React95"
+        },
+        {
+          "repo": "unovue/reka-ui",
+          "stars": 7005,
+          "url": "https://github.com/unovue/reka-ui"
+        },
+        {
+          "repo": "elastic/eui",
+          "stars": 6389,
+          "url": "https://github.com/elastic/eui"
+        },
+        {
+          "repo": "nateherkai/scroll-craft",
+          "stars": 6324,
+          "url": "https://github.com/nateherkai/scroll-craft"
+        },
+        {
+          "repo": "chakra-ui/panda",
+          "stars": 6273,
+          "url": "https://github.com/chakra-ui/panda"
+        },
+        {
+          "repo": "Appllama/appllama-skills",
+          "stars": 6105,
+          "url": "https://github.com/Appllama/appllama-skills"
+        },
+        {
+          "repo": "skeletonlabs/skeleton",
+          "stars": 6100,
+          "url": "https://github.com/skeletonlabs/skeleton"
+        },
+        {
+          "repo": "basscss/basscss",
+          "stars": 5895,
+          "url": "https://github.com/basscss/basscss"
+        },
+        {
+          "repo": "arco-design/arco-design",
+          "stars": 5789,
+          "url": "https://github.com/arco-design/arco-design"
+        },
+        {
+          "repo": "chakra-ui/ark",
+          "stars": 5510,
+          "url": "https://github.com/chakra-ui/ark"
+        },
+        {
+          "repo": "system-ui/theme-ui",
+          "stars": 5411,
+          "url": "https://github.com/system-ui/theme-ui"
+        },
+        {
+          "repo": "gluestack/gluestack-ui",
+          "stars": 5388,
+          "url": "https://github.com/gluestack/gluestack-ui"
+        },
+        {
+          "repo": "Manavarya09/design-extract",
+          "stars": 5318,
+          "url": "https://github.com/Manavarya09/design-extract"
+        },
+        {
+          "repo": "VoltAgent/awesome-claude-design",
+          "stars": 4848,
+          "url": "https://github.com/VoltAgent/awesome-claude-design"
+        },
+        {
+          "repo": "alibaba-fusion/next",
+          "stars": 4680,
+          "url": "https://github.com/alibaba-fusion/next"
+        },
+        {
+          "repo": "oil-oil/oil-ui",
+          "stars": 4575,
+          "url": "https://github.com/oil-oil/oil-ui"
+        },
+        {
+          "repo": "pinterest/gestalt",
+          "stars": 4388,
+          "url": "https://github.com/pinterest/gestalt"
+        },
+        {
+          "repo": "dembrandt/dembrandt",
+          "stars": 4186,
+          "url": "https://github.com/dembrandt/dembrandt"
+        },
+        {
+          "repo": "bergside/awesome-design-skills",
+          "stars": 4035,
+          "url": "https://github.com/bergside/awesome-design-skills"
+        },
+        {
+          "repo": "sakofchit/system.css",
+          "stars": 3955,
+          "url": "https://github.com/sakofchit/system.css"
+        },
+        {
+          "repo": "primer/react",
+          "stars": 3954,
+          "url": "https://github.com/primer/react"
+        },
+        {
+          "repo": "youneslaaroussi/ui-buttons",
+          "stars": 3879,
+          "url": "https://github.com/youneslaaroussi/ui-buttons"
+        },
+        {
+          "repo": "shadcn-ui/lint",
+          "stars": 3853,
+          "url": "https://github.com/shadcn-ui/lint"
+        },
+        {
+          "repo": "React95/React95",
+          "stars": 3851,
+          "url": "https://github.com/React95/React95"
+        },
+        {
+          "repo": "heroui-inc/heroui-native",
+          "stars": 3735,
+          "url": "https://github.com/heroui-inc/heroui-native"
+        },
+        {
+          "repo": "Owl-Listener/designer-skills",
+          "stars": 3690,
+          "url": "https://github.com/Owl-Listener/designer-skills"
+        },
+        {
+          "repo": "puncsky/system-design-and-architecture",
+          "stars": 3660,
+          "url": "https://github.com/puncsky/system-design-and-architecture"
+        },
+        {
+          "repo": "plugin87/ux-ui-agent-skills",
+          "stars": 3307,
+          "url": "https://github.com/plugin87/ux-ui-agent-skills"
+        }
+      ]
+    },
+    "component": {
+      "label": "交互组件",
+      "query": "topic:ui-components archived:false fork:false",
+      "api": "https://api.github.com/search/repositories?q=topic%3Aui-components+archived%3Afalse+fork%3Afalse&sort=stars&order=desc&per_page=50",
+      "search": "https://github.com/search?q=topic%3Aui-components+archived%3Afalse+fork%3Afalse&type=repositories&s=stars&o=desc",
+      "total": 7338,
+      "incomplete": false,
+      "items": [
+        {
+          "repo": "DavidHDev/react-bits",
+          "stars": 54155,
+          "url": "https://github.com/DavidHDev/react-bits"
+        },
+        {
+          "repo": "ionic-team/ionic-framework",
+          "stars": 52805,
+          "url": "https://github.com/ionic-team/ionic-framework"
+        },
+        {
+          "repo": "Semantic-Org/Semantic-UI",
+          "stars": 50981,
+          "url": "https://github.com/Semantic-Org/Semantic-UI"
+        },
+        {
+          "repo": "gradio-app/gradio",
+          "stars": 44295,
+          "url": "https://github.com/gradio-app/gradio"
+        },
+        {
+          "repo": "vuetifyjs/vuetify",
+          "stars": 41064,
+          "url": "https://github.com/vuetifyjs/vuetify"
+        },
+        {
+          "repo": "chakra-ui/chakra-ui",
+          "stars": 40796,
+          "url": "https://github.com/chakra-ui/chakra-ui"
+        },
+        {
+          "repo": "lucide-icons/lucide",
+          "stars": 26456,
+          "url": "https://github.com/lucide-icons/lucide"
+        },
+        {
+          "repo": "react-native-elements/react-native-elements",
+          "stars": 25875,
+          "url": "https://github.com/react-native-elements/react-native-elements"
+        },
+        {
+          "repo": "GeekyAnts/NativeBase",
+          "stars": 20363,
+          "url": "https://github.com/GeekyAnts/NativeBase"
+        },
+        {
+          "repo": "radix-ui/primitives",
+          "stars": 19783,
+          "url": "https://github.com/radix-ui/primitives"
+        },
+        {
+          "repo": "tusen-ai/naive-ui",
+          "stars": 18644,
+          "url": "https://github.com/tusen-ai/naive-ui"
+        },
+        {
+          "repo": "adobe/react-spectrum",
+          "stars": 16134,
+          "url": "https://github.com/adobe/react-spectrum"
+        },
+        {
+          "repo": "marko-js/marko",
+          "stars": 14486,
+          "url": "https://github.com/marko-js/marko"
+        },
+        {
+          "repo": "Tencent/QMUI_Android",
+          "stars": 14472,
+          "url": "https://github.com/Tencent/QMUI_Android"
+        },
+        {
+          "repo": "tamagui/tamagui",
+          "stars": 14339,
+          "url": "https://github.com/tamagui/tamagui"
+        },
+        {
+          "repo": "assistant-ui/assistant-ui",
+          "stars": 13628,
+          "url": "https://github.com/assistant-ui/assistant-ui"
+        },
+        {
+          "repo": "mdbootstrap/TW-Elements",
+          "stars": 13196,
+          "url": "https://github.com/mdbootstrap/TW-Elements"
+        },
+        {
+          "repo": "primer/css",
+          "stars": 13068,
+          "url": "https://github.com/primer/css"
+        },
+        {
+          "repo": "segmentio/evergreen",
+          "stars": 12428,
+          "url": "https://github.com/segmentio/evergreen"
+        },
+        {
+          "repo": "tambo-ai/tambo",
+          "stars": 11231,
+          "url": "https://github.com/tambo-ai/tambo"
+        },
+        {
+          "repo": "epicmaxco/vuestic-admin",
+          "stars": 10957,
+          "url": "https://github.com/epicmaxco/vuestic-admin"
+        },
+        {
+          "repo": "MudBlazor/MudBlazor",
+          "stars": 10686,
+          "url": "https://github.com/MudBlazor/MudBlazor"
+        },
+        {
+          "repo": "wix/react-native-calendars",
+          "stars": 10332,
+          "url": "https://github.com/wix/react-native-calendars"
+        },
+        {
+          "repo": "themesberg/flowbite",
+          "stars": 9415,
+          "url": "https://github.com/themesberg/flowbite"
+        },
+        {
+          "repo": "NG-ZORRO/ng-zorro-antd",
+          "stars": 9204,
+          "url": "https://github.com/NG-ZORRO/ng-zorro-antd"
+        },
+        {
+          "repo": "radix-ui/themes",
+          "stars": 8925,
+          "url": "https://github.com/radix-ui/themes"
+        },
+        {
+          "repo": "mertJF/tailblocks",
+          "stars": 8872,
+          "url": "https://github.com/mertJF/tailblocks"
+        },
+        {
+          "repo": "IBAnimatable/IBAnimatable",
+          "stars": 8641,
+          "url": "https://github.com/IBAnimatable/IBAnimatable"
+        },
+        {
+          "repo": "primefaces/primereact",
+          "stars": 8310,
+          "url": "https://github.com/primefaces/primereact"
+        },
+        {
+          "repo": "MengTo/threeui",
+          "stars": 7730,
+          "url": "https://github.com/MengTo/threeui"
+        },
+        {
+          "repo": "SwiftKickMobile/SwiftMessages",
+          "stars": 7549,
+          "url": "https://github.com/SwiftKickMobile/SwiftMessages"
+        },
+        {
+          "repo": "Tencent/QMUI_iOS",
+          "stars": 7194,
+          "url": "https://github.com/Tencent/QMUI_iOS"
+        },
+        {
+          "repo": "jverdi/JVFloatLabeledTextField",
+          "stars": 7126,
+          "url": "https://github.com/jverdi/JVFloatLabeledTextField"
+        },
+        {
+          "repo": "unovue/reka-ui",
+          "stars": 7005,
+          "url": "https://github.com/unovue/reka-ui"
+        },
+        {
+          "repo": "21st-dev/magic-mcp",
+          "stars": 6993,
+          "url": "https://github.com/21st-dev/magic-mcp"
+        },
+        {
+          "repo": "golden-layout/golden-layout",
+          "stars": 6725,
+          "url": "https://github.com/golden-layout/golden-layout"
+        },
+        {
+          "repo": "ChartsCSS/charts.css",
+          "stars": 6585,
+          "url": "https://github.com/ChartsCSS/charts.css"
+        },
+        {
+          "repo": "htmlstreamofficial/preline",
+          "stars": 6563,
+          "url": "https://github.com/htmlstreamofficial/preline"
+        },
+        {
+          "repo": "bilalgursen/liquid-glass",
+          "stars": 6475,
+          "url": "https://github.com/bilalgursen/liquid-glass"
+        },
+        {
+          "repo": "knadh/oat",
+          "stars": 5732,
+          "url": "https://github.com/knadh/oat"
+        },
+        {
+          "repo": "jpush/aurora-imui",
+          "stars": 5681,
+          "url": "https://github.com/jpush/aurora-imui"
+        },
+        {
+          "repo": "serafimcloud/21st",
+          "stars": 5664,
+          "url": "https://github.com/serafimcloud/21st"
+        },
+        {
+          "repo": "gluestack/gluestack-ui",
+          "stars": 5388,
+          "url": "https://github.com/gluestack/gluestack-ui"
+        },
+        {
+          "repo": "chakra-ui/zag",
+          "stars": 5312,
+          "url": "https://github.com/chakra-ui/zag"
+        },
+        {
+          "repo": "guokaigdg/animal-island-ui",
+          "stars": 5278,
+          "url": "https://github.com/guokaigdg/animal-island-ui"
+        },
+        {
+          "repo": "unovue/inspira-ui",
+          "stars": 5137,
+          "url": "https://github.com/unovue/inspira-ui"
+        },
+        {
+          "repo": "xuexiangjys/XUI",
+          "stars": 5073,
+          "url": "https://github.com/xuexiangjys/XUI"
+        },
+        {
+          "repo": "appbaseio/reactivesearch",
+          "stars": 4922,
+          "url": "https://github.com/appbaseio/reactivesearch"
+        },
+        {
+          "repo": "ant-design/pro-components",
+          "stars": 4869,
+          "url": "https://github.com/ant-design/pro-components"
+        },
+        {
+          "repo": "searchkit/searchkit",
+          "stars": 4867,
+          "url": "https://github.com/searchkit/searchkit"
+        }
+      ]
+    },
+    "motion": {
+      "label": "动效与图示",
+      "query": "topic:animation topic:javascript archived:false fork:false",
+      "api": "https://api.github.com/search/repositories?q=topic%3Aanimation+topic%3Ajavascript+archived%3Afalse+fork%3Afalse&sort=stars&order=desc&per_page=50",
+      "search": "https://github.com/search?q=topic%3Aanimation+topic%3Ajavascript+archived%3Afalse+fork%3Afalse&type=repositories&s=stars&o=desc",
+      "total": 3889,
+      "incomplete": false,
+      "items": [
+        {
+          "repo": "juliangarnier/anime",
+          "stars": 75687,
+          "url": "https://github.com/juliangarnier/anime"
+        },
+        {
+          "repo": "greensock/GSAP",
+          "stars": 32192,
+          "url": "https://github.com/greensock/GSAP"
+        },
+        {
+          "repo": "jlmakes/scrollreveal",
+          "stars": 22471,
+          "url": "https://github.com/jlmakes/scrollreveal"
+        },
+        {
+          "repo": "nexu-io/openmotion",
+          "stars": 19767,
+          "url": "https://github.com/nexu-io/openmotion"
+        },
+        {
+          "repo": "mojs/mojs",
+          "stars": 18985,
+          "url": "https://github.com/mojs/mojs"
+        },
+        {
+          "repo": "konvajs/konva",
+          "stars": 15119,
+          "url": "https://github.com/konvajs/konva"
+        },
+        {
+          "repo": "formkit/auto-animate",
+          "stars": 14013,
+          "url": "https://github.com/formkit/auto-animate"
+        },
+        {
+          "repo": "svgdotjs/svg.js",
+          "stars": 11998,
+          "url": "https://github.com/svgdotjs/svg.js"
+        },
+        {
+          "repo": "software-mansion/react-native-reanimated",
+          "stars": 11142,
+          "url": "https://github.com/software-mansion/react-native-reanimated"
+        },
+        {
+          "repo": "tweenjs/tween.js",
+          "stars": 10181,
+          "url": "https://github.com/tweenjs/tween.js"
+        },
+        {
+          "repo": "jonobr1/two.js",
+          "stars": 8852,
+          "url": "https://github.com/jonobr1/two.js"
+        },
+        {
+          "repo": "kimmobrunfeldt/progressbar.js",
+          "stars": 7843,
+          "url": "https://github.com/kimmobrunfeldt/progressbar.js"
+        },
+        {
+          "repo": "jvalen/pixel-art-react",
+          "stars": 6094,
+          "url": "https://github.com/jvalen/pixel-art-react"
+        },
+        {
+          "repo": "bendc/animateplus",
+          "stars": 5942,
+          "url": "https://github.com/bendc/animateplus"
+        },
+        {
+          "repo": "galacean/engine",
+          "stars": 5933,
+          "url": "https://github.com/galacean/engine"
+        },
+        {
+          "repo": "swup/swup",
+          "stars": 5268,
+          "url": "https://github.com/swup/swup"
+        },
+        {
+          "repo": "ant-design/ant-motion",
+          "stars": 4643,
+          "url": "https://github.com/ant-design/ant-motion"
+        },
+        {
+          "repo": "AllThingsSmitty/jquery-tips-everyone-should-know",
+          "stars": 4303,
+          "url": "https://github.com/AllThingsSmitty/jquery-tips-everyone-should-know"
+        },
+        {
+          "repo": "alyssaxuu/motionity",
+          "stars": 4165,
+          "url": "https://github.com/alyssaxuu/motionity"
+        },
+        {
+          "repo": "terwanerik/ScrollTrigger",
+          "stars": 3965,
+          "url": "https://github.com/terwanerik/ScrollTrigger"
+        },
+        {
+          "repo": "alexmacarthur/typeit",
+          "stars": 3177,
+          "url": "https://github.com/alexmacarthur/typeit"
+        },
+        {
+          "repo": "bradley/Blotter",
+          "stars": 3087,
+          "url": "https://github.com/bradley/Blotter"
+        },
+        {
+          "repo": "daybrush/scenejs",
+          "stars": 2797,
+          "url": "https://github.com/daybrush/scenejs"
+        },
+        {
+          "repo": "dmotz/oriDomi",
+          "stars": 2415,
+          "url": "https://github.com/dmotz/oriDomi"
+        },
+        {
+          "repo": "webkul/micron",
+          "stars": 2305,
+          "url": "https://github.com/webkul/micron"
+        },
+        {
+          "repo": "geosigno/simpleParallax.js",
+          "stars": 2165,
+          "url": "https://github.com/geosigno/simpleParallax.js"
+        },
+        {
+          "repo": "vizzuhq/vizzu-lib",
+          "stars": 2055,
+          "url": "https://github.com/vizzuhq/vizzu-lib"
+        },
+        {
+          "repo": "merri-ment/lazy-line-painter",
+          "stars": 1977,
+          "url": "https://github.com/merri-ment/lazy-line-painter"
+        },
+        {
+          "repo": "jsor/jcarousel",
+          "stars": 1961,
+          "url": "https://github.com/jsor/jcarousel"
+        },
+        {
+          "repo": "shzlw/zeu",
+          "stars": 1905,
+          "url": "https://github.com/shzlw/zeu"
+        },
+        {
+          "repo": "layerJS/layerJS",
+          "stars": 1831,
+          "url": "https://github.com/layerJS/layerJS"
+        },
+        {
+          "repo": "ines/termynal",
+          "stars": 1805,
+          "url": "https://github.com/ines/termynal"
+        },
+        {
+          "repo": "gnat/surreal",
+          "stars": 1747,
+          "url": "https://github.com/gnat/surreal"
+        },
+        {
+          "repo": "kopiro/siriwave",
+          "stars": 1732,
+          "url": "https://github.com/kopiro/siriwave"
+        },
+        {
+          "repo": "jj811208/watching-you",
+          "stars": 1703,
+          "url": "https://github.com/jj811208/watching-you"
+        },
+        {
+          "repo": "jeremyckahn/shifty",
+          "stars": 1679,
+          "url": "https://github.com/jeremyckahn/shifty"
+        },
+        {
+          "repo": "vincentsch/explainroo",
+          "stars": 1648,
+          "url": "https://github.com/vincentsch/explainroo"
+        },
+        {
+          "repo": "Avijit07x/animateicons",
+          "stars": 1581,
+          "url": "https://github.com/Avijit07x/animateicons"
+        },
+        {
+          "repo": "camwiegert/typical",
+          "stars": 1571,
+          "url": "https://github.com/camwiegert/typical"
+        },
+        {
+          "repo": "blixvip/NullMotion",
+          "stars": 1457,
+          "url": "https://github.com/blixvip/NullMotion"
+        },
+        {
+          "repo": "usablica/kissui.scrollanim",
+          "stars": 1401,
+          "url": "https://github.com/usablica/kissui.scrollanim"
+        },
+        {
+          "repo": "crashmax-dev/fireworks-js",
+          "stars": 1387,
+          "url": "https://github.com/crashmax-dev/fireworks-js"
+        },
+        {
+          "repo": "Viglino/ol-ext",
+          "stars": 1361,
+          "url": "https://github.com/Viglino/ol-ext"
+        },
+        {
+          "repo": "tomorrow505/auto_feed_js",
+          "stars": 1259,
+          "url": "https://github.com/tomorrow505/auto_feed_js"
+        },
+        {
+          "repo": "triggerjs/trigger",
+          "stars": 1257,
+          "url": "https://github.com/triggerjs/trigger"
+        },
+        {
+          "repo": "awesome-reveal/awesome-reveal",
+          "stars": 1218,
+          "url": "https://github.com/awesome-reveal/awesome-reveal"
+        },
+        {
+          "repo": "scroll-out/scroll-out",
+          "stars": 1216,
+          "url": "https://github.com/scroll-out/scroll-out"
+        },
+        {
+          "repo": "fand/vfx-js",
+          "stars": 1213,
+          "url": "https://github.com/fand/vfx-js"
+        },
+        {
+          "repo": "mrdoob/frame.js",
+          "stars": 1183,
+          "url": "https://github.com/mrdoob/frame.js"
+        },
+        {
+          "repo": "kottenator/jquery-circle-progress",
+          "stars": 1081,
+          "url": "https://github.com/kottenator/jquery-circle-progress"
+        }
+      ]
+    },
+    "editing": {
+      "label": "编辑与去模板",
+      "query": "\"AI writing\" OR \"AI slop\" OR \"humanizer\" in:description archived:false fork:false",
+      "api": "https://api.github.com/search/repositories?q=%22AI+writing%22+OR+%22AI+slop%22+OR+%22humanizer%22+in%3Adescription+archived%3Afalse+fork%3Afalse&sort=stars&order=desc&per_page=50",
+      "search": "https://github.com/search?q=%22AI+writing%22+OR+%22AI+slop%22+OR+%22humanizer%22+in%3Adescription+archived%3Afalse+fork%3Afalse&type=repositories&s=stars&o=desc",
+      "total": 8774,
+      "incomplete": false,
+      "items": [
+        {
+          "repo": "pbakaus/impeccable",
+          "stars": 125922,
+          "url": "https://github.com/pbakaus/impeccable"
+        },
+        {
+          "repo": "Nutlope/hallmark",
+          "stars": 69867,
+          "url": "https://github.com/Nutlope/hallmark"
+        },
+        {
+          "repo": "op7418/Humanizer-zh",
+          "stars": 24882,
+          "url": "https://github.com/op7418/Humanizer-zh"
+        },
+        {
+          "repo": "petergyang/no-ai-slop",
+          "stars": 14194,
+          "url": "https://github.com/petergyang/no-ai-slop"
+        },
+        {
+          "repo": "Jakeschincariol/instagram-agent-skill",
+          "stars": 13138,
+          "url": "https://github.com/Jakeschincariol/instagram-agent-skill"
+        },
+        {
+          "repo": "Humanizr/Humanizer",
+          "stars": 10038,
+          "url": "https://github.com/Humanizr/Humanizer"
+        },
+        {
+          "repo": "HugoBlox/kit",
+          "stars": 9822,
+          "url": "https://github.com/HugoBlox/kit"
+        },
+        {
+          "repo": "AIScientists-Dev/academic-humanizer",
+          "stars": 7534,
+          "url": "https://github.com/AIScientists-Dev/academic-humanizer"
+        },
+        {
+          "repo": "epoko77-ai/im-not-ai",
+          "stars": 7039,
+          "url": "https://github.com/epoko77-ai/im-not-ai"
+        },
+        {
+          "repo": "conorbronsdon/avoid-ai-writing",
+          "stars": 6699,
+          "url": "https://github.com/conorbronsdon/avoid-ai-writing"
+        },
+        {
+          "repo": "Jakeschincariol/linkedin-agent-skill",
+          "stars": 4467,
+          "url": "https://github.com/Jakeschincariol/linkedin-agent-skill"
+        },
+        {
+          "repo": "Nanako0129/sepia",
+          "stars": 4089,
+          "url": "https://github.com/Nanako0129/sepia"
+        },
+        {
+          "repo": "lynote-ai/humanize-text",
+          "stars": 3432,
+          "url": "https://github.com/lynote-ai/humanize-text"
+        },
+        {
+          "repo": "Tejashmakwana/motionmaxxing",
+          "stars": 2178,
+          "url": "https://github.com/Tejashmakwana/motionmaxxing"
+        },
+        {
+          "repo": "Akshayykadam/PixelBoard",
+          "stars": 2120,
+          "url": "https://github.com/Akshayykadam/PixelBoard"
+        },
+        {
+          "repo": "TheGP/untidetect-tools",
+          "stars": 2098,
+          "url": "https://github.com/TheGP/untidetect-tools"
+        },
+        {
+          "repo": "hexiecs/talk-normal",
+          "stars": 1900,
+          "url": "https://github.com/hexiecs/talk-normal"
+        },
+        {
+          "repo": "RevoltDevScript/Revolt-Script",
+          "stars": 1749,
+          "url": "https://github.com/RevoltDevScript/Revolt-Script"
+        },
+        {
+          "repo": "jmoiron/humanize",
+          "stars": 1705,
+          "url": "https://github.com/jmoiron/humanize"
+        },
+        {
+          "repo": "coduo/php-humanizer",
+          "stars": 1655,
+          "url": "https://github.com/coduo/php-humanizer"
+        },
+        {
+          "repo": "Dodaios/ste80-humanizer",
+          "stars": 1383,
+          "url": "https://github.com/Dodaios/ste80-humanizer"
+        },
+        {
+          "repo": "superdesigndev/superdesign-skill",
+          "stars": 1141,
+          "url": "https://github.com/superdesigndev/superdesign-skill"
+        },
+        {
+          "repo": "LifelongLazyLearner/qu-ai-wei",
+          "stars": 1087,
+          "url": "https://github.com/LifelongLazyLearner/qu-ai-wei"
+        },
+        {
+          "repo": "sergebulaev/instagram-skills",
+          "stars": 1040,
+          "url": "https://github.com/sergebulaev/instagram-skills"
+        },
+        {
+          "repo": "Yu-369/VibeCurb",
+          "stars": 1030,
+          "url": "https://github.com/Yu-369/VibeCurb"
+        },
+        {
+          "repo": "AThevon/genjutsu",
+          "stars": 989,
+          "url": "https://github.com/AThevon/genjutsu"
+        },
+        {
+          "repo": "principia-ai/WriteHERE",
+          "stars": 981,
+          "url": "https://github.com/principia-ai/WriteHERE"
+        },
+        {
+          "repo": "swlib/saber",
+          "stars": 968,
+          "url": "https://github.com/swlib/saber"
+        },
+        {
+          "repo": "alchaincyf/huashu-md-html",
+          "stars": 957,
+          "url": "https://github.com/alchaincyf/huashu-md-html"
+        },
+        {
+          "repo": "peakoss/anti-slop",
+          "stars": 898,
+          "url": "https://github.com/peakoss/anti-slop"
+        },
+        {
+          "repo": "narumiruna/pi-extensions",
+          "stars": 835,
+          "url": "https://github.com/narumiruna/pi-extensions"
+        },
+        {
+          "repo": "python-humanize/humanize",
+          "stars": 777,
+          "url": "https://github.com/python-humanize/humanize"
+        },
+        {
+          "repo": "alvi-se/ai-ublock-blacklist",
+          "stars": 741,
+          "url": "https://github.com/alvi-se/ai-ublock-blacklist"
+        },
+        {
+          "repo": "realrossmanngroup/no_ai_slop_writing_rules",
+          "stars": 722,
+          "url": "https://github.com/realrossmanngroup/no_ai_slop_writing_rules"
+        },
+        {
+          "repo": "harshaneel/humanize",
+          "stars": 671,
+          "url": "https://github.com/harshaneel/humanize"
+        },
+        {
+          "repo": "ilyautov/humanizer-ru",
+          "stars": 666,
+          "url": "https://github.com/ilyautov/humanizer-ru"
+        },
+        {
+          "repo": "jalaalrd/anti-ai-slop-writing",
+          "stars": 657,
+          "url": "https://github.com/jalaalrd/anti-ai-slop-writing"
+        },
+        {
+          "repo": "codeswithroh/tastemaker",
+          "stars": 654,
+          "url": "https://github.com/codeswithroh/tastemaker"
+        },
+        {
+          "repo": "GeekyWizKid/writing-helper",
+          "stars": 647,
+          "url": "https://github.com/GeekyWizKid/writing-helper"
+        },
+        {
+          "repo": "Doriandarko/kimi-writer",
+          "stars": 598,
+          "url": "https://github.com/Doriandarko/kimi-writer"
+        },
+        {
+          "repo": "Moonlit-Pages/AIGC-Detector-Rewriter-Skill",
+          "stars": 511,
+          "url": "https://github.com/Moonlit-Pages/AIGC-Detector-Rewriter-Skill"
+        },
+        {
+          "repo": "Override92/AiSList",
+          "stars": 500,
+          "url": "https://github.com/Override92/AiSList"
+        },
+        {
+          "repo": "seyedehsanhadi/sloptrim",
+          "stars": 452,
+          "url": "https://github.com/seyedehsanhadi/sloptrim"
+        },
+        {
+          "repo": "SocialCatalystLab/ape-papers",
+          "stars": 449,
+          "url": "https://github.com/SocialCatalystLab/ape-papers"
+        },
+        {
+          "repo": "inhouseseo/superseo-skills",
+          "stars": 439,
+          "url": "https://github.com/inhouseseo/superseo-skills"
+        },
+        {
+          "repo": "devswha/patina",
+          "stars": 398,
+          "url": "https://github.com/devswha/patina"
+        },
+        {
+          "repo": "Anbeeld/WRITING.md",
+          "stars": 395,
+          "url": "https://github.com/Anbeeld/WRITING.md"
+        },
+        {
+          "repo": "JensHeitmann/humanizer-stack",
+          "stars": 394,
+          "url": "https://github.com/JensHeitmann/humanizer-stack"
+        },
+        {
+          "repo": "lynote-ai/best-humanizer-handbook",
+          "stars": 359,
+          "url": "https://github.com/lynote-ai/best-humanizer-handbook"
+        },
+        {
+          "repo": "athola/claude-night-market",
+          "stars": 358,
+          "url": "https://github.com/athola/claude-night-market"
+        }
+      ]
+    },
+    "editor": {
+      "label": "中文与排版",
+      "query": "topic:typography archived:false fork:false",
+      "api": "https://api.github.com/search/repositories?q=topic%3Atypography+archived%3Afalse+fork%3Afalse&sort=stars&order=desc&per_page=50",
+      "search": "https://github.com/search?q=topic%3Atypography+archived%3Afalse+fork%3Afalse&type=repositories&s=stars&o=desc",
+      "total": 3422,
+      "incomplete": false,
+      "items": [
+        {
+          "repo": "chenglou/pretext",
+          "stars": 51189,
+          "url": "https://github.com/chenglou/pretext"
+        },
+        {
+          "repo": "subframe7536/maple-font",
+          "stars": 30240,
+          "url": "https://github.com/subframe7536/maple-font"
+        },
+        {
+          "repo": "kdeldycke/awesome-falsehood",
+          "stars": 27944,
+          "url": "https://github.com/kdeldycke/awesome-falsehood"
+        },
+        {
+          "repo": "githubnext/monaspace",
+          "stars": 19971,
+          "url": "https://github.com/githubnext/monaspace"
+        },
+        {
+          "repo": "mathjax/MathJax",
+          "stars": 10958,
+          "url": "https://github.com/mathjax/MathJax"
+        },
+        {
+          "repo": "rebassjs/rebass",
+          "stars": 7896,
+          "url": "https://github.com/rebassjs/rebass"
+        },
+        {
+          "repo": "styled-system/styled-system",
+          "stars": 7854,
+          "url": "https://github.com/styled-system/styled-system"
+        },
+        {
+          "repo": "ubuwaits/beautiful-web-type",
+          "stars": 7353,
+          "url": "https://github.com/ubuwaits/beautiful-web-type"
+        },
+        {
+          "repo": "sivan/heti",
+          "stars": 6765,
+          "url": "https://github.com/sivan/heti"
+        },
+        {
+          "repo": "nateherkai/scroll-craft",
+          "stars": 6324,
+          "url": "https://github.com/nateherkai/scroll-craft"
+        },
+        {
+          "repo": "harfbuzz/harfbuzz",
+          "stars": 6292,
+          "url": "https://github.com/harfbuzz/harfbuzz"
+        },
+        {
+          "repo": "system-ui/theme-ui",
+          "stars": 5411,
+          "url": "https://github.com/system-ui/theme-ui"
+        },
+        {
+          "repo": "shuding/react-wrap-balancer",
+          "stars": 4210,
+          "url": "https://github.com/shuding/react-wrap-balancer"
+        },
+        {
+          "repo": "KyleAMathews/typography.js",
+          "stars": 3857,
+          "url": "https://github.com/KyleAMathews/typography.js"
+        },
+        {
+          "repo": "hectahertz/react-native-typography",
+          "stars": 3552,
+          "url": "https://github.com/hectahertz/react-native-typography"
+        },
+        {
+          "repo": "Rightpoint/BonMot",
+          "stars": 3542,
+          "url": "https://github.com/Rightpoint/BonMot"
+        },
+        {
+          "repo": "alexmacarthur/typeit",
+          "stars": 3177,
+          "url": "https://github.com/alexmacarthur/typeit"
+        },
+        {
+          "repo": "Inkloom-art/inkloom",
+          "stars": 3166,
+          "url": "https://github.com/Inkloom-art/inkloom"
+        },
+        {
+          "repo": "malcommac/SwiftRichString",
+          "stars": 3139,
+          "url": "https://github.com/malcommac/SwiftRichString"
+        },
+        {
+          "repo": "bradley/Blotter",
+          "stars": 3087,
+          "url": "https://github.com/bradley/Blotter"
+        },
+        {
+          "repo": "matejlatin/Gutenberg",
+          "stars": 2840,
+          "url": "https://github.com/matejlatin/Gutenberg"
+        },
+        {
+          "repo": "KyleAMathews/typefaces",
+          "stars": 2586,
+          "url": "https://github.com/KyleAMathews/typefaces"
+        },
+        {
+          "repo": "hanzipro/han.css",
+          "stars": 2526,
+          "url": "https://github.com/hanzipro/han.css"
+        },
+        {
+          "repo": "rbanffy/3270font",
+          "stars": 2024,
+          "url": "https://github.com/rbanffy/3270font"
+        },
+        {
+          "repo": "onblog/miaomiao-bar",
+          "stars": 1968,
+          "url": "https://github.com/onblog/miaomiao-bar"
+        },
+        {
+          "repo": "braver/programmingfonts",
+          "stars": 1851,
+          "url": "https://github.com/braver/programmingfonts"
+        },
+        {
+          "repo": "WebPraktikos/universal-resume",
+          "stars": 1807,
+          "url": "https://github.com/WebPraktikos/universal-resume"
+        },
+        {
+          "repo": "Fenng/Tech-Doc-Style-Chinese",
+          "stars": 1749,
+          "url": "https://github.com/Fenng/Tech-Doc-Style-Chinese"
+        },
+        {
+          "repo": "kevinraymond/florilegium",
+          "stars": 1726,
+          "url": "https://github.com/kevinraymond/florilegium"
+        },
+        {
+          "repo": "cormullion/juliamono",
+          "stars": 1719,
+          "url": "https://github.com/cormullion/juliamono"
+        },
+        {
+          "repo": "LingDong-/qiji-font",
+          "stars": 1695,
+          "url": "https://github.com/LingDong-/qiji-font"
+        },
+        {
+          "repo": "yamlresume/yamlresume",
+          "stars": 1575,
+          "url": "https://github.com/yamlresume/yamlresume"
+        },
+        {
+          "repo": "Jolg42/awesome-typography",
+          "stars": 1559,
+          "url": "https://github.com/Jolg42/awesome-typography"
+        },
+        {
+          "repo": "hendurhance/ui-ux",
+          "stars": 1474,
+          "url": "https://github.com/hendurhance/ui-ux"
+        },
+        {
+          "repo": "flatlogic/sing-app",
+          "stars": 1267,
+          "url": "https://github.com/flatlogic/sing-app"
+        },
+        {
+          "repo": "tokotype/PlusJakartaSans",
+          "stars": 1146,
+          "url": "https://github.com/tokotype/PlusJakartaSans"
+        },
+        {
+          "repo": "FontManager/font-manager",
+          "stars": 1111,
+          "url": "https://github.com/FontManager/font-manager"
+        },
+        {
+          "repo": "Slicejack/bojler",
+          "stars": 1043,
+          "url": "https://github.com/Slicejack/bojler"
+        },
+        {
+          "repo": "femmebot/google-type",
+          "stars": 1023,
+          "url": "https://github.com/femmebot/google-type"
+        },
+        {
+          "repo": "yuanqing/charming",
+          "stars": 998,
+          "url": "https://github.com/yuanqing/charming"
+        },
+        {
+          "repo": "LingDong-/rrpl",
+          "stars": 961,
+          "url": "https://github.com/LingDong-/rrpl"
+        },
+        {
+          "repo": "Gaafar/dev-fonts",
+          "stars": 948,
+          "url": "https://github.com/Gaafar/dev-fonts"
+        },
+        {
+          "repo": "nevertoday/350-layout-compositions",
+          "stars": 937,
+          "url": "https://github.com/nevertoday/350-layout-compositions"
+        },
+        {
+          "repo": "zmmbreeze/lining.js",
+          "stars": 907,
+          "url": "https://github.com/zmmbreeze/lining.js"
+        },
+        {
+          "repo": "subidit/rover-resume",
+          "stars": 862,
+          "url": "https://github.com/subidit/rover-resume"
+        },
+        {
+          "repo": "DrXie/OSFCC",
+          "stars": 861,
+          "url": "https://github.com/DrXie/OSFCC"
+        },
+        {
+          "repo": "gwern/gwern.net",
+          "stars": 851,
+          "url": "https://github.com/gwern/gwern.net"
+        },
+        {
+          "repo": "zellwk/typi",
+          "stars": 851,
+          "url": "https://github.com/zellwk/typi"
+        },
+        {
+          "repo": "RandomMaerks/Overused-Grotesk",
+          "stars": 848,
+          "url": "https://github.com/RandomMaerks/Overused-Grotesk"
+        },
+        {
+          "repo": "RedMadRobot/figma-export",
+          "stars": 824,
+          "url": "https://github.com/RedMadRobot/figma-export"
+        }
+      ]
+    },
+    "copy": {
+      "label": "补查编辑校验",
+      "query": "topic:linting topic:markdown archived:false fork:false",
+      "api": "https://api.github.com/search/repositories?q=topic%3Alinting+topic%3Amarkdown+archived%3Afalse+fork%3Afalse&sort=stars&order=desc&per_page=50",
+      "search": "https://github.com/search?q=topic%3Alinting+topic%3Amarkdown+archived%3Afalse+fork%3Afalse&type=repositories&s=stars&o=desc",
+      "total": 40,
+      "incomplete": false,
+      "items": [
+        {
+          "repo": "JulianCataldo/remark-lint-frontmatter-schema",
+          "stars": 82,
+          "url": "https://github.com/JulianCataldo/remark-lint-frontmatter-schema"
+        },
+        {
+          "repo": "shinagawa-web/gomarklint",
+          "stars": 21,
+          "url": "https://github.com/shinagawa-web/gomarklint"
+        },
+        {
+          "repo": "codeclimate-community/codeclimate-markdownlint",
+          "stars": 10,
+          "url": "https://github.com/codeclimate-community/codeclimate-markdownlint"
+        },
+        {
+          "repo": "thesold/stacklint",
+          "stars": 10,
+          "url": "https://github.com/thesold/stacklint"
+        },
+        {
+          "repo": "textlint-rule/textlint-rule-period-in-list-item",
+          "stars": 8,
+          "url": "https://github.com/textlint-rule/textlint-rule-period-in-list-item"
+        },
+        {
+          "repo": "ruzickap/action-my-markdown-linter",
+          "stars": 5,
+          "url": "https://github.com/ruzickap/action-my-markdown-linter"
+        },
+        {
+          "repo": "tired-labs/tiredize",
+          "stars": 5,
+          "url": "https://github.com/tired-labs/tiredize"
+        },
+        {
+          "repo": "miy4/docker-textlint",
+          "stars": 4,
+          "url": "https://github.com/miy4/docker-textlint"
+        },
+        {
+          "repo": "mrueg/goldmark-lint",
+          "stars": 3,
+          "url": "https://github.com/mrueg/goldmark-lint"
+        },
+        {
+          "repo": "JackDevAU/Flinter",
+          "stars": 2,
+          "url": "https://github.com/JackDevAU/Flinter"
+        },
+        {
+          "repo": "Lockyc/docgraph",
+          "stars": 1,
+          "url": "https://github.com/Lockyc/docgraph"
+        },
+        {
+          "repo": "bestdeejay-design/chronos",
+          "stars": 1,
+          "url": "https://github.com/bestdeejay-design/chronos"
+        },
+        {
+          "repo": "NotTheRealWallyx/LinkSentinel",
+          "stars": 1,
+          "url": "https://github.com/NotTheRealWallyx/LinkSentinel"
+        },
+        {
+          "repo": "fchastanet/ai-linter",
+          "stars": 1,
+          "url": "https://github.com/fchastanet/ai-linter"
+        },
+        {
+          "repo": "leneti/yaml-fm-lint",
+          "stars": 1,
+          "url": "https://github.com/leneti/yaml-fm-lint"
+        },
+        {
+          "repo": "sftsrv/lynks",
+          "stars": 1,
+          "url": "https://github.com/sftsrv/lynks"
+        },
+        {
+          "repo": "astrapi69/manuscript-tools",
+          "stars": 1,
+          "url": "https://github.com/astrapi69/manuscript-tools"
+        },
+        {
+          "repo": "cuzic/markdownlint-rule-mermaid",
+          "stars": 1,
+          "url": "https://github.com/cuzic/markdownlint-rule-mermaid"
+        },
+        {
+          "repo": "guangie88/markdownlint-anson",
+          "stars": 0,
+          "url": "https://github.com/guangie88/markdownlint-anson"
+        },
+        {
+          "repo": "zack-dev-cm/antirot",
+          "stars": 0,
+          "url": "https://github.com/zack-dev-cm/antirot"
+        },
+        {
+          "repo": "DaizeDong/fleet-style",
+          "stars": 0,
+          "url": "https://github.com/DaizeDong/fleet-style"
+        },
+        {
+          "repo": "rashedmakkouk/eslint-config",
+          "stars": 0,
+          "url": "https://github.com/rashedmakkouk/eslint-config"
+        },
+        {
+          "repo": "temet-ai/ask-kit-writing",
+          "stars": 0,
+          "url": "https://github.com/temet-ai/ask-kit-writing"
+        },
+        {
+          "repo": "stokaro/unswell-action",
+          "stars": 0,
+          "url": "https://github.com/stokaro/unswell-action"
+        },
+        {
+          "repo": "u1in/loom",
+          "stars": 0,
+          "url": "https://github.com/u1in/loom"
+        },
+        {
+          "repo": "skysheri/DocValueGuard",
+          "stars": 0,
+          "url": "https://github.com/skysheri/DocValueGuard"
+        },
+        {
+          "repo": "NickCirv/markdown-lint",
+          "stars": 0,
+          "url": "https://github.com/NickCirv/markdown-lint"
+        },
+        {
+          "repo": "stokaro/unswell",
+          "stars": 0,
+          "url": "https://github.com/stokaro/unswell"
+        },
+        {
+          "repo": "winnielinnie/doc-ship-check",
+          "stars": 0,
+          "url": "https://github.com/winnielinnie/doc-ship-check"
+        },
+        {
+          "repo": "tyler36/markdownlint-demo",
+          "stars": 0,
+          "url": "https://github.com/tyler36/markdownlint-demo"
+        },
+        {
+          "repo": "armadacore/lintkb",
+          "stars": 0,
+          "url": "https://github.com/armadacore/lintkb"
+        },
+        {
+          "repo": "officialwhitebird/handoff-lint",
+          "stars": 0,
+          "url": "https://github.com/officialwhitebird/handoff-lint"
+        },
+        {
+          "repo": "goblinworkbench/check-lists",
+          "stars": 0,
+          "url": "https://github.com/goblinworkbench/check-lists"
+        },
+        {
+          "repo": "dblock/rubocop-prose",
+          "stars": 0,
+          "url": "https://github.com/dblock/rubocop-prose"
+        },
+        {
+          "repo": "c-mongan/agent-markdown-quality-pack",
+          "stars": 0,
+          "url": "https://github.com/c-mongan/agent-markdown-quality-pack"
+        },
+        {
+          "repo": "LevyBytes/LB-Markdown-Lint",
+          "stars": 0,
+          "url": "https://github.com/LevyBytes/LB-Markdown-Lint"
+        },
+        {
+          "repo": "josephbsmith/termscheck",
+          "stars": 0,
+          "url": "https://github.com/josephbsmith/termscheck"
+        },
+        {
+          "repo": "rhythmus/README.md-spec",
+          "stars": 0,
+          "url": "https://github.com/rhythmus/README.md-spec"
+        },
+        {
+          "repo": "basstal/wenlab",
+          "stars": 0,
+          "url": "https://github.com/basstal/wenlab"
+        },
+        {
+          "repo": "olohit/promptlint-cli",
+          "stars": 0,
+          "url": "https://github.com/olohit/promptlint-cli"
+        }
+      ]
+    }
+  },
+  "selected": [
+    {
+      "category": "设计规范",
+      "queryKey": "design",
+      "sourceRank": 2,
+      "repo": "VoltAgent/awesome-design-md",
+      "stars": 139870,
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "application": "把版心、字号、行高及强调色各写成一条可复用规则。跨页面检查相同功能的样式。",
+      "rank": 1
+    },
+    {
+      "category": "设计规范",
+      "queryKey": "design",
+      "sourceRank": 3,
+      "repo": "Leonxlnx/taste-skill",
+      "stars": 128820,
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "application": "用浏览器截图对比原来的抽象装饰与具体试单样件，检查遮住标题后能否辨认业务。",
+      "rank": 2
+    },
+    {
+      "category": "编辑与去模板",
+      "queryKey": "editing",
+      "sourceRank": 1,
+      "repo": "pbakaus/impeccable",
+      "stars": 125922,
+      "url": "https://github.com/pbakaus/impeccable",
+      "application": "拆开视觉评审和技术验收。首页删去重复圆角容器和无功能装饰，再测响应布局。",
+      "rank": 3
+    },
+    {
+      "category": "设计规范",
+      "queryKey": "design",
+      "sourceRank": 4,
+      "repo": "mui/material-ui",
+      "stars": 99484,
+      "url": "https://github.com/mui/material-ui",
+      "application": "借鉴控件状态清单。逐个查看筛选按钮的默认、悬停、聚焦、选中和禁用状态。",
+      "rank": 4
+    },
+    {
+      "category": "动效与图示",
+      "queryKey": "motion",
+      "sourceRank": 1,
+      "repo": "juliangarnier/anime",
+      "stars": 75687,
+      "url": "https://github.com/juliangarnier/anime",
+      "application": "将交接图按事实、起草、复核分段，允许逐步前进并直接查看终态。",
+      "rank": 5
+    },
+    {
+      "category": "编辑与去模板",
+      "queryKey": "editing",
+      "sourceRank": 2,
+      "repo": "Nutlope/hallmark",
+      "stars": 69867,
+      "url": "https://github.com/Nutlope/hallmark",
+      "application": "拿掉站名和品牌色，检查内容能否靠样件本身与通用营销页区分。",
+      "rank": 6
+    },
+    {
+      "category": "交互组件",
+      "queryKey": "component",
+      "sourceRank": 1,
+      "repo": "DavidHDev/react-bits",
+      "stars": 54155,
+      "url": "https://github.com/DavidHDev/react-bits",
+      "application": "只给当前步骤或按钮反馈添加变化，避免标题逐字跳动耽误阅读。",
+      "rank": 7
+    },
+    {
+      "category": "交互组件",
+      "queryKey": "component",
+      "sourceRank": 2,
+      "repo": "ionic-team/ionic-framework",
+      "stars": 52805,
+      "url": "https://github.com/ionic-team/ionic-framework",
+      "application": "在手机上让关闭和返回始终可触达，检查安全区和横竖屏切换。",
+      "rank": 8
+    },
+    {
+      "category": "中文与排版",
+      "queryKey": "editor",
+      "sourceRank": 1,
+      "repo": "chenglou/pretext",
+      "stars": 51189,
+      "url": "https://github.com/chenglou/pretext",
+      "application": "用真实长标题预估窄屏换行，最终仍在浏览器检查文字有没有被截断。",
+      "rank": 9
+    },
+    {
+      "category": "交互组件",
+      "queryKey": "component",
+      "sourceRank": 3,
+      "repo": "Semantic-Org/Semantic-UI",
+      "stars": 50981,
+      "url": "https://github.com/Semantic-Org/Semantic-UI",
+      "application": "把空结果信息放在筛选器附近，说明可改动的条件。",
+      "rank": 10
+    },
+    {
+      "category": "交互组件",
+      "queryKey": "component",
+      "sourceRank": 4,
+      "repo": "gradio-app/gradio",
+      "stars": 44295,
+      "url": "https://github.com/gradio-app/gradio",
+      "application": "样题演示让输入、处理动作和结果一一对应，并明确区分预置样例与实时推理。",
+      "rank": 11
+    },
+    {
+      "category": "设计规范",
+      "queryKey": "design",
+      "sourceRank": 5,
+      "repo": "saadeghi/daisyui",
+      "stars": 43192,
+      "url": "https://github.com/saadeghi/daisyui",
+      "application": "用语义颜色统一正文、次要信息和操作，单独检查浅灰底上的文字对比。",
+      "rank": 12
+    },
+    {
+      "category": "交互组件",
+      "queryKey": "component",
+      "sourceRank": 5,
+      "repo": "vuetifyjs/vuetify",
+      "stars": 41064,
+      "url": "https://github.com/vuetifyjs/vuetify",
+      "application": "大表格先显示项目、分项和总分，长证据按行展开。",
+      "rank": 13
+    },
+    {
+      "category": "设计规范",
+      "queryKey": "design",
+      "sourceRank": 6,
+      "repo": "chakra-ui/chakra-ui",
+      "stars": 40796,
+      "url": "https://github.com/chakra-ui/chakra-ui",
+      "application": "按内容何时放不下设断点。窄屏将左右两栏改成先问题、后证据。",
+      "rank": 14
+    },
+    {
+      "category": "动效与图示",
+      "queryKey": "motion",
+      "sourceRank": 2,
+      "repo": "greensock/GSAP",
+      "stars": 32192,
+      "url": "https://github.com/greensock/GSAP",
+      "application": "给动画时间线设置明确段落，切换异常分支时取消未完成的旧动画。",
+      "rank": 15
+    },
+    {
+      "category": "设计规范",
+      "queryKey": "design",
+      "sourceRank": 7,
+      "repo": "onlook-dev/onlook",
+      "stars": 28301,
+      "url": "https://github.com/onlook-dev/onlook",
+      "application": "从真实界面逐项核对主标题、图示与行动入口的边线，在截图上找错位。",
+      "rank": 16
+    },
+    {
+      "category": "交互组件",
+      "queryKey": "component",
+      "sourceRank": 7,
+      "repo": "lucide-icons/lucide",
+      "stars": 26456,
+      "url": "https://github.com/lucide-icons/lucide",
+      "application": "统一搜索、收藏、关闭图标的线宽和视框。纯图标按钮补可访问名称。",
+      "rank": 17
+    },
+    {
+      "category": "编辑与去模板",
+      "queryKey": "editing",
+      "sourceRank": 3,
+      "repo": "op7418/Humanizer-zh",
+      "stars": 24882,
+      "url": "https://github.com/op7418/Humanizer-zh",
+      "application": "把“客户出现重复发奖”改成“客户担心断网重试后会重复发奖”，保留事实强度。",
+      "rank": 18
+    },
+    {
+      "category": "动效与图示",
+      "queryKey": "motion",
+      "sourceRank": 3,
+      "repo": "jlmakes/scrollreveal",
+      "stars": 22471,
+      "url": "https://github.com/jlmakes/scrollreveal",
+      "application": "首屏和关键正文一开始就能读，滚入效果只作为次要反馈。",
+      "rank": 19
+    },
+    {
+      "category": "交互组件",
+      "queryKey": "component",
+      "sourceRank": 9,
+      "repo": "GeekyAnts/NativeBase",
+      "stars": 20363,
+      "url": "https://github.com/GeekyAnts/NativeBase",
+      "application": "以窄屏为基准检查图文顺序和触控间距，避免让长名称挤掉操作。",
+      "rank": 20
+    },
+    {
+      "category": "交互组件",
+      "queryKey": "component",
+      "sourceRank": 10,
+      "repo": "radix-ui/primitives",
+      "stars": 19783,
+      "url": "https://github.com/radix-ui/primitives",
+      "application": "详情打开后限制焦点范围，按 Esc 关闭时把焦点交回原来那一行。",
+      "rank": 21
+    },
+    {
+      "category": "动效与图示",
+      "queryKey": "motion",
+      "sourceRank": 4,
+      "repo": "nexu-io/openmotion",
+      "stars": 19767,
+      "url": "https://github.com/nexu-io/openmotion",
+      "application": "先剪出样题的开始、故障和恢复三个镜头，再检查封面能否独立识别任务。",
+      "rank": 22
+    },
+    {
+      "category": "动效与图示",
+      "queryKey": "motion",
+      "sourceRank": 5,
+      "repo": "mojs/mojs",
+      "stars": 18985,
+      "url": "https://github.com/mojs/mojs",
+      "application": "只有收藏状态确实改变才触发一次短反馈。重复点击后以最终状态为准。",
+      "rank": 23
+    },
+    {
+      "category": "交互组件",
+      "queryKey": "component",
+      "sourceRank": 11,
+      "repo": "tusen-ai/naive-ui",
+      "stars": 18644,
+      "url": "https://github.com/tusen-ai/naive-ui",
+      "application": "筛选后只更新相关结果。无结果、加载失败和没有收藏分别给出恢复动作。",
+      "rank": 24
+    },
+    {
+      "category": "交互组件",
+      "queryKey": "component",
+      "sourceRank": 12,
+      "repo": "adobe/react-spectrum",
+      "stars": 16134,
+      "url": "https://github.com/adobe/react-spectrum",
+      "application": "搜索提供明确标签和清空入口。清空后保留键盘焦点并播报结果数。",
+      "rank": 25
+    },
+    {
+      "category": "动效与图示",
+      "queryKey": "motion",
+      "sourceRank": 6,
+      "repo": "konvajs/konva",
+      "stars": 15119,
+      "url": "https://github.com/konvajs/konva",
+      "application": "流程图中的节点和时间线分层。高亮当前阶段时，其他节点保留可读标签。",
+      "rank": 26
+    },
+    {
+      "category": "交互组件",
+      "queryKey": "component",
+      "sourceRank": 15,
+      "repo": "tamagui/tamagui",
+      "stars": 14339,
+      "url": "https://github.com/tamagui/tamagui",
+      "application": "同一份内容复用桌面与移动的语义结构，避免复制两份 ID 和事件。",
+      "rank": 27
+    },
+    {
+      "category": "编辑与去模板",
+      "queryKey": "editing",
+      "sourceRank": 4,
+      "repo": "petergyang/no-ai-slop",
+      "stars": 14194,
+      "url": "https://github.com/petergyang/no-ai-slop",
+      "application": "删去每节结尾的重复总结，把“深入探索”改成能预测结果的“查看试单样件”。",
+      "rank": 28
+    },
+    {
+      "category": "动效与图示",
+      "queryKey": "motion",
+      "sourceRank": 7,
+      "repo": "formkit/auto-animate",
+      "stars": 14013,
+      "url": "https://github.com/formkit/auto-animate",
+      "application": "列表发生增删时平滑过渡。系统要求减少动态时直接切到最终布局。",
+      "rank": 29
+    },
+    {
+      "category": "交互组件",
+      "queryKey": "component",
+      "sourceRank": 16,
+      "repo": "assistant-ui/assistant-ui",
+      "stars": 13628,
+      "url": "https://github.com/assistant-ui/assistant-ui",
+      "application": "演示将请求、生成结果和人工意见分开显示，退回时仍能看见旧稿。",
+      "rank": 30
+    },
+    {
+      "category": "交互组件",
+      "queryKey": "component",
+      "sourceRank": 17,
+      "repo": "mdbootstrap/TW-Elements",
+      "stars": 13196,
+      "url": "https://github.com/mdbootstrap/TW-Elements",
+      "application": "使用折叠详情容纳补充资料，折叠标题本身要能说明展开后会看到什么。",
+      "rank": 31
+    },
+    {
+      "category": "设计规范",
+      "queryKey": "design",
+      "sourceRank": 9,
+      "repo": "stenciljs/core",
+      "stars": 13168,
+      "url": "https://github.com/stenciljs/core",
+      "application": "把可复用的方向条目定义为稳定输入，标题、来源、动作各有明确用途。",
+      "rank": 32
+    },
+    {
+      "category": "设计规范",
+      "queryKey": "design",
+      "sourceRank": 10,
+      "repo": "primer/css",
+      "stars": 13068,
+      "url": "https://github.com/primer/css",
+      "application": "对齐列表主列和右侧操作。行内可比较的数据采用一致的间距和数字宽度。",
+      "rank": 33
+    },
+    {
+      "category": "交互组件",
+      "queryKey": "component",
+      "sourceRank": 19,
+      "repo": "segmentio/evergreen",
+      "stars": 12428,
+      "url": "https://github.com/segmentio/evergreen",
+      "application": "已保存反馈短且不遮挡正文。保存失败时在原操作处留下可复查的提示。",
+      "rank": 34
+    },
+    {
+      "category": "设计规范",
+      "queryKey": "design",
+      "sourceRank": 11,
+      "repo": "markmead/hyperui",
+      "stars": 12294,
+      "url": "https://github.com/markmead/hyperui",
+      "application": "比较行式、摘要式和图文式目录。重复字段多的研究条目优先用可扫读的行。",
+      "rank": 35
+    },
+    {
+      "category": "动效与图示",
+      "queryKey": "motion",
+      "sourceRank": 8,
+      "repo": "svgdotjs/svg.js",
+      "stars": 11998,
+      "url": "https://github.com/svgdotjs/svg.js",
+      "application": "用可伸缩矢量箭头连接真实任务节点，保留文本等价说明和手机纵版。",
+      "rank": 36
+    },
+    {
+      "category": "设计规范",
+      "queryKey": "design",
+      "sourceRank": 13,
+      "repo": "mui/base-ui",
+      "stars": 11629,
+      "url": "https://github.com/mui/base-ui",
+      "application": "先让原生按钮、输入和对话框支持键盘，再叠加视觉效果。",
+      "rank": 37
+    },
+    {
+      "category": "设计规范",
+      "queryKey": "design",
+      "sourceRank": 14,
+      "repo": "material-components/material-web",
+      "stars": 11537,
+      "url": "https://github.com/material-components/material-web",
+      "application": "把多选和单选的视觉状态区分开。切换来源时保持当前查询。",
+      "rank": 38
+    },
+    {
+      "category": "设计规范",
+      "queryKey": "design",
+      "sourceRank": 15,
+      "repo": "DouyinFE/semi-design",
+      "stars": 10714,
+      "url": "https://github.com/DouyinFE/semi-design",
+      "application": "为标题、正文、注解和数字分别定义字阶，检查中文和英文项目名混排。",
+      "rank": 39
+    },
+    {
+      "category": "动效与图示",
+      "queryKey": "motion",
+      "sourceRank": 10,
+      "repo": "tweenjs/tween.js",
+      "stars": 10181,
+      "url": "https://github.com/tweenjs/tween.js",
+      "application": "进度以实际完成步骤驱动，缓动只能连接已知位置，超时不能继续跑向完成。",
+      "rank": 40
+    },
+    {
+      "category": "交互组件",
+      "queryKey": "component",
+      "sourceRank": 24,
+      "repo": "themesberg/flowbite",
+      "stars": 9415,
+      "url": "https://github.com/themesberg/flowbite",
+      "application": "分段导航对当前页提供文字或下划线标记，移动端保留同一组入口。",
+      "rank": 41
+    },
+    {
+      "category": "交互组件",
+      "queryKey": "component",
+      "sourceRank": 25,
+      "repo": "NG-ZORRO/ng-zorro-antd",
+      "stars": 9204,
+      "url": "https://github.com/NG-ZORRO/ng-zorro-antd",
+      "application": "中文数据表中将得分右对齐，过长的仓库名在分隔符附近换行。",
+      "rank": 42
+    },
+    {
+      "category": "动效与图示",
+      "queryKey": "motion",
+      "sourceRank": 11,
+      "repo": "jonobr1/two.js",
+      "stars": 8852,
+      "url": "https://github.com/jonobr1/two.js",
+      "application": "把等待、已通过、已退回绘成可区分的形状，并保留文字，黑白显示也能辨认。",
+      "rank": 43
+    },
+    {
+      "category": "动效与图示",
+      "queryKey": "motion",
+      "sourceRank": 12,
+      "repo": "kimmobrunfeldt/progressbar.js",
+      "stars": 7843,
+      "url": "https://github.com/kimmobrunfeldt/progressbar.js",
+      "application": "进度条同步显示完成数和总数。未收到结果时写明等待原因。",
+      "rank": 44
+    },
+    {
+      "category": "编辑与去模板",
+      "queryKey": "editing",
+      "sourceRank": 8,
+      "repo": "AIScientists-Dev/academic-humanizer",
+      "stars": 7534,
+      "url": "https://github.com/AIScientists-Dev/academic-humanizer",
+      "application": "让涉及金额、耗时和实测状态的文字紧邻来源、测量条件或缺口。",
+      "rank": 45
+    },
+    {
+      "category": "中文与排版",
+      "queryKey": "editor",
+      "sourceRank": 9,
+      "repo": "sivan/heti",
+      "stars": 6765,
+      "url": "https://github.com/sivan/heti",
+      "application": "检查中英文间隔、中文标点避头尾，以及长段落的行宽和行距。",
+      "rank": 46
+    },
+    {
+      "category": "编辑与去模板",
+      "queryKey": "editing",
+      "sourceRank": 10,
+      "repo": "conorbronsdon/avoid-ai-writing",
+      "stars": 6699,
+      "url": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "application": "将空泛结论改写成具体动作，复查原文中每个条件和否定语是否还在。",
+      "rank": 47
+    },
+    {
+      "category": "动效与图示",
+      "queryKey": "motion",
+      "sourceRank": 14,
+      "repo": "bendc/animateplus",
+      "stars": 5942,
+      "url": "https://github.com/bendc/animateplus",
+      "application": "用少量透明度或位移变化表达选中；连续切换时检查是否仍有残影。",
+      "rank": 48
+    },
+    {
+      "category": "中文与排版",
+      "queryKey": "editor",
+      "sourceRank": 13,
+      "repo": "shuding/react-wrap-balancer",
+      "stars": 4210,
+      "url": "https://github.com/shuding/react-wrap-balancer",
+      "application": "让短标题自然平衡换行。320 像素下检查是否留下孤字或单独的句号。",
+      "rank": 49
+    },
+    {
+      "category": "编辑与去模板",
+      "queryKey": "editing",
+      "sourceRank": 12,
+      "repo": "Nanako0129/sepia",
+      "stars": 4089,
+      "url": "https://github.com/Nanako0129/sepia",
+      "application": "逐页朗读按钮文案和说明，保留自然的中文短句，并按语境调整句长。",
+      "rank": 50
+    }
+  ],
+  "deepRead": [
+    {
+      "repo": "radix-ui/primitives",
+      "sha": "a45c1dfac45c50e0ccfb0a1f6c3b7dae16e82ef1",
+      "url": "https://github.com/radix-ui/primitives/blob/a45c1dfac45c50e0ccfb0a1f6c3b7dae16e82ef1/packages/react/dialog/src/dialog.tsx#L337-L348",
+      "finding": "DialogContent 将焦点留在已打开的对话框里，关闭时使触发控件重新获焦。若详情中的收藏触发了列表重绘，再按稳定 ID 找回对应行。"
+    },
+    {
+      "repo": "adobe/react-spectrum",
+      "sha": "0a1095a6a976069c521c96e0fab5d1ee3ec27e35",
+      "url": "https://github.com/adobe/react-spectrum/blob/0a1095a6a976069c521c96e0fab5d1ee3ec27e35/packages/react-aria-components/src/SearchField.tsx#L116-L174",
+      "finding": "SearchField 单独连接标签、输入和清除按钮，并暴露空输入状态。验收时区分“什么都没输入”与“没有匹配项”。"
+    },
+    {
+      "repo": "formkit/auto-animate",
+      "sha": "cdaef5660220f562770f84fec6733a13b97438e8",
+      "url": "https://github.com/formkit/auto-animate/blob/cdaef5660220f562770f84fec6733a13b97438e8/src/index.ts#L1165-L1185",
+      "finding": "初始化时读取减少动态偏好。对照检查普通模式和减少动态模式是否到达同一结果，尤其是超时和退回。"
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "sha": "6a5c946804d4429fbc04662917b5f1d1cd276be9",
+      "url": "https://github.com/pbakaus/impeccable/blob/6a5c946804d4429fbc04662917b5f1d1cd276be9/README.md#L17-L31",
+      "finding": "示例和评审流程把重复的图标底座、嵌套卡片等视觉惯性与可访问性、性能等技术问题分开检查。用统一样件比较两类修改。"
+    },
+    {
+      "repo": "op7418/Humanizer-zh",
+      "sha": "f4518a8eab97b8bfebc66a89d34320a89bef6930",
+      "url": "https://github.com/op7418/Humanizer-zh/blob/f4518a8eab97b8bfebc66a89d34320a89bef6930/SKILL.md#L21-L30",
+      "finding": "编辑时保留事实、归因和确定程度。将“有人咨询”写成“有人下单”属于事实错误，文案流畅不能弥补。"
+    }
+  ]
+}

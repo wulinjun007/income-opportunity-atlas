@@ -1,0 +1,8 @@
+{
+  "model": "gpt-6.2-sol",
+  "provider": "openai",
+  "output": "退回。草稿已标明仅有转述、未作承诺并给出下一步，但操作记录无法核实实际到账，请将样件改为一次重试的核对记录，附界面提示截图和重试前后的原始发奖流水，以流水判定是否重复到账。",
+  "seconds": 10.359,
+  "reported_tokens": "15,841",
+  "input_hash": "1b923ddfcf91ffed34f447e499d6d9682bc61922bab0038ca44ea2cd2fdc3e99"
+}

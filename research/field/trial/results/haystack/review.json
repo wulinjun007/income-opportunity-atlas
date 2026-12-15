@@ -1,0 +1,8 @@
+{
+  "model": "gpt-6.2-sol",
+  "provider": "openai",
+  "output": "退回。操作记录无法区分界面提示与实际到账，请将样件改为同一领奖请求的重试核验表，逐次对照界面提示和服务端原始发奖流水，核对实际入账笔数。",
+  "seconds": 19.241,
+  "reported_tokens": "19,453",
+  "input_hash": "1b923ddfcf91ffed34f447e499d6d9682bc61922bab0038ca44ea2cd2fdc3e99"
+}

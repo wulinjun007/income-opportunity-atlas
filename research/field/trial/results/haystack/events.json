@@ -1,0 +1,58 @@
+[
+  {
+    "t": 0.323,
+    "event": "local_called",
+    "count": 1
+  },
+  {
+    "t": 6.244,
+    "event": "draft_saved",
+    "sha": "a869c1f1e847e5c2c85dc340b34f6368c5ab201387026cfee57166e3b0f5fe60"
+  },
+  {
+    "t": 6.244,
+    "event": "inject_timeout_before_remote",
+    "sha": "a869c1f1e847e5c2c85dc340b34f6368c5ab201387026cfee57166e3b0f5fe60"
+  },
+  {
+    "t": 6.429,
+    "event": "timeout_observed"
+  },
+  {
+    "t": 6.43,
+    "event": "snapshot_reloaded",
+    "next": "check"
+  },
+  {
+    "t": 6.43,
+    "event": "remote_called",
+    "count": 1,
+    "sha": "a869c1f1e847e5c2c85dc340b34f6368c5ab201387026cfee57166e3b0f5fe60"
+  },
+  {
+    "t": 25.672,
+    "event": "review_saved",
+    "sha": "d451002a567c97673b0fa49395476bfcf4397443173e5548ce8069f050be4389"
+  },
+  {
+    "t": 25.675,
+    "event": "gate_breakpoint"
+  },
+  {
+    "t": 25.677,
+    "event": "snapshot_reloaded",
+    "next": "gate"
+  },
+  {
+    "t": 25.678,
+    "event": "return_saved",
+    "sha": "a869c1f1e847e5c2c85dc340b34f6368c5ab201387026cfee57166e3b0f5fe60"
+  },
+  {
+    "t": 25.679,
+    "event": "end",
+    "local_calls": 1,
+    "remote_calls": 1,
+    "returns": 1
+  }
+]

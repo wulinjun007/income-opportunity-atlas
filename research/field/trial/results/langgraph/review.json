@@ -1,0 +1,8 @@
+{
+  "model": "gpt-6.2-sol",
+  "provider": "openai",
+  "output": "退回。草稿未区分界面提示与实际到账；将样件改为含断网和重试时间点的核验表，附界面原始记录及服务端发奖流水，以流水核对实际到账笔数。",
+  "seconds": 12.201,
+  "reported_tokens": "26,750",
+  "input_hash": "1b923ddfcf91ffed34f447e499d6d9682bc61922bab0038ca44ea2cd2fdc3e99"
+}

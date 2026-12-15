@@ -1,0 +1,10 @@
+{
+  "model": "qwen3:4b",
+  "seconds": 38.283,
+  "input_tokens": 122,
+  "output_tokens": 500,
+  "stop": "length",
+  "input_hash": "727fd23482cc09497c98a40309cfba5d65f80674bd69cddf9b3323d9fdeac557",
+  "output_hash": "d563cad8fbaa11dd52e39e6e5f7e57205a862297ab94ec8630978509b5967fc7",
+  "note": "首轮自然语言输出达到上限，未得到完整六栏。调整后统一改为六栏 JSON 约束。"
+}

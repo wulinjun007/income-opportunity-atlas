@@ -1,0 +1,65 @@
+[
+  {
+    "t": 0.748,
+    "event": "local_called",
+    "count": 1
+  },
+  {
+    "t": 12.054,
+    "event": "draft_saved",
+    "sha": "a869c1f1e847e5c2c85dc340b34f6368c5ab201387026cfee57166e3b0f5fe60"
+  },
+  {
+    "t": 12.055,
+    "event": "inject_timeout_before_remote",
+    "sha": "a869c1f1e847e5c2c85dc340b34f6368c5ab201387026cfee57166e3b0f5fe60"
+  },
+  {
+    "t": 12.236,
+    "event": "timeout_observed"
+  },
+  {
+    "t": 12.236,
+    "event": "restore",
+    "next": "check"
+  },
+  {
+    "t": 12.238,
+    "event": "sqlite_skip_write"
+  },
+  {
+    "t": 12.242,
+    "event": "remote_called",
+    "count": 1,
+    "sha": "a869c1f1e847e5c2c85dc340b34f6368c5ab201387026cfee57166e3b0f5fe60"
+  },
+  {
+    "t": 22.602,
+    "event": "review_saved",
+    "sha": "022a4f508fede50449dd3e7d43d5d9b05e34823daea4674249ff86d3a6e38f94"
+  },
+  {
+    "t": 22.945,
+    "event": "gate_waiting"
+  },
+  {
+    "t": 22.949,
+    "event": "sqlite_skip_write"
+  },
+  {
+    "t": 22.95,
+    "event": "sqlite_skip_check"
+  },
+  {
+    "t": 22.952,
+    "event": "return_saved",
+    "sha": "a869c1f1e847e5c2c85dc340b34f6368c5ab201387026cfee57166e3b0f5fe60"
+  },
+  {
+    "t": 22.959,
+    "event": "end",
+    "local_calls": 1,
+    "remote_calls": 1,
+    "returns": 1
+  }
+]

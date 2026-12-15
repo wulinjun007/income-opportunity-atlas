@@ -1,109 +1,273 @@
 <!doctype html>
 <html lang="zh-CN">
   <head>
-    <meta charset="UTF-8" />
+    <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="light" />
-    <meta name="theme-color" content="#f6f7f9" />
-    <meta name="description" content="一份可追溯的副业与收入机会图谱。区分本人表达、历史候选和平台调查，连接全球一手资料与开源项目，把想法变成可以验证的选择。" />
-    <meta property="og:title" content="副业与收入机会图谱" />
-    <meta property="og:description" content="把想法，变成可验证的选择。" />
-    <title>副业与收入机会图谱 · Opportunity Atlas</title>
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b67e3'/%3E%3Ccircle cx='32' cy='32' r='15' fill='none' stroke='white' stroke-width='6'/%3E%3Ccircle cx='32' cy='32' r='4' fill='white'/%3E%3C/svg%3E" />
-    <link rel="stylesheet" href="./styles.css" />
-    <script src="./data.js" defer></script>
-    <script src="./app.js" defer></script>
+    <title>副业机会图谱 · 从第一笔试单开始</title>
+    <meta
+      name="description"
+      content="从游戏交互、知识产品到线下经营，对照 17 条收入方向，拆解一笔试单，算清全部工时。"
+    />
+    <meta
+      property="og:image"
+      content="https://wulinjun007.github.io/income-opportunity-atlas/media/claim.webp"
+    />
+    <link rel="icon" href="media/mark.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="data.js"></script>
+    <script defer src="app.js"></script>
+    <script defer src="case.js"></script>
   </head>
-  <body>
-    <a class="skip-link" href="#main">跳到正文</a>
-    <header class="site-header" id="top">
-      <div class="header-shell">
-        <a class="brand" href="#top" aria-label="副业与收入机会图谱，回到顶部">
-          <span class="brand-mark" aria-hidden="true"><span></span></span>
-          <span class="brand-copy"><strong>机会图谱</strong><small>OPPORTUNITY ATLAS</small></span>
-        </a>
-        <nav class="desktop-nav" aria-label="主导航">
-          <a href="#ideas">探索机会</a>
-          <a href="#world">全球参照</a>
-          <a href="#github">开源项目</a>
-          <a href="#method">判断方法</a>
+  <body id="top">
+    <a class="skip" href="#main">跳至正文</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#top"
+          ><img src="media/mark.svg" alt="" width="27" height="27" />副业图谱</a
+        >
+        <nav id="mobileNav">
+          <a href="#ideas">机会库</a><a href="#case">试单练习</a
+          ><a href="#cost">算一笔账</a><a href="./lab.html">AI 工作台</a
+          ><a href="#world">资料库</a>
         </nav>
-        <a class="header-save" href="#shortlist"><span class="bookmark-mini" aria-hidden="true">✦</span> 我的清单 <span id="headerSavedCount" class="header-count">0</span></a>
-        <button class="menu-button" id="menuButton" type="button" aria-controls="mobileNav" aria-expanded="false" aria-label="展开导航">
-          <span></span><span></span>
+        <a class="saved" href="#shortlist"
+          >我的清单 <b id="headerSavedCount">0</b></a
+        >
+        <button
+          id="menuButton"
+          aria-controls="mobileNav"
+          aria-expanded="false"
+          aria-label="展开导航"
+        >
+          <i></i><i></i>
         </button>
       </div>
-      <nav class="mobile-nav" id="mobileNav" aria-label="移动端导航" hidden>
-        <a href="#ideas">探索机会</a><a href="#world">全球参照</a><a href="#github">开源项目</a><a href="#method">判断方法</a><a href="#shortlist">我的清单</a>
-      </nav>
     </header>
-
     <main id="main">
-      <section class="hero section-shell" aria-labelledby="heroTitle">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-line"></span> 一份持续校准的个人机会研究档案 <span class="eyebrow-date">2026 / 12</span></div>
-          <h1 id="heroTitle">把想法，<br /><span>变成可验证的<br class="mobile-break" />选择。</span></h1>
-          <p>设计服务、知识产品、AI 工具、内容创作、线下小生意，都放回同一张地图。先分清它从哪里来，再看谁会付费、交付什么，以及下一步该验证什么。</p>
-          <div class="hero-actions"><a class="button button-primary" href="#ideas">开始探索 <span aria-hidden="true">↗</span></a><a class="button button-text" href="#method">了解判断方法 <span aria-hidden="true">→</span></a></div>
-          <div class="hero-meta"><span class="meta-pip"></span> 公开研究版 <span class="meta-separator">/</span> 不含私人材料或收益承诺</div>
-        </div>
-        <div class="hero-art" aria-hidden="true">
-          <div class="orbit orbit-outer"></div><div class="orbit orbit-middle"></div><div class="orbit orbit-inner"></div>
-          <div class="art-core"><span class="art-core-ring"></span><span class="art-core-dot"></span></div>
-          <div class="art-note art-note-one"><span class="art-kicker">SIGNAL</span><strong>从哪里来</strong><small>原话 · 候选 · 调查</small></div>
-          <div class="art-note art-note-two"><span class="art-kicker">MECHANISM</span><strong>怎样交换价值</strong><small>买方 · 交付 · 成本</small></div>
-          <div class="art-note art-note-three"><span class="art-kicker">PROOF</span><strong>什么才算验证</strong><small>报价 · 成交 · 复购</small></div>
-          <span class="art-star art-star-a">✦</span><span class="art-star art-star-b">✦</span>
-        </div>
-      </section>
-
-      <section class="metrics-strip" aria-label="图谱概览">
-        <div class="section-shell metrics-grid">
-          <div class="metric"><span class="metric-value" id="ideasCount">—</span><span class="metric-label">条历史方向</span></div>
-          <div class="metric"><span class="metric-value" id="resourcesCount">—</span><span class="metric-label">份全球一手资料</span></div>
-          <div class="metric"><span class="metric-value">03</span><span class="metric-label">种来源层级</span></div>
-          <div class="metric-note">每个数字都是目录数量，<br />不代表成交量或成功率。</div>
-        </div>
-      </section>
-
-      <section class="signal-section section-shell" aria-labelledby="signalTitle">
-        <div class="section-head narrow-head"><div class="section-index">01 / READ THE SIGNAL</div><h2 id="signalTitle">先看来源，再谈机会。</h2><p>过去说过、文档列过、仅仅调查过，这三种状态需要不同的下一步。页面会把它们直接标在每张机会卡上。</p></div>
-        <div class="signal-grid">
-          <article class="signal-card"><span class="signal-num">01</span><div class="signal-icon signal-icon-blue">●</div><h3>本人表达</h3><p>能回到本人原话或明确的研究请求。证明它曾进入你的思考，不证明市场已买单。</p><span class="signal-foot">先写出最小可交付物 <span aria-hidden="true">↗</span></span></article>
-          <article class="signal-card"><span class="signal-num">02</span><div class="signal-icon signal-icon-gray">◆</div><h3>历史候选</h3><p>归档、方案或头脑风暴里出现过。需要再确认当时的上下文和今天是否仍值得做。</p><span class="signal-foot">先确认想法与适用条件 <span aria-hidden="true">↗</span></span></article>
-          <article class="signal-card"><span class="signal-num">03</span><div class="signal-icon signal-icon-sand">◇</div><h3>平台调查</h3><p>为理解别人如何经营而研究。榜单、热门搜索和平台收入不自动成为自己的项目。</p><span class="signal-foot">先找相似买方与真实交易 <span aria-hidden="true">↗</span></span></article>
-        </div>
-      </section>
-
-      <section class="explore-section" id="ideas" aria-labelledby="ideasTitle">
-        <div class="section-shell">
-          <div class="section-head explore-head"><div><div class="section-index">02 / THE OPPORTUNITY MAP</div><h2 id="ideasTitle">探索每一种可能。</h2><p>把方向还原成具体的买方、交付和待验证问题。点击卡片查看完整说明。</p></div><div class="explore-decoration" aria-hidden="true"><i></i><i></i><i></i></div></div>
-          <div class="filters-panel" aria-label="机会筛选">
-            <div class="filter-top"><label class="search-field"><span class="search-symbol" aria-hidden="true">⌕</span><span class="sr-only">搜索机会</span><input id="ideaSearch" type="search" autocomplete="off" placeholder="搜索方向、买方或赚钱机制" /><span class="search-shortcut" aria-hidden="true">⌘ K</span></label><span class="result-count" id="resultCount" role="status" aria-live="polite"></span></div>
-            <div class="filter-row"><span class="filter-label">方向</span><div class="category-list" id="categoryFilters" role="group" aria-label="按方向筛选"></div></div>
-            <div class="filter-row"><span class="filter-label">来源</span><div class="signal-filters" id="signalFilters" role="group" aria-label="按来源筛选"><button type="button" class="active" data-signal="全部" aria-pressed="true">全部</button><button type="button" data-signal="本人表达" aria-pressed="false">本人表达</button><button type="button" data-signal="历史候选" aria-pressed="false">历史候选</button><button type="button" data-signal="平台调查" aria-pressed="false">平台调查</button></div></div>
+      <section class="wrap lead">
+        <div>
+          <p class="tag">游戏交互设计 · 模拟委托</p>
+          <h1>这单，<br />值得接吗？</h1>
+          <p class="intro">“领奖时断网，再点会多发一份吗？”</p>
+          <p>从这条咨询开始，看看哪些问题你能回答，哪些需要请工程师查证。</p>
+          <div class="actions">
+            <a class="button" href="#case">拆解这笔试单</a
+            ><a class="more" href="#ideas"
+              >浏览 <span id="ideasCount">17</span> 个方向 ›</a
+            >
           </div>
-          <div class="ideas-grid" id="ideasGrid" aria-live="polite"></div>
-          <div class="empty-state" id="emptyState" hidden><div class="empty-symbol">⌕</div><h3>暂时没有匹配的方向</h3><p>换一个关键词，或清除筛选条件再看。</p><button class="button button-primary" type="button" id="resetFilters">清除筛选</button></div>
+        </div>
+        <figure>
+          <img
+            src="media/claim.webp"
+            alt="领奖流程设计示例，原型纸上摆着蓝色礼盒、一枚金币和铅笔"
+            width="1536"
+            height="1024"
+            fetchpriority="high"
+          />
+          <button id="watch" aria-haspopup="dialog">
+            <svg viewBox="0 0 22 22" width="21" height="21" aria-hidden="true">
+              <circle cx="11" cy="11" r="10" fill="currentColor" />
+              <path d="M9 6.5v9l7-4.5Z" fill="white" />
+            </svg>
+            看演示 · 24 秒
+          </button>
+        </figure>
+      </section>
+      <section class="shade" id="ideas">
+        <div class="wrap block">
+          <div class="split">
+            <div>
+              <h2>机会库</h2>
+              <p>找出可能付费的人，选一件具体的事试做。</p>
+            </div>
+            <label class="search"
+              ><svg
+                width="22"
+                viewBox="0 0 26 26"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="7.8" />
+                <path d="m17 17 6 6" /></svg
+              ><input
+                id="ideaSearch"
+                type="search"
+                aria-label="搜索方向、买方、交付物"
+                placeholder="搜索方向或买方"
+              /><kbd>⌘ K</kbd></label
+            >
+          </div>
+          <div class="filters">
+            <div id="categoryFilters" role="group" aria-label="方向"></div>
+            <div id="signalFilters" role="group" aria-label="历史来源">
+              <button data-signal="全部" aria-pressed="true">全部来源</button
+              ><button data-signal="本人表达">本人表达</button
+              ><button data-signal="历史候选">历史候选</button
+              ><button data-signal="平台调查">平台调查</button>
+            </div>
+          </div>
+          <div class="hint">
+            <span id="resultCount" role="status"></span>
+            <details>
+              <summary>如何区分来源</summary>
+              <p>
+                本人表达指曾明确提过想法或研究请求。历史候选来自旧清单。平台调查只记录了解过的生意。以下买方、交付和收费方式均需通过真实订单核实，主业单列供比较。
+              </p>
+            </details>
+          </div>
+          <div id="ideasGrid"></div>
+          <div id="emptyState" hidden>
+            <h3>没有找到这个方向</h3>
+            <button id="resetFilters" class="button">清除筛选</button>
+          </div>
+          <div id="shortlist" class="split">
+            <div>
+              <h3>我的清单</h3>
+              <p id="savedStatus"></p>
+              <button class="link" id="exportShortlist">导出清单 JSON ↓</button>
+            </div>
+            <div id="shortlistContent"></div>
+          </div>
         </div>
       </section>
-
-      <section class="shortlist-section section-shell" id="shortlist" aria-labelledby="shortlistTitle">
-        <div class="shortlist-panel"><div class="shortlist-copy"><div class="section-index">03 / YOUR SHORTLIST</div><h2 id="shortlistTitle">把值得复查的，留在一处。</h2><p>收藏只保存在这台浏览器；它是一份待验证清单，不会自动得出“最赚钱”的排名。</p><div class="shortlist-actions"><button class="button button-dark" id="exportShortlist" type="button">导出我的清单 <span aria-hidden="true">↓</span></button><span class="saved-status" id="savedStatus"></span></div></div><div class="shortlist-content" id="shortlistContent"></div></div>
+      <section class="wrap block" id="case">
+        <div class="split">
+          <div>
+            <p class="tag">游戏 UX 试单练习</p>
+            <h2>看见两次，领到几次？</h2>
+          </div>
+          <button class="link" id="watch2">播放无声短片 ↗</button>
+        </div>
+        <p class="caption">
+          切换模拟记录，对照提示次数和实际流水，看看该接哪部分工作。
+        </p>
+        <div class="switch" id="cases" role="group" aria-label="证据情况">
+          <button aria-pressed="true">只有咨询</button><button>入账一次</button
+          ><button>入账两次</button>
+        </div>
+        <div class="casebody">
+          <div class="stage" id="stage"></div>
+          <div class="explain" id="explain" aria-live="polite"></div>
+        </div>
+        <div class="reply">
+          <div>
+            <h3>给委托方的回复草稿</h3>
+            <p id="reply"></p>
+          </div>
+          <button class="button" id="draft">下载试单说明 ↓</button>
+        </div>
+        <div class="jump">
+          <span>让 AI 先整理材料，谁来查漏？</span
+          ><a href="./lab.html">看三次实测和退回过程 ›</a>
+        </div>
       </section>
-
-      <section class="resources-section" id="world" aria-labelledby="worldTitle">
-        <div class="section-shell"><div class="section-head split-head"><div><div class="section-index">04 / A GLOBAL LENS</div><h2 id="worldTitle">放进全球市场，<br />看清适用边界。</h2></div><p>平台订单、商品费用、内容政策和客户发现方法，各能回答不同问题。这里保留发布者原始入口与地区限制，不借别人的数据推断自己的收益。</p></div><div class="resource-grid" id="resourceGrid"></div><div class="resource-note"><span class="note-dot"></span> 平台规则可能变化。正式报价、上架或发布前，请再次打开原始页面核对。</div></div>
+      <section class="shade" id="cost">
+        <div class="wrap block money">
+          <div>
+            <h2>这笔单，<br />一小时能留多少？</h2>
+            <p>
+              报价和回款分开算。获客、沟通、制作、返工都要记时。金额单位为人民币。
+            </p>
+            <button class="link" id="example">代入一组演算数字</button>
+            <button class="link" id="clear">清空</button>
+            <p id="scenario">等待输入，数据只在当前页面计算。</p>
+          </div>
+          <form id="calc">
+            <div id="inputs"></div>
+            <output id="answer" aria-live="polite"></output>
+          </form>
+        </div>
       </section>
-
-      <section class="github-section section-shell" id="github" aria-labelledby="githubTitle"><div class="section-head split-head"><div><div class="section-index">05 / OPEN SOURCE TOOLBOX</div><h2 id="githubTitle">开源项目，是方法线索。</h2></div><p>这些仓库能帮助组织想法、搭建工具或学习流程。Star 表示关注度，不代表商业质量，也不等于市场需求。链接指向项目原仓库。</p></div><div class="github-grid" id="githubGrid"></div><div class="github-footer"><span>本任务完整的 GitHub Top 20 查询与筛选口径见<a href="https://github.com/wulinjun007/income-opportunity-atlas/blob/main/research/github-top20.md" target="_blank" rel="noopener noreferrer">项目研究记录</a>。</span><a href="https://github.com/search?q=topic%3Astartup-ideas+archived%3Afalse+fork%3Afalse&type=repositories&s=stars&o=desc" target="_blank" rel="noopener noreferrer">查看原始排序 <span aria-hidden="true">↗</span></a></div></section>
-
-      <section class="method-section" id="method" aria-labelledby="methodTitle"><div class="section-shell method-layout"><div class="method-intro"><div class="section-index">06 / FROM IDEA TO EVIDENCE</div><h2 id="methodTitle">好问题，比<br />漂亮预测更有用。</h2><p>每条方向都用同一组问题审视，直到出现真实的购买、交付和成本记录。缺失的数据保持空白。</p><a href="#ideas" class="button button-text">回到机会库 <span aria-hidden="true">↑</span></a></div><div class="method-steps"><div class="method-step"><span>01</span><div><h3>先确定是谁的问题</h3><p>使用者、受益者与付款者可能不是同一个人。先找他们目前的替代方案。</p></div></div><div class="method-step"><span>02</span><div><h3>再界定一次交付</h3><p>写清输入、输出、验收、修改边界和收款方式，避免把整个行业当成一个订单。</p></div></div><div class="method-step"><span>03</span><div><h3>算完整成本</h3><p>把获客、沟通、制作、返工、平台费和本人时间放进同一笔账。</p></div></div><div class="method-step"><span>04</span><div><h3>用交易更新判断</h3><p>兴趣、询价、付款、复购支持不同强度的结论；一次成交不证明稳定盈利。</p></div></div></div></div></section>
+      <section id="method" class="wrap block">
+        <h2>什么时候可以开工？</h2>
+        <div class="steps">
+          <article>
+            <h3>先确认上一次</h3>
+            <p>
+              请对方回忆上次发生的时间、现有处理办法和损失。只担心未来出错，可以先提供一页检查清单。
+            </p>
+          </article>
+          <article>
+            <h3>约定一笔交付</h3>
+            <p>
+              写清谁验收、一次复核看什么、允许几次修改。没有数据权限就只看可见流程，工程结论留待查证。
+            </p>
+          </article>
+          <article>
+            <h3>结清再复盘</h3>
+            <p>
+              核对实际到账、退款、工时和售后。下一位独立买方是否愿意再付一次钱，决定是否值得做成固定服务。
+            </p>
+          </article>
+        </div>
+        <a class="more" href="review.html">用风险清单复核判断 ›</a>
+      </section>
+      <section id="world" class="shade">
+        <div class="wrap block">
+          <h2>资料库</h2>
+          <p>各地的成本和规则不同。先看适用范围，再读发布者原文。</p>
+          <details class="resources" id="papers">
+            <summary>全球一手资料 <small id="resourcesCount"></small></summary>
+            <div id="resourceGrid"></div>
+          </details>
+          <details class="resources" id="github">
+            <summary>开源工具 <small>12</small></summary>
+            <div id="githubGrid"></div>
+          </details>
+          <a class="jump" href="./lab.html"
+            >自动化工作台与复现说明<span>查看排名 ›</span></a
+          >
+        </div>
+      </section>
     </main>
-
-    <footer class="site-footer"><div class="section-shell footer-grid"><div><a class="footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><span></span></span> 副业与收入机会图谱</a><p>一份公开、可追溯、持续校准的探索地图。</p></div><div class="footer-links"><a href="#ideas">探索机会</a><a href="#world">全球参照</a><a href="#github">开源项目</a><a href="#method">判断方法</a></div><div class="footer-bottom"><span>资料核对：2026 年 12 月 13 日</span><span>研究与设计仅用于机会判断，不构成收益承诺。</span><a href="#top">返回顶部 ↑</a></div></div></footer>
-
-    <dialog class="idea-dialog" id="ideaDialog" aria-labelledby="dialogTitle"><div class="dialog-shell"><div class="dialog-top"><span class="dialog-label" id="dialogCategory"></span><button class="dialog-close" id="dialogClose" type="button" aria-label="关闭详情">×</button></div><div id="dialogBody"></div></div></dialog>
-    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <footer class="wrap">
+      <span>副业图谱　2026.12.16</span><a href="review.html">方法与证据</a
+      ><a
+        href="https://github.com/wulinjun007/income-opportunity-atlas/blob/main/research/field/design-50.md"
+        >设计参考 ↗</a
+      ><a
+        href="https://github.com/wulinjun007/income-opportunity-atlas/blob/main/research/github-top20.md"
+        >早期项目调研 ↗</a
+      ><a href="#top">返回顶部 ↑</a>
+    </footer>
+    <dialog id="ideaDialog" aria-labelledby="dialogTitle">
+      <div class="dialog-shell">
+        <div class="dialog-top">
+          <span id="dialogCategory"></span
+          ><button id="dialogClose" aria-label="关闭详情">×</button>
+        </div>
+        <div id="dialogBody"></div>
+      </div>
+    </dialog>
+    <dialog id="movie" aria-label="领奖流程短片">
+      <div class="dialog-top">
+        <span>领奖时断了网 · 模拟演示</span
+        ><button aria-label="关闭视频">×</button>
+      </div>
+      <video
+        controls
+        playsinline
+        preload="none"
+        poster="media/poster.webp"
+        src="media/claim.mp4"
+        aria-label="24 秒无声演示，文字版见试单练习"
+      >
+        <track
+          kind="captions"
+          srclang="zh"
+          src="media/claim.vtt"
+          label="中文"
+        />
+      </video>
+      <p>
+        同一笔请求，先查流水，再决定改反馈还是排查发奖。<a href="#case"
+          >查看文字版</a
+        >
+      </p>
+    </dialog>
+    <div role="status" id="toast"></div>
   </body>
 </html>

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI 工作台 · 副业图谱</title>
+    <link rel="icon" href="media/mark.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="reading.css" />
+    <script src="catalog.js" defer></script>
+    <script src="lab.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">跳至正文</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="./index.html"
+          ><img src="media/mark.svg" alt="" width="27" />副业图谱</a
+        ><a href="#rank">选工具</a><a href="#flow">看交接</a
+        ><a href="#run">试跑</a>
+      </div>
+    </header>
+    <main id="main">
+      <div class="wrap block">
+        <p class="tag">AI 工作台　/　游戏 UX 模拟委托</p>
+        <h1>给草稿多一次复核，<br />能发现什么？</h1>
+        <p class="dek">
+          工作室担心断网会重复发奖。单模型填完了六栏，却把客户要提供的操作记录当成交付物。三次远程复核都要求对照发奖流水。
+        </p>
+        <div class="actions">
+          <a class="button" href="#flow">逐步看任务交接</a
+          ><a href="#run">复现实验 ›</a>
+        </div>
+      </div>
+      <section id="rank" class="shade">
+        <div class="wrap block">
+          <h2>20 个工作流，按试单需求排序</h2>
+          <p class="dek">
+            业务适配 40、本地与远程协同 30、追踪恢复 20、维护许可
+            10。分数是对同一任务的判断，同分才看
+            Stars。前三为本机编排框架，想先看图形界面可展开第 5、11、16 项。
+          </p>
+          <div class="filters">
+            <a
+              href="https://github.com/wulinjun007/income-opportunity-atlas/blob/main/research/workflows/ranking.md"
+              >检索记录与评分依据 ↗</a
+            ><label
+              >查看范围　<select id="subset">
+                <option value="0">全部项目</option>
+                <option value="1">做过试跑</option>
+                <option value="2">有界面原图</option>
+              </select></label
+            >
+          </div>
+          <div class="ranking titles">
+            <span>排名</span><span>项目与协作方式</span><span>适配</span
+            ><span>协同</span><span>恢复</span><span>维护</span
+            ><span>总分</span>
+          </div>
+          <div id="ranks"></div>
+          <p class="footnote">
+            2026 年 12 月 13
+            日检索。展开可看机制示意、版本、原始文档和试跑指令。配图由原发布者提供，只说明文档所示界面。未试跑的项目不能从特性列表推断可靠性。
+          </p>
+        </div>
+      </section>
+      <section class="wrap block" id="flow">
+        <p class="tag">交互演示 · 预设路径，不调用模型</p>
+        <h2>请求超时了，该从哪一步继续？</h2>
+        <p>
+          三条路径用同一份咨询。选择情形，再从第一步走一次。点步骤名称也能直接跳转。
+        </p>
+        <div class="switch" id="routes" role="group" aria-label="分支选择">
+          <button>正常执行</button><button>模型超时</button
+          ><button>人工退回</button>
+        </div>
+        <div id="track"></div>
+        <div class="readout">
+          <div id="detail" aria-live="polite"></div>
+          <div class="actions">
+            <button class="link" id="back">上一步</button
+            ><button class="button" id="next">下一步</button>
+          </div>
+        </div>
+        <p>
+          原始咨询和本地草稿分别保留。模型选择由脚本预先指定，真人决定补件还是结束。演示中的通过、退回是预设选择。
+        </p>
+      </section>
+      <section id="run" class="shade">
+        <div class="wrap block">
+          <p class="tag">真实模型调用 · 每条工作流一次</p>
+          <h2>多花的时间，换回了什么？</h2>
+          <div class="twocol">
+            <div>
+              <h3>本机初稿</h3>
+              <blockquote>
+                “用户首次领奖后断网重试的完整操作记录（含断网时间点、重试时间点）”
+              </blockquote>
+              <p>这是要向对方索取的材料。它无法单独说明到账笔数。</p>
+            </div>
+            <div>
+              <h3>加入复核后</h3>
+              <blockquote>
+                改交一张核验表，把同一领取标识下的界面时间、请求时间、实际入账笔数排在一起。
+              </blockquote>
+              <p>
+                这一版是依据审稿意见整理的样件。未取得日志的格子保留“待核对”。
+              </p>
+            </div>
+          </div>
+          <div class="times">
+            <div><span>单模型</span><i style="--t: 26.59%"></i>6.829 秒</div>
+            <div>
+              <span>LangGraph</span><i style="--t: 74.19%"></i>19.051 秒
+            </div>
+            <div><span>CrewAI</span><i style="--t: 89.41%"></i>22.959 秒</div>
+            <div><span>Haystack</span><i style="--t: 100%"></i>25.679 秒</div>
+          </div>
+          <p class="footnote">
+            单模型只计本机生成。其余包含启动编排、受控超时、恢复、远程审稿和脚本模拟退回。后两次有并发，时间不能用来评定框架快慢。三次均为同一远程模型，复核意见相关。
+          </p>
+          <h3>独立补测 · 发出后没有回执</h3>
+          <p>
+            真实 Ollama 端点读超时设为 1 毫秒。客户端约 1.219
+            毫秒后超时，第二次尝试在发送前被 SQLite
+            拦住。只确认发出一次，服务端是否完成未知。
+          </p>
+          <div class="actions">
+            <a class="button" href="research/field/trial.zip" download
+              >下载本地试跑包 ↓</a
+            ><a
+              href="https://github.com/wulinjun007/income-opportunity-atlas/blob/main/research/field/trial/report.md"
+              >核对模型、计时与日志 ↗</a
+            >
+          </div>
+          <p>
+            解压后在目录执行
+            <code>python3 -B verify.py</code> 可离线核对记录。真实重跑需配置
+            Ollama、已登录的 Codex CLI 和 Python
+            环境，会使用账户额度。页面只提供演示与复现材料。
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a href="./index.html#case">回到试单练习</a
+      ><a href="review.html">复核接单判断</a><a href="#top">回到顶部 ↑</a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,2572 @@
+[
+ {
+  "kind": "repositories",
+  "query": "topic:ai-agents topic:workflow archived:false fork:false",
+  "url": "https://api.github.com/search/repositories?q=topic%3Aai-agents+topic%3Aworkflow+archived%3Afalse+fork%3Afalse&per_page=20&sort=stars&order=desc",
+  "at": "2026-12-13T18:14:56.886197+08:00",
+  "total": 2028,
+  "incomplete": false,
+  "items": [
+   {
+    "name": "kestra",
+    "full_name": "kestra-io/kestra",
+    "html_url": "https://github.com/kestra-io/kestra",
+    "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
+    "fork": false,
+    "pushed_at": "2026-12-12T23:09:21Z",
+    "stargazers_count": 30498,
+    "archived": false
+   },
+   {
+    "name": "activepieces",
+    "full_name": "activepieces/activepieces",
+    "html_url": "https://github.com/activepieces/activepieces",
+    "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
+    "fork": false,
+    "pushed_at": "2026-12-13T10:13:54Z",
+    "stargazers_count": 26053,
+    "archived": false
+   },
+   {
+    "name": "agency-agents-zh",
+    "full_name": "jnMetaCode/agency-agents-zh",
+    "html_url": "https://github.com/jnMetaCode/agency-agents-zh",
+    "description": "🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原创智能体（小红书/抖音/微信/飞书/钉钉/Qt 上位机/机械设计）。搭配编排器 agency-orchestrator，一句话即可让多位专家按 DAG 自动协作。",
+    "fork": false,
+    "pushed_at": "2026-12-02T09:29:47Z",
+    "stargazers_count": 22674,
+    "archived": false
+   },
+   {
+    "name": "agent-autoloop",
+    "full_name": "KKKKhazix/agent-autoloop",
+    "html_url": "https://github.com/KKKKhazix/agent-autoloop",
+    "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
+    "fork": false,
+    "pushed_at": "2026-12-13T10:07:22Z",
+    "stargazers_count": 7375,
+    "archived": false
+   },
+   {
+    "name": "awesome-ai-tools",
+    "full_name": "mahseema/awesome-ai-tools",
+    "html_url": "https://github.com/mahseema/awesome-ai-tools",
+    "description": "A curated list of Artificial Intelligence Top Tools",
+    "fork": false,
+    "pushed_at": "2025-12-31T14:46:19Z",
+    "stargazers_count": 6707,
+    "archived": false
+   },
+   {
+    "name": "eko",
+    "full_name": "FellouAI/eko",
+    "html_url": "https://github.com/FellouAI/eko",
+    "description": "Eko (Eko Keeps Operating) - Build Production-ready Agentic Workflow with Natural Language - eko.fellou.ai",
+    "fork": false,
+    "pushed_at": "2026-03-03T10:22:49Z",
+    "stargazers_count": 4964,
+    "archived": false
+   },
+   {
+    "name": "qiushi-skill",
+    "full_name": "HughYau/qiushi-skill",
+    "html_url": "https://github.com/HughYau/qiushi-skill",
+    "description": "Qiushi-Skill: Build agents that investigate first, focus on the main contradiction, validate in practice, and keep pushing until the work is actually done. 求是Skill——从经典唯物辩证法与实践哲学中提炼出一条总原则和九大方法论工具武装AI大脑。",
+    "fork": false,
+    "pushed_at": "2026-12-04T12:25:43Z",
+    "stargazers_count": 3994,
+    "archived": false
+   },
+   {
+    "name": "pro-workflow",
+    "full_name": "rohitg00/pro-workflow",
+    "html_url": "https://github.com/rohitg00/pro-workflow",
+    "description": "Claude Code learns from your corrections: self-correcting memory that compounds over 50+ sessions. Context engineering, parallel worktrees, agent teams, and 17 battle-tested skills.",
+    "fork": false,
+    "pushed_at": "2026-12-12T19:21:11Z",
+    "stargazers_count": 2986,
+    "archived": false
+   },
+   {
+    "name": "agency-orchestrator",
+    "full_name": "jnMetaCode/agency-orchestrator",
+    "html_url": "https://github.com/jnMetaCode/agency-orchestrator",
+    "description": "🚀 One sentence → your one-person company of AI experts → complete deliverable in minutes. 276 CN + 184 EN + 5 more languages (ko/ru/pt-BR/id/ar) · zero-code YAML · auto-verified acceptance · Web Studio / Desktop / Docker · 15 LLM providers (11 key-free). 一句话组建你的「一人公司」AI 专家团队，几分钟交付完整方案；验收自动核验，网页 / 桌面 / Docker 全渠道。",
+    "fork": false,
+    "pushed_at": "2026-12-03T14:19:59Z",
+    "stargazers_count": 2557,
+    "archived": false
+   },
+   {
+    "name": "CGraph",
+    "full_name": "ChunelFeng/CGraph",
+    "html_url": "https://github.com/ChunelFeng/CGraph",
+    "description": "【A common used C++ & Python DAG framework】 一个通用的、无三方依赖的、跨平台的、收录于awesome-cpp的、基于流图的并行计算框架。欢迎star & fork & 交流",
+    "fork": false,
+    "pushed_at": "2026-11-23T15:43:22Z",
+    "stargazers_count": 2323,
+    "archived": false
+   },
+   {
+    "name": "jido",
+    "full_name": "agentjido/jido",
+    "html_url": "https://github.com/agentjido/jido",
+    "description": "🤖 Autonomous agent framework for Elixir. Built for distributed, autonomous behavior and dynamic workflows.",
+    "fork": false,
+    "pushed_at": "2026-12-13T01:45:46Z",
+    "stargazers_count": 1947,
+    "archived": false
+   },
+   {
+    "name": "agents",
+    "full_name": "inkeep/agents",
+    "html_url": "https://github.com/inkeep/agents",
+    "description": "Create AI Agents in a No-Code Visual Builder or TypeScript SDK with full 2-way sync. For shipping AI assistants and multi-agent AI workflows.",
+    "fork": false,
+    "pushed_at": "2026-12-12T00:27:40Z",
+    "stargazers_count": 1512,
+    "archived": false
+   },
+   {
+    "name": "claude-workflow-v2",
+    "full_name": "CloudAI-X/claude-workflow-v2",
+    "html_url": "https://github.com/CloudAI-X/claude-workflow-v2",
+    "description": "Universal Claude Code workflow plugin with agents, skills, hooks, and commands",
+    "fork": false,
+    "pushed_at": "2026-10-06T12:14:28Z",
+    "stargazers_count": 1425,
+    "archived": false
+   },
+   {
+    "name": "awesome-workflow-automation",
+    "full_name": "dariubs/awesome-workflow-automation",
+    "html_url": "https://github.com/dariubs/awesome-workflow-automation",
+    "description": "A curated list of Workflow Automation  Software, Engines and Tools",
+    "fork": false,
+    "pushed_at": "2026-04-28T14:45:31Z",
+    "stargazers_count": 1274,
+    "archived": false
+   },
+   {
+    "name": "solo-to-team-skills",
+    "full_name": "dabingfy-dot/solo-to-team-skills",
+    "html_url": "https://github.com/dabingfy-dot/solo-to-team-skills",
+    "description": "Human-led MAS toolkit: 16 roles, 6 group templates, four platform bundles, evidence-based review and handoff. 一人成队：一个人统筹多智能体协作。",
+    "fork": false,
+    "pushed_at": "2026-11-17T12:54:10Z",
+    "stargazers_count": 1216,
+    "archived": false
+   },
+   {
+    "name": "EnterpriseAgentFramework",
+    "full_name": "w8123/EnterpriseAgentFramework",
+    "html_url": "https://github.com/w8123/EnterpriseAgentFramework",
+    "description": "ReachAI企业级智能体开发平台：快速、安全完成已有业务系统智能化改造，让 AI 在 OA、ERP、CRM 等原系统中查数据、填表单、办业务。ReachAI: Quickly and securely bring AI to existing enterprise systems, enabling AI to query data, fill out forms, and execute business tasks directly within OA, ERP, CRM, and other business applications.",
+    "fork": false,
+    "pushed_at": "2026-12-11T05:55:00Z",
+    "stargazers_count": 1169,
+    "archived": false
+   },
+   {
+    "name": "free-ai-tools",
+    "full_name": "ShaikhWarsi/free-ai-tools",
+    "html_url": "https://github.com/ShaikhWarsi/free-ai-tools",
+    "description": "Curated list of free and low cost AI tools, LLM APIs, IDEs, agents, and infrastructure for building real AI apps",
+    "fork": false,
+    "pushed_at": "2026-10-11T04:56:36Z",
+    "stargazers_count": 1144,
+    "archived": false
+   },
+   {
+    "name": "BubbleLab",
+    "full_name": "bubblelabai/BubbleLab",
+    "html_url": "https://github.com/bubblelabai/BubbleLab",
+    "description": "Open-core workflow engine powering Bubble Lab — and fully runnable, hostable, and extensible on its own.",
+    "fork": false,
+    "pushed_at": "2026-04-30T04:43:32Z",
+    "stargazers_count": 1096,
+    "archived": false
+   },
+   {
+    "name": "LazyMind",
+    "full_name": "LazyAGI/LazyMind",
+    "html_url": "https://github.com/LazyAGI/LazyMind",
+    "description": "An AI Skill Runtime for knowledge-intensive work which makes everything under your control.",
+    "fork": false,
+    "pushed_at": "2026-12-13T08:02:15Z",
+    "stargazers_count": 1081,
+    "archived": false
+   },
+   {
+    "name": "bytechef",
+    "full_name": "bytechefhq/bytechef",
+    "html_url": "https://github.com/bytechefhq/bytechef",
+    "description": "Open-source AI agents and workflow automation. Self-host or embed in your SaaS. Apache 2.0 alternative to n8n and Zapier.",
+    "fork": false,
+    "pushed_at": "2026-12-13T10:10:58Z",
+    "stargazers_count": 1069,
+    "archived": false
+   }
+  ]
+ },
+ {
+  "kind": "repositories",
+  "query": "topic:multi-agent language:Python archived:false fork:false",
+  "url": "https://api.github.com/search/repositories?q=topic%3Amulti-agent+language%3APython+archived%3Afalse+fork%3Afalse&per_page=20&sort=stars&order=desc",
+  "at": "2026-12-13T18:14:57.424211+08:00",
+  "total": 13896,
+  "incomplete": false,
+  "items": [
+   {
+    "name": "deer-flow",
+    "full_name": "bytedance/deer-flow",
+    "html_url": "https://github.com/bytedance/deer-flow",
+    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+    "fork": false,
+    "pushed_at": "2026-12-13T09:56:31Z",
+    "stargazers_count": 86405,
+    "archived": false
+   },
+   {
+    "name": "MetaGPT",
+    "full_name": "FoundationAgents/MetaGPT",
+    "html_url": "https://github.com/FoundationAgents/MetaGPT",
+    "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
+    "fork": false,
+    "pushed_at": "2026-01-21T10:12:33Z",
+    "stargazers_count": 71633,
+    "archived": false
+   },
+   {
+    "name": "ai-agent-book",
+    "full_name": "bojieli/ai-agent-book",
+    "html_url": "https://github.com/bojieli/ai-agent-book",
+    "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
+    "fork": false,
+    "pushed_at": "2026-12-10T03:52:43Z",
+    "stargazers_count": 61427,
+    "archived": false
+   },
+   {
+    "name": "nanobot",
+    "full_name": "HKUDS/nanobot",
+    "html_url": "https://github.com/HKUDS/nanobot",
+    "description": "Your lightweight open-source personal agent.",
+    "fork": false,
+    "pushed_at": "2026-12-13T10:08:05Z",
+    "stargazers_count": 50732,
+    "archived": false
+   },
+   {
+    "name": "CowAgent",
+    "full_name": "zhayujie/CowAgent",
+    "html_url": "https://github.com/zhayujie/CowAgent",
+    "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
+    "fork": false,
+    "pushed_at": "2026-12-13T09:06:30Z",
+    "stargazers_count": 48329,
+    "archived": false
+   },
+   {
+    "name": "agents",
+    "full_name": "wshobson/agents",
+    "html_url": "https://github.com/wshobson/agents",
+    "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+    "fork": false,
+    "pushed_at": "2026-12-12T15:42:04Z",
+    "stargazers_count": 43532,
+    "archived": false
+   },
+   {
+    "name": "Vibe-Trading",
+    "full_name": "HKUDS/Vibe-Trading",
+    "html_url": "https://github.com/HKUDS/Vibe-Trading",
+    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "fork": false,
+    "pushed_at": "2026-12-13T09:35:05Z",
+    "stargazers_count": 40012,
+    "archived": false
+   },
+   {
+    "name": "agentscope",
+    "full_name": "agentscope-ai/agentscope",
+    "html_url": "https://github.com/agentscope-ai/agentscope",
+    "description": "Build and run agents you can see, understand and trust.",
+    "fork": false,
+    "pushed_at": "2026-12-10T10:36:29Z",
+    "stargazers_count": 37497,
+    "archived": false
+   },
+   {
+    "name": "haystack",
+    "full_name": "deepset-ai/haystack",
+    "html_url": "https://github.com/deepset-ai/haystack",
+    "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
+    "fork": false,
+    "pushed_at": "2026-12-11T18:01:15Z",
+    "stargazers_count": 27215,
+    "archived": false
+   },
+   {
+    "name": "elephant-goldfish-model",
+    "full_name": "google/elephant-goldfish-model",
+    "html_url": "https://github.com/google/elephant-goldfish-model",
+    "description": "Open-source plugin for designing and reviewing software with agents",
+    "fork": false,
+    "pushed_at": "2026-12-13T02:23:30Z",
+    "stargazers_count": 26984,
+    "archived": false
+   },
+   {
+    "name": "adk-python",
+    "full_name": "google/adk-python",
+    "html_url": "https://github.com/google/adk-python",
+    "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
+    "fork": false,
+    "pushed_at": "2026-12-13T00:28:00Z",
+    "stargazers_count": 22641,
+    "archived": false
+   },
+   {
+    "name": "edict",
+    "full_name": "cft0808/edict",
+    "html_url": "https://github.com/cft0808/edict",
+    "description": "🏛️ 三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized AI agents with real-time dashboard, model config, and full audit trails",
+    "fork": false,
+    "pushed_at": "2026-09-28T02:33:22Z",
+    "stargazers_count": 17173,
+    "archived": false
+   },
+   {
+    "name": "QuantDinger",
+    "full_name": "OpenByteInc/QuantDinger",
+    "html_url": "https://github.com/OpenByteInc/QuantDinger",
+    "description": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack.",
+    "fork": false,
+    "pushed_at": "2026-12-12T18:31:07Z",
+    "stargazers_count": 14358,
+    "archived": false
+   },
+   {
+    "name": "omnigent",
+    "full_name": "omnigent-ai/omnigent",
+    "html_url": "https://github.com/omnigent-ai/omnigent",
+    "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
+    "fork": false,
+    "pushed_at": "2026-12-13T09:39:30Z",
+    "stargazers_count": 11774,
+    "archived": false
+   },
+   {
+    "name": "PraisonAI",
+    "full_name": "MervinPraison/PraisonAI",
+    "html_url": "https://github.com/MervinPraison/PraisonAI",
+    "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+    "fork": false,
+    "pushed_at": "2026-12-13T09:10:31Z",
+    "stargazers_count": 10141,
+    "archived": false
+   },
+   {
+    "name": "astron-agent",
+    "full_name": "iflytek/astron-agent",
+    "html_url": "https://github.com/iflytek/astron-agent",
+    "description": "Enterprise-grade, commercial-friendly agentic workflow platform for building next-generation SuperAgents.",
+    "fork": false,
+    "pushed_at": "2026-12-11T06:19:16Z",
+    "stargazers_count": 8952,
+    "archived": false
+   },
+   {
+    "name": "xiaobei",
+    "full_name": "TeamWiseFlow/xiaobei",
+    "html_url": "https://github.com/TeamWiseFlow/xiaobei",
+    "description": "为OPC/中小微企业量身打造的自媒体获客智能体",
+    "fork": false,
+    "pushed_at": "2026-12-06T13:35:57Z",
+    "stargazers_count": 8818,
+    "archived": false
+   },
+   {
+    "name": "Yuxi",
+    "full_name": "xerrors/Yuxi",
+    "html_url": "https://github.com/xerrors/Yuxi",
+    "description": "可私有部署的多租户企业智能体基座：统一 RAG、知识图谱、多智能体、MCP/Skills、沙盒与权限管理。Yuxi = Cloud Agents + Knowledge RAG, Self-hosted knowledge agent platform for RAG, knowledge graphs and multi-agent workflows.",
+    "fork": false,
+    "pushed_at": "2026-12-12T17:27:29Z",
+    "stargazers_count": 7832,
+    "archived": false
+   },
+   {
+    "name": "loopx",
+    "full_name": "loopx-project/loopx",
+    "html_url": "https://github.com/loopx-project/loopx",
+    "description": "The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results across Codex, Claude Code, and custom runtimes—from local SQLite to team scale.",
+    "fork": false,
+    "pushed_at": "2026-12-13T10:03:34Z",
+    "stargazers_count": 6855,
+    "archived": false
+   },
+   {
+    "name": "oh-my-hermes",
+    "full_name": "rlaope/oh-my-hermes",
+    "html_url": "https://github.com/rlaope/oh-my-hermes",
+    "description": "⚚ The agentic coding framework built for hermes agent",
+    "fork": false,
+    "pushed_at": "2026-12-13T10:14:33Z",
+    "stargazers_count": 6656,
+    "archived": false
+   }
+  ]
+ },
+ {
+  "kind": "repositories",
+  "query": "\"human-in-the-loop\" \"multi-agent\" workflow in:readme archived:false fork:false",
+  "url": "https://api.github.com/search/repositories?q=%22human-in-the-loop%22+%22multi-agent%22+workflow+in%3Areadme+archived%3Afalse+fork%3Afalse&per_page=20&sort=stars&order=desc",
+  "at": "2026-12-13T18:14:57.829913+08:00",
+  "total": 34393,
+  "incomplete": false,
+  "items": [
+   {
+    "name": "awesome-mcp-servers",
+    "full_name": "punkpeye/awesome-mcp-servers",
+    "html_url": "https://github.com/punkpeye/awesome-mcp-servers",
+    "description": "A collection of MCP servers.",
+    "fork": false,
+    "pushed_at": "2026-12-12T22:43:14Z",
+    "stargazers_count": 99118,
+    "archived": false
+   },
+   {
+    "name": "cline",
+    "full_name": "cline/cline",
+    "html_url": "https://github.com/cline/cline",
+    "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+    "fork": false,
+    "pushed_at": "2026-12-12T13:11:32Z",
+    "stargazers_count": 72219,
+    "archived": false
+   },
+   {
+    "name": "crewAI",
+    "full_name": "crewAIInc/crewAI",
+    "html_url": "https://github.com/crewAIInc/crewAI",
+    "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
+    "fork": false,
+    "pushed_at": "2026-12-12T07:39:15Z",
+    "stargazers_count": 61814,
+    "archived": false
+   },
+   {
+    "name": "awesome-claude-code",
+    "full_name": "hesreallyhim/awesome-claude-code",
+    "html_url": "https://github.com/hesreallyhim/awesome-claude-code",
+    "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
+    "fork": false,
+    "pushed_at": "2026-12-13T09:07:28Z",
+    "stargazers_count": 59949,
+    "archived": false
+   },
+   {
+    "name": "awesome-openclaw-skills",
+    "full_name": "VoltAgent/awesome-openclaw-skills",
+    "html_url": "https://github.com/VoltAgent/awesome-openclaw-skills",
+    "description": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
+    "fork": false,
+    "pushed_at": "2026-12-13T04:05:48Z",
+    "stargazers_count": 54231,
+    "archived": false
+   },
+   {
+    "name": "agentic-awesome-skills",
+    "full_name": "sickn33/agentic-awesome-skills",
+    "html_url": "https://github.com/sickn33/agentic-awesome-skills",
+    "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "fork": false,
+    "pushed_at": "2026-12-13T10:10:25Z",
+    "stargazers_count": 51420,
+    "archived": false
+   },
+   {
+    "name": "ARTEX",
+    "full_name": "BaaRai/ARTEX",
+    "html_url": "https://github.com/BaaRai/ARTEX",
+    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "fork": false,
+    "pushed_at": "2026-12-13T07:36:28Z",
+    "stargazers_count": 39678,
+    "archived": false
+   },
+   {
+    "name": "claude-code-skills",
+    "full_name": "VoltAgent/claude-code-skills",
+    "html_url": "https://github.com/VoltAgent/claude-code-skills",
+    "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+    "fork": false,
+    "pushed_at": "2026-12-13T03:13:19Z",
+    "stargazers_count": 38050,
+    "archived": false
+   },
+   {
+    "name": "ChatDev",
+    "full_name": "OpenBMB/ChatDev",
+    "html_url": "https://github.com/OpenBMB/ChatDev",
+    "description": "ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration",
+    "fork": false,
+    "pushed_at": "2026-11-06T07:37:13Z",
+    "stargazers_count": 34962,
+    "archived": false
+   },
+   {
+    "name": "awesome-ai-agents",
+    "full_name": "e2b-dev/awesome-ai-agents",
+    "html_url": "https://github.com/e2b-dev/awesome-ai-agents",
+    "description": "A list of AI autonomous agents",
+    "fork": false,
+    "pushed_at": "2026-12-05T18:29:00Z",
+    "stargazers_count": 31314,
+    "archived": false
+   },
+   {
+    "name": "openai-agents-python",
+    "full_name": "openai/openai-agents-python",
+    "html_url": "https://github.com/openai/openai-agents-python",
+    "description": "A lightweight, powerful framework for multi-agent workflows",
+    "fork": false,
+    "pushed_at": "2026-12-13T06:21:18Z",
+    "stargazers_count": 31190,
+    "archived": false
+   },
+   {
+    "name": "Awesome-LLM",
+    "full_name": "Hannibal046/Awesome-LLM",
+    "html_url": "https://github.com/Hannibal046/Awesome-LLM",
+    "description": "Awesome-LLM: a curated list of Large Language Model",
+    "fork": false,
+    "pushed_at": "2025-07-31T02:38:24Z",
+    "stargazers_count": 27549,
+    "archived": false
+   },
+   {
+    "name": "dapr",
+    "full_name": "dapr/dapr",
+    "html_url": "https://github.com/dapr/dapr",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.",
+    "fork": false,
+    "pushed_at": "2026-12-10T23:30:45Z",
+    "stargazers_count": 26245,
+    "archived": false
+   },
+   {
+    "name": "GenAI_Agents",
+    "full_name": "NirDiamant/GenAI_Agents",
+    "html_url": "https://github.com/NirDiamant/GenAI_Agents",
+    "description": "50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.",
+    "fork": false,
+    "pushed_at": "2026-11-24T09:20:28Z",
+    "stargazers_count": 25263,
+    "archived": false
+   },
+   {
+    "name": "verl",
+    "full_name": "verl-project/verl",
+    "html_url": "https://github.com/verl-project/verl",
+    "description": "verl/HybridFlow: A Flexible and Efficient RL Post-Training Framework ",
+    "fork": false,
+    "pushed_at": "2026-12-12T14:20:57Z",
+    "stargazers_count": 24548,
+    "archived": false
+   },
+   {
+    "name": "adk-python",
+    "full_name": "google/adk-python",
+    "html_url": "https://github.com/google/adk-python",
+    "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
+    "fork": false,
+    "pushed_at": "2026-12-13T00:28:00Z",
+    "stargazers_count": 22641,
+    "archived": false
+   },
+   {
+    "name": "agents-towards-production",
+    "full_name": "NirDiamant/agents-towards-production",
+    "html_url": "https://github.com/NirDiamant/agents-towards-production",
+    "description": "End-to-end, code-first tutorials for building production-grade GenAI agents. From prototype to enterprise deployment.",
+    "fork": false,
+    "pushed_at": "2026-11-15T15:18:58Z",
+    "stargazers_count": 22070,
+    "archived": false
+   },
+   {
+    "name": "pydantic-ai",
+    "full_name": "pydantic/pydantic-ai",
+    "html_url": "https://github.com/pydantic/pydantic-ai",
+    "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
+    "fork": false,
+    "pushed_at": "2026-12-13T10:03:14Z",
+    "stargazers_count": 21672,
+    "archived": false
+   },
+   {
+    "name": "Auto-claude-code-research-in-sleep",
+    "full_name": "wanshuiyin/Auto-claude-code-research-in-sleep",
+    "html_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+    "description": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.",
+    "fork": false,
+    "pushed_at": "2026-12-02T05:04:44Z",
+    "stargazers_count": 20798,
+    "archived": false
+   },
+   {
+    "name": "camel",
+    "full_name": "camel-ai/camel",
+    "html_url": "https://github.com/camel-ai/camel",
+    "description": "🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org",
+    "fork": false,
+    "pushed_at": "2026-12-10T08:30:14Z",
+    "stargazers_count": 18111,
+    "archived": false
+   }
+  ]
+ },
+ {
+  "kind": "repositories",
+  "query": "\"多智能体\" \"需求分析\" \"评审\" in:readme archived:false fork:false",
+  "url": "https://api.github.com/search/repositories?q=%22%E5%A4%9A%E6%99%BA%E8%83%BD%E4%BD%93%22+%22%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90%22+%22%E8%AF%84%E5%AE%A1%22+in%3Areadme+archived%3Afalse+fork%3Afalse&per_page=20&sort=stars&order=desc",
+  "at": "2026-12-13T18:14:58.618321+08:00",
+  "total": 192,
+  "incomplete": false,
+  "items": [
+   {
+    "name": "Awesome-GitHub-Repo",
+    "full_name": "Wechat-ggGitHub/Awesome-GitHub-Repo",
+    "html_url": "https://github.com/Wechat-ggGitHub/Awesome-GitHub-Repo",
+    "description": "收集整理 GitHub 上高质量、有趣的开源项目。",
+    "fork": false,
+    "pushed_at": "2026-06-10T02:53:23Z",
+    "stargazers_count": 17516,
+    "archived": false
+   },
+   {
+    "name": "AgentGuide",
+    "full_name": "adongwanai/AgentGuide",
+    "html_url": "https://github.com/adongwanai/AgentGuide",
+    "description": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型",
+    "fork": false,
+    "pushed_at": "2026-12-13T09:50:05Z",
+    "stargazers_count": 12738,
+    "archived": false
+   },
+   {
+    "name": "AI-fundamentals",
+    "full_name": "ForceInjection/AI-fundamentals",
+    "html_url": "https://github.com/ForceInjection/AI-fundamentals",
+    "description": "AI 基础知识 - GPU 架构、CUDA 编程、大模型基础及AI Agent 相关知识。",
+    "fork": false,
+    "pushed_at": "2026-12-13T04:00:21Z",
+    "stargazers_count": 3755,
+    "archived": false
+   },
+   {
+    "name": "claude-code-skills-zh",
+    "full_name": "laolaoshiren/claude-code-skills-zh",
+    "html_url": "https://github.com/laolaoshiren/claude-code-skills-zh",
+    "description": "中文开发者首选 Claude Code / Codex / Cursor / Gemini CLI Skills 精选集：452+ 核验资源（含公众号/小红书/飞书/企微）+ 22 个一键安装原创中文技能",
+    "fork": false,
+    "pushed_at": "2026-12-11T13:06:44Z",
+    "stargazers_count": 939,
+    "archived": false
+   },
+   {
+    "name": "dsh-agency-agents",
+    "full_name": "MichengAI/dsh-agency-agents",
+    "html_url": "https://github.com/MichengAI/dsh-agency-agents",
+    "description": "DSH Agency Agents — 为 DeepSeek Harness 提供 321 名可召唤的专业智能体 · 321 summonable domain experts for DeepSeek Harness",
+    "fork": false,
+    "pushed_at": "2026-12-12T17:13:30Z",
+    "stargazers_count": 314,
+    "archived": false
+   },
+   {
+    "name": "agent-eight-legged-essay",
+    "full_name": "lm041520/agent-eight-legged-essay",
+    "html_url": "https://github.com/lm041520/agent-eight-legged-essay",
+    "description": "大模型应用开发八股",
+    "fork": false,
+    "pushed_at": "2026-09-22T13:27:33Z",
+    "stargazers_count": 175,
+    "archived": false
+   },
+   {
+    "name": "MaClaw",
+    "full_name": "RapidAI/MaClaw",
+    "html_url": "https://github.com/RapidAI/MaClaw",
+    "description": "下一代企业级自主进化智能体平台（GUI/TUI/Service/SDK) 。全世界唯一全博士团队开发的开源企业级免费智能体平台。",
+    "fork": false,
+    "pushed_at": "2026-12-13T09:29:14Z",
+    "stargazers_count": 160,
+    "archived": false
+   },
+   {
+    "name": "awesome-jobs",
+    "full_name": "aab0/awesome-jobs",
+    "html_url": "https://github.com/aab0/awesome-jobs",
+    "description": "每天收集互联网大厂开发岗位。",
+    "fork": false,
+    "pushed_at": "2026-01-21T10:00:29Z",
+    "stargazers_count": 120,
+    "archived": false
+   },
+   {
+    "name": "forceinjection.github.io",
+    "full_name": "ForceInjection/forceinjection.github.io",
+    "html_url": "https://github.com/ForceInjection/forceinjection.github.io",
+    "description": "Github pages for Force Injection",
+    "fork": false,
+    "pushed_at": "2026-12-13T00:54:33Z",
+    "stargazers_count": 118,
+    "archived": false
+   },
+   {
+    "name": "solo-ai-team-playbook",
+    "full_name": "rainman016/solo-ai-team-playbook",
+    "html_url": "https://github.com/rainman016/solo-ai-team-playbook",
+    "description": "一人 AI 团队协作手册：一个人指挥多个 AI 会话时，谁说了算、什么算完成、什么需要授权",
+    "fork": false,
+    "pushed_at": "2026-11-20T04:07:56Z",
+    "stargazers_count": 70,
+    "archived": false
+   },
+   {
+    "name": "memory_agent_hub",
+    "full_name": "1850298154/memory_agent_hub",
+    "html_url": "https://github.com/1850298154/memory_agent_hub",
+    "description": "2026 swarm Agent 年，swarm Agent 、Agent team、 ai coding、skill、memory、evolve、agentic RL 等 AI Agent集合",
+    "fork": false,
+    "pushed_at": "2026-08-22T19:50:44Z",
+    "stargazers_count": 68,
+    "archived": false
+   },
+   {
+    "name": "Netor.Madorin",
+    "full_name": "sunyonghuan/Netor.Madorin",
+    "html_url": "https://github.com/sunyonghuan/Netor.Madorin",
+    "description": "基于 .NET 10 的桌面 AI 助手，支持多模型接入、语音交互、插件扩展和 MCP 协议集成。",
+    "fork": false,
+    "pushed_at": "2026-10-27T19:10:50Z",
+    "stargazers_count": 58,
+    "archived": false
+   },
+   {
+    "name": "Agent_System_Design_and_Practical_Applications_Based_on_LangChain_and_LangGraph",
+    "full_name": "jiangnanboy/Agent_System_Design_and_Practical_Applications_Based_on_LangChain_and_LangGraph",
+    "html_url": "https://github.com/jiangnanboy/Agent_System_Design_and_Practical_Applications_Based_on_LangChain_and_LangGraph",
+    "description": "智能体系统设计与实战：基于langchain与langgraph，Agent System Design and Practical Applications: Based on LangChain and LangGraph",
+    "fork": false,
+    "pushed_at": "2025-12-01T12:24:17Z",
+    "stargazers_count": 50,
+    "archived": false
+   },
+   {
+    "name": "TraeMultiAgentSkill",
+    "full_name": "weiransoft/TraeMultiAgentSkill",
+    "html_url": "https://github.com/weiransoft/TraeMultiAgentSkill",
+    "description": "基于任务类型动态调度到合适的智能体角色（架构师、产品经理、测试专家、独立开发者）。支持多智能体协作、共识机制和完整项目生命周期管理。",
+    "fork": false,
+    "pushed_at": "2026-12-05T05:39:55Z",
+    "stargazers_count": 47,
+    "archived": false
+   },
+   {
+    "name": "awesome-dsh-skills",
+    "full_name": "yzfly/awesome-dsh-skills",
+    "html_url": "https://github.com/yzfly/awesome-dsh-skills",
+    "description": "Awesome DeepSeek Harness (DSH) Skills - auto-discovered, verified & categorized · DSH 技能自动发现与实测榜单，每日更新 ",
+    "fork": false,
+    "pushed_at": "2026-12-13T02:40:33Z",
+    "stargazers_count": 42,
+    "archived": false
+   },
+   {
+    "name": "ResoHub",
+    "full_name": "maiyulao/ResoHub",
+    "html_url": "https://github.com/maiyulao/ResoHub",
+    "description": "发现最全免费资源平台！ResoHub提供AI工具、Apple ID共享、机场订阅、软件客户端等优质资源，持续更新，免费获取高价值工具与服务。",
+    "fork": false,
+    "pushed_at": "2026-07-01T06:15:12Z",
+    "stargazers_count": 42,
+    "archived": false
+   },
+   {
+    "name": "CampusCareers",
+    "full_name": "leijobs/CampusCareers",
+    "html_url": "https://github.com/leijobs/CampusCareers",
+    "description": "收集的面向自动驾驶、SLAM、DL、C/C++开发的招聘信息，方便学习和投递",
+    "fork": false,
+    "pushed_at": "2024-10-26T07:09:51Z",
+    "stargazers_count": 26,
+    "archived": false
+   },
+   {
+    "name": "openspec-agents",
+    "full_name": "gmf520/openspec-agents",
+    "html_url": "https://github.com/gmf520/openspec-agents",
+    "description": "基于状态机的多智能体协作开发框架。由一个主调度器（MainOrchestrator）驱动 8 个专职子 Agent，通过严格的阶段跃迁规则和 OpenSpec 标准化文档协议，完成从需求分析到交付归档的完整开发生命周期。",
+    "fork": false,
+    "pushed_at": "2026-05-03T08:37:56Z",
+    "stargazers_count": 20,
+    "archived": false
+   },
+   {
+    "name": "awesome-mcp",
+    "full_name": "Rodert/awesome-mcp",
+    "html_url": "https://github.com/Rodert/awesome-mcp",
+    "description": "A curated list of MCP servers and related resources.",
+    "fork": false,
+    "pushed_at": "2026-11-23T08:51:25Z",
+    "stargazers_count": 19,
+    "archived": false
+   },
+   {
+    "name": "product-team-agents",
+    "full_name": "Biubiubiu-sudo/product-team-agents",
+    "html_url": "https://github.com/Biubiubiu-sudo/product-team-agents",
+    "description": "一个基于多智能体协作的产品需求团队，包含产品负责人、需求分析师、PRD文档专家、UI设计专家和评审专家",
+    "fork": false,
+    "pushed_at": "2026-03-13T17:36:46Z",
+    "stargazers_count": 14,
+    "archived": false
+   }
+  ]
+ },
+ {
+  "kind": "repositories",
+  "query": "\"design review\" \"workflow\" \"agents\" in:readme archived:false fork:false",
+  "url": "https://api.github.com/search/repositories?q=%22design+review%22+%22workflow%22+%22agents%22+in%3Areadme+archived%3Afalse+fork%3Afalse&per_page=20&sort=stars&order=desc",
+  "at": "2026-12-13T18:14:59.089892+08:00",
+  "total": 12085,
+  "incomplete": false,
+  "items": [
+   {
+    "name": "gstack",
+    "full_name": "garrytan/gstack",
+    "html_url": "https://github.com/garrytan/gstack",
+    "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+    "fork": false,
+    "pushed_at": "2026-12-13T10:12:18Z",
+    "stargazers_count": 143824,
+    "archived": false
+   },
+   {
+    "name": "awesome-mcp-servers",
+    "full_name": "punkpeye/awesome-mcp-servers",
+    "html_url": "https://github.com/punkpeye/awesome-mcp-servers",
+    "description": "A collection of MCP servers.",
+    "fork": false,
+    "pushed_at": "2026-12-12T22:43:14Z",
+    "stargazers_count": 99118,
+    "archived": false
+   },
+   {
+    "name": "awesome-claude-code",
+    "full_name": "hesreallyhim/awesome-claude-code",
+    "html_url": "https://github.com/hesreallyhim/awesome-claude-code",
+    "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
+    "fork": false,
+    "pushed_at": "2026-12-13T09:07:28Z",
+    "stargazers_count": 59949,
+    "archived": false
+   },
+   {
+    "name": "agentic-awesome-skills",
+    "full_name": "sickn33/agentic-awesome-skills",
+    "html_url": "https://github.com/sickn33/agentic-awesome-skills",
+    "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "fork": false,
+    "pushed_at": "2026-12-13T10:10:25Z",
+    "stargazers_count": 51420,
+    "archived": false
+   },
+   {
+    "name": "Claude-Code-Game-Studios",
+    "full_name": "Donchitos/Claude-Code-Game-Studios",
+    "html_url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+    "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
+    "fork": false,
+    "pushed_at": "2026-11-09T23:33:14Z",
+    "stargazers_count": 43073,
+    "archived": false
+   },
+   {
+    "name": "oh-my-claudecode",
+    "full_name": "Yeachan-Heo/oh-my-claudecode",
+    "html_url": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "description": "Teams-first Multi-agent orchestration for Claude Code",
+    "fork": false,
+    "pushed_at": "2026-12-13T09:12:29Z",
+    "stargazers_count": 41341,
+    "archived": false
+   },
+   {
+    "name": "claude-code-skills",
+    "full_name": "VoltAgent/claude-code-skills",
+    "html_url": "https://github.com/VoltAgent/claude-code-skills",
+    "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+    "fork": false,
+    "pushed_at": "2026-12-13T03:13:19Z",
+    "stargazers_count": 38050,
+    "archived": false
+   },
+   {
+    "name": "agent-skills",
+    "full_name": "vercel-labs/agent-skills",
+    "html_url": "https://github.com/vercel-labs/agent-skills",
+    "description": "Vercel's official collection of agent skills",
+    "fork": false,
+    "pushed_at": "2026-12-11T12:34:38Z",
+    "stargazers_count": 35875,
+    "archived": false
+   },
+   {
+    "name": "elephant-goldfish-model",
+    "full_name": "google/elephant-goldfish-model",
+    "html_url": "https://github.com/google/elephant-goldfish-model",
+    "description": "Open-source plugin for designing and reviewing software with agents",
+    "fork": false,
+    "pushed_at": "2026-12-13T02:23:30Z",
+    "stargazers_count": 26984,
+    "archived": false
+   },
+   {
+    "name": "awesome-dsh-plugin",
+    "full_name": "awesome-dsh-plugin/awesome-dsh-plugin",
+    "html_url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
+    "description": "A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表",
+    "fork": false,
+    "pushed_at": "2026-12-13T03:34:07Z",
+    "stargazers_count": 26597,
+    "archived": false
+   },
+   {
+    "name": "sculta",
+    "full_name": "wrong-nebula/sculta",
+    "html_url": "https://github.com/wrong-nebula/sculta",
+    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "fork": false,
+    "pushed_at": "2026-12-13T08:51:39Z",
+    "stargazers_count": 21546,
+    "archived": false
+   },
+   {
+    "name": "AutoResearchClaw",
+    "full_name": "aiming-lab/AutoResearchClaw",
+    "html_url": "https://github.com/aiming-lab/AutoResearchClaw",
+    "description": "Fully autonomous & self-evolving research from idea to paper. Chat an Idea. Get a Paper. 🦞",
+    "fork": false,
+    "pushed_at": "2026-08-19T03:35:13Z",
+    "stargazers_count": 15076,
+    "archived": false
+   },
+   {
+    "name": "fireworks-tech-graph",
+    "full_name": "yizhiyanhua-ai/fireworks-tech-graph",
+    "html_url": "https://github.com/yizhiyanhua-ai/fireworks-tech-graph",
+    "description": "Generate production-quality SVG+PNG technical diagrams from natural language. 7 styles, UML support, and AI/Agent workflow patterns.",
+    "fork": false,
+    "pushed_at": "2026-11-26T07:37:08Z",
+    "stargazers_count": 12181,
+    "archived": false
+   },
+   {
+    "name": "claude-trading-skills",
+    "full_name": "tradermonty/claude-trading-skills",
+    "html_url": "https://github.com/tradermonty/claude-trading-skills",
+    "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+    "fork": false,
+    "pushed_at": "2026-12-13T09:06:14Z",
+    "stargazers_count": 10802,
+    "archived": false
+   },
+   {
+    "name": "skill",
+    "full_name": "anbeime/skill",
+    "html_url": "https://github.com/anbeime/skill",
+    "description": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.",
+    "fork": false,
+    "pushed_at": "2026-12-13T02:15:13Z",
+    "stargazers_count": 10406,
+    "archived": false
+   },
+   {
+    "name": "claude-for-legal",
+    "full_name": "anthropics/claude-for-legal",
+    "html_url": "https://github.com/anthropics/claude-for-legal",
+    "description": "A suite of plugins for legal workflows",
+    "fork": false,
+    "pushed_at": "2026-12-05T09:28:11Z",
+    "stargazers_count": 10236,
+    "archived": false
+   },
+   {
+    "name": "awesome-agent-skills",
+    "full_name": "heilcheng/awesome-agent-skills",
+    "html_url": "https://github.com/heilcheng/awesome-agent-skills",
+    "description": "Tutorials, Guides and Agent Skills Directories",
+    "fork": false,
+    "pushed_at": "2026-12-07T06:33:48Z",
+    "stargazers_count": 6490,
+    "archived": false
+   },
+   {
+    "name": "awesome-remote-mcp-servers",
+    "full_name": "punkpeye/awesome-remote-mcp-servers",
+    "html_url": "https://github.com/punkpeye/awesome-remote-mcp-servers",
+    "description": "A collection of remote MCP servers.",
+    "fork": false,
+    "pushed_at": "2026-12-12T23:39:02Z",
+    "stargazers_count": 5590,
+    "archived": false
+   },
+   {
+    "name": "agy-fast",
+    "full_name": "INK-Q/agy-fast",
+    "html_url": "https://github.com/INK-Q/agy-fast",
+    "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+    "fork": false,
+    "pushed_at": "2026-12-13T07:31:36Z",
+    "stargazers_count": 5543,
+    "archived": false
+   },
+   {
+    "name": "awesome-harness-engineering",
+    "full_name": "ai-boost/awesome-harness-engineering",
+    "html_url": "https://github.com/ai-boost/awesome-harness-engineering",
+    "description": "Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observability, and orchestration.",
+    "fork": false,
+    "pushed_at": "2026-12-13T09:19:24Z",
+    "stargazers_count": 5362,
+    "archived": false
+   }
+  ]
+ },
+ {
+  "kind": "repositories",
+  "query": "\"UX audit\" \"agent\" \"report\" in:readme archived:false fork:false",
+  "url": "https://api.github.com/search/repositories?q=%22UX+audit%22+%22agent%22+%22report%22+in%3Areadme+archived%3Afalse+fork%3Afalse&per_page=20&sort=stars&order=desc",
+  "at": "2026-12-13T18:14:59.677644+08:00",
+  "total": 1301,
+  "incomplete": false,
+  "items": [
+   {
+    "name": "awesome-claude-code",
+    "full_name": "hesreallyhim/awesome-claude-code",
+    "html_url": "https://github.com/hesreallyhim/awesome-claude-code",
+    "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
+    "fork": false,
+    "pushed_at": "2026-12-13T09:07:28Z",
+    "stargazers_count": 59949,
+    "archived": false
+   },
+   {
+    "name": "agentic-awesome-skills",
+    "full_name": "sickn33/agentic-awesome-skills",
+    "html_url": "https://github.com/sickn33/agentic-awesome-skills",
+    "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "fork": false,
+    "pushed_at": "2026-12-13T10:10:25Z",
+    "stargazers_count": 51420,
+    "archived": false
+   },
+   {
+    "name": "Autonomous-Company",
+    "full_name": "MaxMiksa/Autonomous-Company",
+    "html_url": "https://github.com/MaxMiksa/Autonomous-Company",
+    "description": "An autonomous company working 24/7 on your own PC - Windows/Linux/macOS.",
+    "fork": false,
+    "pushed_at": "2026-12-11T17:54:43Z",
+    "stargazers_count": 3234,
+    "archived": false
+   },
+   {
+    "name": "awesome-ai-coding-tools",
+    "full_name": "ai-for-developers/awesome-ai-coding-tools",
+    "html_url": "https://github.com/ai-for-developers/awesome-ai-coding-tools",
+    "description": "A curated list of AI-powered coding tools",
+    "fork": false,
+    "pushed_at": "2026-12-01T09:20:45Z",
+    "stargazers_count": 2364,
+    "archived": false
+   },
+   {
+    "name": "claude-code-skills",
+    "full_name": "daymade/claude-code-skills",
+    "html_url": "https://github.com/daymade/claude-code-skills",
+    "description": "Professional Claude Code skills marketplace featuring production-ready skills for enhanced development workflows.",
+    "fork": false,
+    "pushed_at": "2026-12-13T09:48:53Z",
+    "stargazers_count": 1572,
+    "archived": false
+   },
+   {
+    "name": "awesome-ai-plugins",
+    "full_name": "hashgraph-online/awesome-ai-plugins",
+    "html_url": "https://github.com/hashgraph-online/awesome-ai-plugins",
+    "description": "A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, Kimi and More. https://hol.org/plugins",
+    "fork": false,
+    "pushed_at": "2026-12-13T07:39:36Z",
+    "stargazers_count": 1166,
+    "archived": false
+   },
+   {
+    "name": "awesome-claude-skills",
+    "full_name": "karanb192/awesome-claude-skills",
+    "html_url": "https://github.com/karanb192/awesome-claude-skills",
+    "description": "🎯 The definitive collection of 50+ verified Awesome Claude Skills for Claude Code, Claude.ai, and API. Boost productivity with TDD, debugging, git workflows, document processing, and more. Community-driven, actively maintained.",
+    "fork": false,
+    "pushed_at": "2026-11-25T04:29:38Z",
+    "stargazers_count": 624,
+    "archived": false
+   },
+   {
+    "name": "naksha-studio",
+    "full_name": "Adityaraj0421/naksha-studio",
+    "html_url": "https://github.com/Adityaraj0421/naksha-studio",
+    "description": "A virtual design team for Claude Code, Cursor, Windsurf, Gemini CLI, and Copilot — 30 roles, 70 commands, 16,000+ lines of expert design knowledge. Your agency's design brain, inside your terminal.",
+    "fork": false,
+    "pushed_at": "2026-10-18T08:51:42Z",
+    "stargazers_count": 360,
+    "archived": false
+   },
+   {
+    "name": "armory",
+    "full_name": "Mathews-Tom/armory",
+    "html_url": "https://github.com/Mathews-Tom/armory",
+    "description": "Curated, production-grade skills for AI coding agents. Battle-tested workflows for developers who use AI seriously.",
+    "fork": false,
+    "pushed_at": "2026-12-12T15:01:28Z",
+    "stargazers_count": 347,
+    "archived": false
+   },
+   {
+    "name": "agent-skills",
+    "full_name": "mblode/agent-skills",
+    "html_url": "https://github.com/mblode/agent-skills",
+    "description": "Nobody ships AI slop on purpose. These skills make sure you don’t.",
+    "fork": false,
+    "pushed_at": "2026-12-12T22:58:47Z",
+    "stargazers_count": 246,
+    "archived": false
+   },
+   {
+    "name": "awesome-free-services-for-your-next-startup-or-saas",
+    "full_name": "zupcode-com/awesome-free-services-for-your-next-startup-or-saas",
+    "html_url": "https://github.com/zupcode-com/awesome-free-services-for-your-next-startup-or-saas",
+    "description": "Build your next startup for FREE with services ranging from website design, app development, idea validation, user testing, saas feedback, seo audit, marketing hacks, growth consulting, fundraising help and many more services! by people from various subreddits. This list is curated manually and updated every week",
+    "fork": false,
+    "pushed_at": "2026-12-07T07:44:12Z",
+    "stargazers_count": 232,
+    "archived": false
+   },
+   {
+    "name": "Agent-Skills-Hunter",
+    "full_name": "MavCui/Agent-Skills-Hunter",
+    "html_url": "https://github.com/MavCui/Agent-Skills-Hunter",
+    "description": "Agent Skills 终极集合地，一站式装载，“让每一寸上下文都发挥到极致”🚀 The Ultimate Collection of 400+ High-Quality Agent Skills for Claude AI — Creative, Technical & Enterprise Workflows  ",
+    "fork": false,
+    "pushed_at": "2026-03-10T14:13:35Z",
+    "stargazers_count": 196,
+    "archived": false
+   },
+   {
+    "name": "copybook-skills",
+    "full_name": "Heyvhuang/copybook-skills",
+    "html_url": "https://github.com/Heyvhuang/copybook-skills",
+    "description": "Prompts, rules and skills for coding agents, as one plugin for Claude Code and Codex.",
+    "fork": false,
+    "pushed_at": "2026-12-13T00:47:04Z",
+    "stargazers_count": 156,
+    "archived": false
+   },
+   {
+    "name": "awesome-openclaw-skills-CN",
+    "full_name": "AIPMAndy/awesome-openclaw-skills-CN",
+    "html_url": "https://github.com/AIPMAndy/awesome-openclaw-skills-CN",
+    "description": "OpenClaw Skills 中文精选：2,868 个社区 Skills 分类整理 + 国产模型接入指南（DeepSeek/Qwen/GLM/Moonshot）｜Awesome OpenClaw skills in Chinese ｜ 微信 AIPMAndy · 官网 https://metaver.vip/",
+    "fork": false,
+    "pushed_at": "2026-12-01T17:56:13Z",
+    "stargazers_count": 131,
+    "archived": false
+   },
+   {
+    "name": "ENZO",
+    "full_name": "theguysudo/ENZO",
+    "html_url": "https://github.com/theguysudo/ENZO",
+    "description": "Self-hosted AI workspace with agents, skills, and tools (Gmail, Calendar) that runs entirely on your own provider API keys (BYOK). Bring your own keys — Groq, OpenRouter, NVIDIA, Hugging Face, Google AI.",
+    "fork": false,
+    "pushed_at": "2026-12-13T08:58:16Z",
+    "stargazers_count": 126,
+    "archived": false
+   },
+   {
+    "name": "ux-skill",
+    "full_name": "Laith0003/ux-skill",
+    "html_url": "https://github.com/Laith0003/ux-skill",
+    "description": "Design intelligence engine for AI coding tools. A 171-rule anti-AI-slop linter, 160 brand specs, a 7-axis synthesizer, a WCAG-gated design system generator with Arabic and right to left built in, 25 MCP tools, 18 commands, 17 IDEs. Offline, never calls an LLM. MIT.",
+    "fork": false,
+    "pushed_at": "2026-11-12T16:29:52Z",
+    "stargazers_count": 121,
+    "archived": false
+   },
+   {
+    "name": "awesome-claude-plugins",
+    "full_name": "Chat2AnyLLM/awesome-claude-plugins",
+    "html_url": "https://github.com/Chat2AnyLLM/awesome-claude-plugins",
+    "description": "A curated list of awesome claude marketplaces and plugins",
+    "fork": false,
+    "pushed_at": "2026-11-09T01:34:04Z",
+    "stargazers_count": 119,
+    "archived": false
+   },
+   {
+    "name": "awesome-claude-fable-5-2-use-cases",
+    "full_name": "EvoLinkAI/awesome-claude-fable-5-2-use-cases",
+    "html_url": "https://github.com/EvoLinkAI/awesome-claude-fable-5-2-use-cases",
+    "description": "Curated Claude Fable 5.2  use cases, tutorials, integrations, demos, and benchmark evidence with source links and multilingual README files.",
+    "fork": false,
+    "pushed_at": "2026-11-19T15:13:15Z",
+    "stargazers_count": 95,
+    "archived": false
+   },
+   {
+    "name": "manifest-dev",
+    "full_name": "doodledood/manifest-dev",
+    "html_url": "https://github.com/doodledood/manifest-dev",
+    "description": "Skills for agentic coding CLIs: output you can ship with minimal review, on work you can tell was worth doing.",
+    "fork": false,
+    "pushed_at": "2026-12-12T15:44:43Z",
+    "stargazers_count": 80,
+    "archived": false
+   },
+   {
+    "name": "claude-skills",
+    "full_name": "mastepanoski/claude-skills",
+    "html_url": "https://github.com/mastepanoski/claude-skills",
+    "description": "UX/UI evaluation, AI governance, and AI security skills for AI coding assistants. Audit interfaces with Nielsen heuristics, WCAG, Don Norman principles. Assess AI risk with NIST AI RMF, ISO 42001, OWASP LLM Top 10, and OWASP AI Testing Guide.",
+    "fork": false,
+    "pushed_at": "2026-10-29T20:24:36Z",
+    "stargazers_count": 77,
+    "archived": false
+   }
+  ]
+ },
+ {
+  "kind": "repositories",
+  "query": "\"客户需求\" \"报价\" \"工作流\" in:readme archived:false fork:false",
+  "url": "https://api.github.com/search/repositories?q=%22%E5%AE%A2%E6%88%B7%E9%9C%80%E6%B1%82%22+%22%E6%8A%A5%E4%BB%B7%22+%22%E5%B7%A5%E4%BD%9C%E6%B5%81%22+in%3Areadme+archived%3Afalse+fork%3Afalse&per_page=20&sort=stars&order=desc",
+  "at": "2026-12-13T18:15:00.267981+08:00",
+  "total": 142,
+  "incomplete": false,
+  "items": [
+   {
+    "name": "zituoguan",
+    "full_name": "zituoguan/zituoguan",
+    "html_url": "https://github.com/zituoguan/zituoguan",
+    "description": null,
+    "fork": false,
+    "pushed_at": "2026-07-21T08:01:30Z",
+    "stargazers_count": 83,
+    "archived": false
+   },
+   {
+    "name": "awesome-seo-geo-skills",
+    "full_name": "UnderleveledBuilder/awesome-seo-geo-skills",
+    "html_url": "https://github.com/UnderleveledBuilder/awesome-seo-geo-skills",
+    "description": "SEO 和 GEO Skill（技能包）精选：关键词、内容、技术审计、排名数据，以及让 ChatGPT、Perplexity、Google AI 概览、豆包、元宝、Kimi 引用你的 GEO，Claude Code、Codex、龙虾 OpenClaw 等智能体可用 | Curated agent skills for SEO and GEO (generative engine optimization): keyword research, technical audits and AI search visibility",
+    "fork": false,
+    "pushed_at": "2026-12-07T02:12:59Z",
+    "stargazers_count": 69,
+    "archived": false
+   },
+   {
+    "name": "frank-presales-skills",
+    "full_name": "frank666199/frank-presales-skills",
+    "html_url": "https://github.com/frank666199/frank-presales-skills",
+    "description": "Frank售前解决方案Skills工具集 - 90个售前技能, 8大维度, To G/To B/AI全覆盖, 开源共享",
+    "fork": false,
+    "pushed_at": "2026-07-03T05:52:12Z",
+    "stargazers_count": 31,
+    "archived": false
+   },
+   {
+    "name": "TropaTT",
+    "full_name": "Anton-Barinov/TropaTT",
+    "html_url": "https://github.com/Anton-Barinov/TropaTT",
+    "description": "Free self-hosted open-source CRM, task manager, project platform, team chat, automation, API and AI workflows for PHP/MySQL.",
+    "fork": false,
+    "pushed_at": "2026-12-13T10:08:39Z",
+    "stargazers_count": 29,
+    "archived": false
+   },
+   {
+    "name": "Sales-AgenticRAG",
+    "full_name": "ManchesterCityFC04/Sales-AgenticRAG",
+    "html_url": "https://github.com/ManchesterCityFC04/Sales-AgenticRAG",
+    "description": "一款基于AgenticRAG的销售助手",
+    "fork": false,
+    "pushed_at": "2025-12-09T12:36:39Z",
+    "stargazers_count": 10,
+    "archived": false
+   },
+   {
+    "name": "odoo-ai",
+    "full_name": "odooaicn/odoo-ai",
+    "html_url": "https://github.com/odooaicn/odoo-ai",
+    "description": "odoo智能版，全球1700万+用户使用的全开源ERP，包含odoo20,odoo19,odoo18,odoo17,odoo16,odoo15,odoo14,odoo13,odoo12,odoo11,odoo10的各版本分支。 - 全功能：Ai驱动的odoo包含企业基本的CRM营销获客，生产、质检、PLM、MES、条码、批次、销售、电商、采购、仓管、维修、odoo财务、项目、网课、人劳、报销等全面功能。",
+    "fork": false,
+    "pushed_at": "2026-09-22T17:38:54Z",
+    "stargazers_count": 8,
+    "archived": false
+   },
+   {
+    "name": "fishmoney",
+    "full_name": "badaozhai/fishmoney",
+    "html_url": "https://github.com/badaozhai/fishmoney",
+    "description": "借 AI 的力量去闲鱼赚钱",
+    "fork": false,
+    "pushed_at": "2026-08-05T17:01:05Z",
+    "stargazers_count": 7,
+    "archived": false
+   },
+   {
+    "name": "wepr-growth-skills",
+    "full_name": "ShenyuanNext/wepr-growth-skills",
+    "html_url": "https://github.com/ShenyuanNext/wepr-growth-skills",
+    "description": "WEPR Growth Skills｜覆盖 GEO/AI 搜索、国际 SEO、海外 PR、Reddit、小红书、百科、Google Ads/App 获客与中国品牌出海增长的 Agent Skills 系统。",
+    "fork": false,
+    "pushed_at": "2026-12-06T13:33:50Z",
+    "stargazers_count": 7,
+    "archived": false
+   },
+   {
+    "name": "opc-skills",
+    "full_name": "cglt2026opc/opc-skills",
+    "html_url": "https://github.com/cglt2026opc/opc-skills",
+    "description": "《AI超级个体》一人公司（OPC）创富手册配套 Agent Skills",
+    "fork": false,
+    "pushed_at": "2026-10-22T14:44:57Z",
+    "stargazers_count": 6,
+    "archived": false
+   },
+   {
+    "name": "minipc-White-Paper",
+    "full_name": "opentsc/minipc-White-Paper",
+    "html_url": "https://github.com/opentsc/minipc-White-Paper",
+    "description": "Mini PC 本地算力入门白皮书",
+    "fork": false,
+    "pushed_at": "2026-08-17T06:28:55Z",
+    "stargazers_count": 3,
+    "archived": false
+   },
+   {
+    "name": "demand-evaluator",
+    "full_name": "Frog1205/demand-evaluator",
+    "html_url": "https://github.com/Frog1205/demand-evaluator",
+    "description": "AI 项目售前需求评估助手：通过智能追问、交付评估、风险识别和报价建议，帮助小团队判断项目是否值得承接。",
+    "fork": false,
+    "pushed_at": "2026-08-02T10:41:21Z",
+    "stargazers_count": 2,
+    "archived": false
+   },
+   {
+    "name": "Solution-Design-Engineering-Showcase-Repository",
+    "full_name": "yu5-520/Solution-Design-Engineering-Showcase-Repository",
+    "html_url": "https://github.com/yu5-520/Solution-Design-Engineering-Showcase-Repository",
+    "description": "展示产品可以运行",
+    "fork": false,
+    "pushed_at": "2026-05-13T17:34:38Z",
+    "stargazers_count": 2,
+    "archived": false
+   },
+   {
+    "name": "ai-solution-copilot",
+    "full_name": "lalala613lys/ai-solution-copilot",
+    "html_url": "https://github.com/lalala613lys/ai-solution-copilot",
+    "description": "企业级 AI 售前解决方案智能体平台（多 Agent + RAG + 评估）",
+    "fork": false,
+    "pushed_at": "2026-09-09T07:21:18Z",
+    "stargazers_count": 2,
+    "archived": false
+   },
+   {
+    "name": "CP6",
+    "full_name": "GTX537/CP6",
+    "html_url": "https://github.com/GTX537/CP6",
+    "description": "CP6 面向通用制造业，目标是建设一套覆盖客户经营、工程研发、供应链、生产执行与财务协同的企业管理平台。 项目以完整业务需求为起点，将客户需求、商业承诺、产品与工程版本、计划采购、制造质量、库存物流及财务核算连成可追溯的端到端业务链，并通过多租户与公共平台能力支持不同企业落地。采用现代化技术栈（Vue 3 + .NET 8/10）全新开发。",
+    "fork": false,
+    "pushed_at": "2026-12-13T10:13:22Z",
+    "stargazers_count": 2,
+    "archived": false
+   },
+   {
+    "name": "salemates",
+    "full_name": "feng-crazy/salemates",
+    "html_url": "https://github.com/feng-crazy/salemates",
+    "description": "SalesMate AI - 24/7 AI 销冠伙伴 (AI Sales Champion)",
+    "fork": false,
+    "pushed_at": "2026-03-12T07:40:41Z",
+    "stargazers_count": 2,
+    "archived": false
+   },
+   {
+    "name": "BastardSkill",
+    "full_name": "bingoyesbingoyes/BastardSkill",
+    "html_url": "https://github.com/bingoyesbingoyes/BastardSkill",
+    "description": "甲方 Skill",
+    "fork": false,
+    "pushed_at": "2026-04-04T13:53:19Z",
+    "stargazers_count": 2,
+    "archived": false
+   },
+   {
+    "name": "Palantir_yidong",
+    "full_name": "MSan333/Palantir_yidong",
+    "html_url": "https://github.com/MSan333/Palantir_yidong",
+    "description": null,
+    "fork": false,
+    "pushed_at": "2026-01-20T07:19:37Z",
+    "stargazers_count": 2,
+    "archived": false
+   },
+   {
+    "name": "Ttms",
+    "full_name": "inmis/Ttms",
+    "html_url": "https://github.com/inmis/Ttms",
+    "description": "玩具贸易管理系统是根所大部分玩具贸易公司的日常业务工作流程专门设计开发的管理系统。系统主要包括：基础设置、单据登记、单据查询、单据汇总、提醒功能几大部分。其中基础设置包括：（公司资料、员工资料）；单据登记包括（报价单、订货单、出货单）；单据查询包括（报价查询、订货查询、出货查询、）单据汇总包括（业务查询－厂家资料、客户资料；样品管理－样品资料、样品查询、样品统计；客户订货汇总、订货以负责人汇总、客户出货汇总、出货以负责人汇总）、提醒功能包括（订单交货提醒）几部分。",
+    "fork": false,
+    "pushed_at": "2022-07-19T04:21:32Z",
+    "stargazers_count": 1,
+    "archived": false
+   },
+   {
+    "name": "demo-workspace",
+    "full_name": "robbin/demo-workspace",
+    "html_url": "https://github.com/robbin/demo-workspace",
+    "description": "《AI 个人知识库》课程配套开源示范工作区：Obsidian 阅读编辑 + Pi Agent 读写执行",
+    "fork": false,
+    "pushed_at": "2026-12-07T03:58:52Z",
+    "stargazers_count": 1,
+    "archived": false
+   },
+   {
+    "name": "creativeflow-ai",
+    "full_name": "w15638862063-dot/creativeflow-ai",
+    "html_url": "https://github.com/w15638862063-dot/creativeflow-ai",
+    "description": "CreativeFlow AI — 五步闭环·结构锁定 室内设计 AI Agent 系统",
+    "fork": false,
+    "pushed_at": "2026-05-01T03:26:50Z",
+    "stargazers_count": 1,
+    "archived": false
+   }
+  ]
+ },
+ {
+  "kind": "repositories",
+  "query": "\"proposal\" \"workflow\" \"multi-agent\" \"sales\" in:readme archived:false fork:false",
+  "url": "https://api.github.com/search/repositories?q=%22proposal%22+%22workflow%22+%22multi-agent%22+%22sales%22+in%3Areadme+archived%3Afalse+fork%3Afalse&per_page=20&sort=stars&order=desc",
+  "at": "2026-12-13T18:15:00.514435+08:00",
+  "total": 2902,
+  "incomplete": false,
+  "items": [
+   {
+    "name": "agency-agents",
+    "full_name": "msitarzewski/agency-agents",
+    "html_url": "https://github.com/msitarzewski/agency-agents",
+    "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+    "fork": false,
+    "pushed_at": "2026-12-03T17:06:38Z",
+    "stargazers_count": 174615,
+    "archived": false
+   },
+   {
+    "name": "awesome-mcp-servers",
+    "full_name": "punkpeye/awesome-mcp-servers",
+    "html_url": "https://github.com/punkpeye/awesome-mcp-servers",
+    "description": "A collection of MCP servers.",
+    "fork": false,
+    "pushed_at": "2026-12-12T22:43:14Z",
+    "stargazers_count": 99118,
+    "archived": false
+   },
+   {
+    "name": "awesome-openclaw-skills",
+    "full_name": "VoltAgent/awesome-openclaw-skills",
+    "html_url": "https://github.com/VoltAgent/awesome-openclaw-skills",
+    "description": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
+    "fork": false,
+    "pushed_at": "2026-12-13T04:05:48Z",
+    "stargazers_count": 54231,
+    "archived": false
+   },
+   {
+    "name": "claude-code-skills",
+    "full_name": "VoltAgent/claude-code-skills",
+    "html_url": "https://github.com/VoltAgent/claude-code-skills",
+    "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+    "fork": false,
+    "pushed_at": "2026-12-13T03:13:19Z",
+    "stargazers_count": 38050,
+    "archived": false
+   },
+   {
+    "name": "awesome-ai-agents",
+    "full_name": "e2b-dev/awesome-ai-agents",
+    "html_url": "https://github.com/e2b-dev/awesome-ai-agents",
+    "description": "A list of AI autonomous agents",
+    "fork": false,
+    "pushed_at": "2026-12-05T18:29:00Z",
+    "stargazers_count": 31314,
+    "archived": false
+   },
+   {
+    "name": "claude-skills",
+    "full_name": "alirezarezvani/claude-skills",
+    "html_url": "https://github.com/alirezarezvani/claude-skills",
+    "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
+    "fork": false,
+    "pushed_at": "2026-12-05T05:05:04Z",
+    "stargazers_count": 31220,
+    "archived": false
+   },
+   {
+    "name": "DB-GPT",
+    "full_name": "eosphoros-ai/DB-GPT",
+    "html_url": "https://github.com/eosphoros-ai/DB-GPT",
+    "description": "Open-Source Product for Controlled Data Agents",
+    "fork": false,
+    "pushed_at": "2026-12-13T05:32:37Z",
+    "stargazers_count": 20406,
+    "archived": false
+   },
+   {
+    "name": "awesome-ai-apps",
+    "full_name": "Arindam200/awesome-ai-apps",
+    "html_url": "https://github.com/Arindam200/awesome-ai-apps",
+    "description": "A collection of projects showcasing RAG, agents, workflows, and other AI use cases",
+    "fork": false,
+    "pushed_at": "2026-12-11T14:00:27Z",
+    "stargazers_count": 17323,
+    "archived": false
+   },
+   {
+    "name": "awesome-claude-skills",
+    "full_name": "BehiSecc/awesome-claude-skills",
+    "html_url": "https://github.com/BehiSecc/awesome-claude-skills",
+    "description": "A curated list of Claude Skills.",
+    "fork": false,
+    "pushed_at": "2026-11-02T12:16:33Z",
+    "stargazers_count": 10547,
+    "archived": false
+   },
+   {
+    "name": "awesome-prompts",
+    "full_name": "ai-boost/awesome-prompts",
+    "html_url": "https://github.com/ai-boost/awesome-prompts",
+    "description": "Curated prompts, frameworks and papers for LLMs and agents, with an engineering bias. Prompt engineering, context engineering, agent harnesses, red teaming.",
+    "fork": false,
+    "pushed_at": "2026-12-13T08:33:25Z",
+    "stargazers_count": 9447,
+    "archived": false
+   },
+   {
+    "name": "Awesome-Black-Friday-Cyber-Monday",
+    "full_name": "trungdq88/Awesome-Black-Friday-Cyber-Monday",
+    "html_url": "https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday",
+    "description": "Awesome apps, software, and SaaS deals on Black Friday.",
+    "fork": false,
+    "pushed_at": "2026-12-04T08:39:54Z",
+    "stargazers_count": 7716,
+    "archived": false
+   },
+   {
+    "name": "Awesome-AITools",
+    "full_name": "ikaijua/Awesome-AITools",
+    "html_url": "https://github.com/ikaijua/Awesome-AITools",
+    "description": "This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!",
+    "fork": false,
+    "pushed_at": "2026-12-13T02:38:09Z",
+    "stargazers_count": 6440,
+    "archived": false
+   },
+   {
+    "name": "awesome-hermes-agent",
+    "full_name": "0xNyk/awesome-hermes-agent",
+    "html_url": "https://github.com/0xNyk/awesome-hermes-agent",
+    "description": "Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.",
+    "fork": false,
+    "pushed_at": "2026-12-07T09:17:48Z",
+    "stargazers_count": 6152,
+    "archived": false
+   },
+   {
+    "name": "OpenExecutive",
+    "full_name": "ForeactLabs/OpenExecutive",
+    "html_url": "https://github.com/ForeactLabs/OpenExecutive",
+    "description": "AI-powered virtual executive team — a single coherent executive persona backed by 8 specialist agents (FastAPI + Next.js).",
+    "fork": false,
+    "pushed_at": "2026-12-10T19:15:59Z",
+    "stargazers_count": 5892,
+    "archived": false
+   },
+   {
+    "name": "awesome-remote-mcp-servers",
+    "full_name": "punkpeye/awesome-remote-mcp-servers",
+    "html_url": "https://github.com/punkpeye/awesome-remote-mcp-servers",
+    "description": "A collection of remote MCP servers.",
+    "fork": false,
+    "pushed_at": "2026-12-12T23:39:02Z",
+    "stargazers_count": 5590,
+    "archived": false
+   },
+   {
+    "name": "ROMA",
+    "full_name": "sentient-agi/ROMA",
+    "html_url": "https://github.com/sentient-agi/ROMA",
+    "description": "Recursive-Open-Meta-Agent v0.1 (Beta). A meta-agent framework to build high-performance multi-agent systems.",
+    "fork": false,
+    "pushed_at": "2026-02-16T21:30:31Z",
+    "stargazers_count": 5199,
+    "archived": false
+   },
+   {
+    "name": "awesome-openclaw-agents",
+    "full_name": "mergisi/awesome-openclaw-agents",
+    "html_url": "https://github.com/mergisi/awesome-openclaw-agents",
+    "description": "197 production-ready AI agent templates for OpenClaw. SOUL.md configs across 24 categories. Submit yours!",
+    "fork": false,
+    "pushed_at": "2026-11-04T11:24:53Z",
+    "stargazers_count": 4106,
+    "archived": false
+   },
+   {
+    "name": "awesome-ChatGPT-repositories",
+    "full_name": "taishi-i/awesome-ChatGPT-repositories",
+    "html_url": "https://github.com/taishi-i/awesome-ChatGPT-repositories",
+    "description": "A curated list of open source GitHub repositories related to ChatGPT, the OpenAI API, and Codex. Searchable via Claude Code  and Codex skills.",
+    "fork": false,
+    "pushed_at": "2026-12-10T16:33:33Z",
+    "stargazers_count": 3425,
+    "archived": false
+   },
+   {
+    "name": "Autonomous-Company",
+    "full_name": "MaxMiksa/Autonomous-Company",
+    "html_url": "https://github.com/MaxMiksa/Autonomous-Company",
+    "description": "An autonomous company working 24/7 on your own PC - Windows/Linux/macOS.",
+    "fork": false,
+    "pushed_at": "2026-12-11T17:54:43Z",
+    "stargazers_count": 3234,
+    "archived": false
+   },
+   {
+    "name": "awesome-claude-code-toolkit",
+    "full_name": "rohitg00/awesome-claude-code-toolkit",
+    "html_url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
+    "description": "The most comprehensive toolkit for Claude Code -- 135 agents, 35 curated skills, 42 commands, 176+ plugins, 20 hooks, 15 rules, 7 templates, 14 MCP configs, 26 companion apps, 52 ecosystem entries, and more.",
+    "fork": false,
+    "pushed_at": "2026-05-12T07:18:34Z",
+    "stargazers_count": 2910,
+    "archived": false
+   }
+  ]
+ },
+ {
+  "kind": "repositories",
+  "query": "\"用户体验\" \"评审\" \"自动化\" in:readme archived:false fork:false",
+  "url": "https://api.github.com/search/repositories?q=%22%E7%94%A8%E6%88%B7%E4%BD%93%E9%AA%8C%22+%22%E8%AF%84%E5%AE%A1%22+%22%E8%87%AA%E5%8A%A8%E5%8C%96%22+in%3Areadme+archived%3Afalse+fork%3Afalse&per_page=20&sort=stars&order=desc",
+  "at": "2026-12-13T18:15:01.373029+08:00",
+  "total": 417,
+  "incomplete": false,
+  "items": [
+   {
+    "name": "agency-agents-zh",
+    "full_name": "jnMetaCode/agency-agents-zh",
+    "html_url": "https://github.com/jnMetaCode/agency-agents-zh",
+    "description": "🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原创智能体（小红书/抖音/微信/飞书/钉钉/Qt 上位机/机械设计）。搭配编排器 agency-orchestrator，一句话即可让多位专家按 DAG 自动协作。",
+    "fork": false,
+    "pushed_at": "2026-12-02T09:29:47Z",
+    "stargazers_count": 22674,
+    "archived": false
+   },
+   {
+    "name": "agency-orchestrator",
+    "full_name": "jnMetaCode/agency-orchestrator",
+    "html_url": "https://github.com/jnMetaCode/agency-orchestrator",
+    "description": "🚀 One sentence → your one-person company of AI experts → complete deliverable in minutes. 276 CN + 184 EN + 5 more languages (ko/ru/pt-BR/id/ar) · zero-code YAML · auto-verified acceptance · Web Studio / Desktop / Docker · 15 LLM providers (11 key-free). 一句话组建你的「一人公司」AI 专家团队，几分钟交付完整方案；验收自动核验，网页 / 桌面 / Docker 全渠道。",
+    "fork": false,
+    "pushed_at": "2026-12-03T14:19:59Z",
+    "stargazers_count": 2557,
+    "archived": false
+   },
+   {
+    "name": "awesome-security-weixin-official-accounts",
+    "full_name": "DropsOfZut/awesome-security-weixin-official-accounts",
+    "html_url": "https://github.com/DropsOfZut/awesome-security-weixin-official-accounts",
+    "description": "网络安全类公众号推荐，欢迎大家推荐",
+    "fork": false,
+    "pushed_at": "2026-12-13T00:40:23Z",
+    "stargazers_count": 2274,
+    "archived": false
+   },
+   {
+    "name": "Freedom-To-Chatgpt-Claude-Agent",
+    "full_name": "wikieden/Freedom-To-Chatgpt-Claude-Agent",
+    "html_url": "https://github.com/wikieden/Freedom-To-Chatgpt-Claude-Agent",
+    "description": "ChatGPT调教指南|咒语指南|聊天提示词指南|学习指南",
+    "fork": false,
+    "pushed_at": "2026-09-01T07:38:19Z",
+    "stargazers_count": 1421,
+    "archived": false
+   },
+   {
+    "name": "llm-paper-daily",
+    "full_name": "xianshang33/llm-paper-daily",
+    "html_url": "https://github.com/xianshang33/llm-paper-daily",
+    "description": "Daily updated LLM papers.        每日更新 LLM 相关的论文，欢迎订阅 👏   喜欢的话动动你的小手 🌟 一个",
+    "fork": false,
+    "pushed_at": "2026-12-12T02:44:57Z",
+    "stargazers_count": 1346,
+    "archived": false
+   },
+   {
+    "name": "Awesome-Tools",
+    "full_name": "YSGStudyHards/Awesome-Tools",
+    "html_url": "https://github.com/YSGStudyHards/Awesome-Tools",
+    "description": "🛠Awesome Tools，程序员常用高效实用工具、软件资源精选，办公效率提升利器（A Curated Collection of High-Efficiency and Practical Tools and Software Resources for Programmers to Boost Office Productivity）。",
+    "fork": false,
+    "pushed_at": "2026-12-13T07:09:12Z",
+    "stargazers_count": 1233,
+    "archived": false
+   },
+   {
+    "name": "AI-IDE-Agent",
+    "full_name": "bjlida/AI-IDE-Agent",
+    "html_url": "https://github.com/bjlida/AI-IDE-Agent",
+    "description": "Claude/Cursor/trae AI IDE智能体提示词合集",
+    "fork": false,
+    "pushed_at": "2026-04-10T06:56:02Z",
+    "stargazers_count": 777,
+    "archived": false
+   },
+   {
+    "name": "Awesome-AGI-Agents",
+    "full_name": "yzfly/Awesome-AGI-Agents",
+    "html_url": "https://github.com/yzfly/Awesome-AGI-Agents",
+    "description": "🤖 Awesome list of AGI Agents. Agents 精选资源合集.",
+    "fork": false,
+    "pushed_at": "2026-12-11T04:07:28Z",
+    "stargazers_count": 578,
+    "archived": false
+   },
+   {
+    "name": "awesome-deepseek-harness-plugins",
+    "full_name": "imsai-sh/awesome-deepseek-harness-plugins",
+    "html_url": "https://github.com/imsai-sh/awesome-deepseek-harness-plugins",
+    "description": "DeepSeek Harness plugin store, marketplace and hub — 11,000+ dsh plugins with search, rankings, install commands and a free public API. DeepSeek Harness 插件市场 / 插件商店：自动收集与格式校验，免费搜索 API。deepseek1024.com",
+    "fork": false,
+    "pushed_at": "2026-12-12T20:44:00Z",
+    "stargazers_count": 431,
+    "archived": false
+   },
+   {
+    "name": "Awesome-ChatGPT",
+    "full_name": "ai919/Awesome-ChatGPT",
+    "html_url": "https://github.com/ai919/Awesome-ChatGPT",
+    "description": "🤖 Awesome ChatGPT 中文全指南 🤖这是一个ChatGPT相关的持续更新知识库。如果你对该领域保持着兴趣欢迎关注并运用该知识库！",
+    "fork": false,
+    "pushed_at": "2024-03-23T10:17:02Z",
+    "stargazers_count": 406,
+    "archived": false
+   },
+   {
+    "name": "TAAC_2026",
+    "full_name": "Puiching-Memory/TAAC_2026",
+    "html_url": "https://github.com/Puiching-Memory/TAAC_2026",
+    "description": "[参赛队伍] TAAC 2026 腾讯广告算法大赛 X KDD 2026",
+    "fork": false,
+    "pushed_at": "2026-10-25T04:48:00Z",
+    "stargazers_count": 353,
+    "archived": false
+   },
+   {
+    "name": "Back-End-Development-Roadmap",
+    "full_name": "andyawang/Back-End-Development-Roadmap",
+    "html_url": "https://github.com/andyawang/Back-End-Development-Roadmap",
+    "description": "后台开发技术图谱，后台开发成长Roadmap",
+    "fork": false,
+    "pushed_at": "2023-07-17T07:57:08Z",
+    "stargazers_count": 343,
+    "archived": false
+   },
+   {
+    "name": "dsh-agency-agents",
+    "full_name": "MichengAI/dsh-agency-agents",
+    "html_url": "https://github.com/MichengAI/dsh-agency-agents",
+    "description": "DSH Agency Agents — 为 DeepSeek Harness 提供 321 名可召唤的专业智能体 · 321 summonable domain experts for DeepSeek Harness",
+    "fork": false,
+    "pushed_at": "2026-12-12T17:13:30Z",
+    "stargazers_count": 314,
+    "archived": false
+   },
+   {
+    "name": "books_list_backup_2018_2019",
+    "full_name": "PeterXiao/books_list_backup_2018_2019",
+    "html_url": "https://github.com/PeterXiao/books_list_backup_2018_2019",
+    "description": "book lab",
+    "fork": false,
+    "pushed_at": "2020-07-21T10:30:12Z",
+    "stargazers_count": 243,
+    "archived": false
+   },
+   {
+    "name": "awesome-dsh-plugin",
+    "full_name": "beancookie/awesome-dsh-plugin",
+    "html_url": "https://github.com/beancookie/awesome-dsh-plugin",
+    "description": "Awesome DeepSeek Harness (DSH) Plugin",
+    "fork": false,
+    "pushed_at": "2026-12-13T04:23:22Z",
+    "stargazers_count": 204,
+    "archived": false
+   },
+   {
+    "name": "what-is-fe",
+    "full_name": "wangfupeng1988/what-is-fe",
+    "html_url": "https://github.com/wangfupeng1988/what-is-fe",
+    "description": "Web 前端知识体系",
+    "fork": false,
+    "pushed_at": "2025-03-11T00:47:15Z",
+    "stargazers_count": 190,
+    "archived": false
+   },
+   {
+    "name": "agent-eight-legged-essay",
+    "full_name": "lm041520/agent-eight-legged-essay",
+    "html_url": "https://github.com/lm041520/agent-eight-legged-essay",
+    "description": "大模型应用开发八股",
+    "fork": false,
+    "pushed_at": "2026-09-22T13:27:33Z",
+    "stargazers_count": 175,
+    "archived": false
+   },
+   {
+    "name": "cloud-engineering-notes",
+    "full_name": "RAYMOND-PROMAX/cloud-engineering-notes",
+    "html_url": "https://github.com/RAYMOND-PROMAX/cloud-engineering-notes",
+    "description": "A practical engineering knowledge base for Linux, Cloud, DevOps, Kubernetes and AI Infra.",
+    "fork": false,
+    "pushed_at": "2026-11-25T03:49:10Z",
+    "stargazers_count": 144,
+    "archived": false
+   },
+   {
+    "name": "awesome-cn",
+    "full_name": "gamedilong/awesome-cn",
+    "html_url": "https://github.com/gamedilong/awesome-cn",
+    "description": "awesome项目中文翻译，提升查阅效率",
+    "fork": false,
+    "pushed_at": "2020-01-23T06:56:32Z",
+    "stargazers_count": 133,
+    "archived": false
+   },
+   {
+    "name": "agent-interview-questions",
+    "full_name": "oujingzhou/agent-interview-questions",
+    "html_url": "https://github.com/oujingzhou/agent-interview-questions",
+    "description": "AI Agent Developer Interview Questions",
+    "fork": false,
+    "pushed_at": "2026-11-20T04:07:54Z",
+    "stargazers_count": 132,
+    "archived": false
+   }
+  ]
+ },
+ {
+  "kind": "repositories",
+  "query": "\"customer discovery\" \"agent\" \"workflow\" in:readme archived:false fork:false",
+  "url": "https://api.github.com/search/repositories?q=%22customer+discovery%22+%22agent%22+%22workflow%22+in%3Areadme+archived%3Afalse+fork%3Afalse&per_page=20&sort=stars&order=desc",
+  "at": "2026-12-13T18:15:01.893011+08:00",
+  "total": 1128,
+  "incomplete": false,
+  "items": [
+   {
+    "name": "Product-Manager-Skills",
+    "full_name": "deanpeters/Product-Manager-Skills",
+    "html_url": "https://github.com/deanpeters/Product-Manager-Skills",
+    "description": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.",
+    "fork": false,
+    "pushed_at": "2026-12-11T00:14:52Z",
+    "stargazers_count": 8353,
+    "archived": false
+   },
+   {
+    "name": "skills",
+    "full_name": "wondelai/skills",
+    "html_url": "https://github.com/wondelai/skills",
+    "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
+    "fork": false,
+    "pushed_at": "2026-11-30T18:38:27Z",
+    "stargazers_count": 3407,
+    "archived": false
+   },
+   {
+    "name": "ui-ux",
+    "full_name": "hendurhance/ui-ux",
+    "html_url": "https://github.com/hendurhance/ui-ux",
+    "description": "📚 This guide is designed to help you learn UI/UX design, and is divided into three levels: Beginner, Intermediate, and Expert. It includes learning resource, guides and tools that cover all aspects of designing user interfaces and user experiences.",
+    "fork": false,
+    "pushed_at": "2026-10-13T11:00:31Z",
+    "stargazers_count": 1474,
+    "archived": false
+   },
+   {
+    "name": "google-ads-mcp",
+    "full_name": "googleads/google-ads-mcp",
+    "html_url": "https://github.com/googleads/google-ads-mcp",
+    "description": null,
+    "fork": false,
+    "pushed_at": "2026-12-11T20:39:03Z",
+    "stargazers_count": 1297,
+    "archived": false
+   },
+   {
+    "name": "pm-skills",
+    "full_name": "product-on-purpose/pm-skills",
+    "html_url": "https://github.com/product-on-purpose/pm-skills",
+    "description": "68 plug-and-play, best-practice product management skills for AI agents: 30 Triple Diamond phase + 11 foundation + 12 utility + 15 tool (Foundation Sprint + Design Sprint). Plus 6 sub-agents, workflows, 200+ output samples, guides, and CI-enforced contracts. Apache 2.0.",
+    "fork": false,
+    "pushed_at": "2026-12-10T15:43:17Z",
+    "stargazers_count": 868,
+    "archived": false
+   },
+   {
+    "name": "awesome-autoresearch",
+    "full_name": "yibie/awesome-autoresearch",
+    "html_url": "https://github.com/yibie/awesome-autoresearch",
+    "description": "awesome autoresearch list",
+    "fork": false,
+    "pushed_at": "2026-12-09T06:10:34Z",
+    "stargazers_count": 799,
+    "archived": false
+   },
+   {
+    "name": "awesome-fde-resources",
+    "full_name": "global-fde/awesome-fde-resources",
+    "html_url": "https://github.com/global-fde/awesome-fde-resources",
+    "description": "A curated collection of resources, tools, practices, case studies, and opportunities for Forward Deployed Engineers.",
+    "fork": false,
+    "pushed_at": "2026-08-04T13:17:53Z",
+    "stargazers_count": 370,
+    "archived": false
+   },
+   {
+    "name": "reddit-research-mcp",
+    "full_name": "dialog-tools/reddit-research-mcp",
+    "html_url": "https://github.com/dialog-tools/reddit-research-mcp",
+    "description": "Turn Reddit's chaos into structured insights with full citations. MCP server for competitive analysis, customer discovery, and market research. Zero-setup hosted solution with semantic search across 20,000+ subreddits.",
+    "fork": false,
+    "pushed_at": "2026-11-18T23:35:00Z",
+    "stargazers_count": 285,
+    "archived": false
+   },
+   {
+    "name": "awesome-startup-resources",
+    "full_name": "eferrares/awesome-startup-resources",
+    "html_url": "https://github.com/eferrares/awesome-startup-resources",
+    "description": "Curated list of resources to start and grow your startup",
+    "fork": false,
+    "pushed_at": "2026-08-02T00:54:17Z",
+    "stargazers_count": 255,
+    "archived": false
+   },
+   {
+    "name": "primitive-bench",
+    "full_name": "primitive-bench/primitive-bench",
+    "html_url": "https://github.com/primitive-bench/primitive-bench",
+    "description": "The marketplace for verifiable AI outcomes: state a task, get a fixed price upfront, and Primitive Bench routes across tools to complete it, refunded if the outcome isn't delivered. This repo is the open verification layer.",
+    "fork": false,
+    "pushed_at": "2026-09-03T14:40:58Z",
+    "stargazers_count": 122,
+    "archived": false
+   },
+   {
+    "name": "Sovereign-Founder-OS",
+    "full_name": "IcantFind-a-username/Sovereign-Founder-OS",
+    "html_url": "https://github.com/IcantFind-a-username/Sovereign-Founder-OS",
+    "description": "Build your AI company in minutes. Your data never leaves your machine.",
+    "fork": false,
+    "pushed_at": "2026-09-16T11:51:37Z",
+    "stargazers_count": 105,
+    "archived": false
+   },
+   {
+    "name": "forward-deployed-engineer-roadmap",
+    "full_name": "thecoder8890/forward-deployed-engineer-roadmap",
+    "html_url": "https://github.com/thecoder8890/forward-deployed-engineer-roadmap",
+    "description": "A practical roadmap to become a Forward Deployed Engineer, from coding and systems design to customer problems, deployment, and impact.",
+    "fork": false,
+    "pushed_at": "2026-09-01T09:18:04Z",
+    "stargazers_count": 100,
+    "archived": false
+   },
+   {
+    "name": "gtm-skills",
+    "full_name": "LeadMagic/gtm-skills",
+    "html_url": "https://github.com/LeadMagic/gtm-skills",
+    "description": "GTM agent skills for Claude Code, Codex, and GitHub Copilot: sales, marketing, SEO, RevOps, and customer research playbooks with templates.",
+    "fork": false,
+    "pushed_at": "2026-12-07T14:08:05Z",
+    "stargazers_count": 97,
+    "archived": false
+   },
+   {
+    "name": "BMAD-METHOD-EXP",
+    "full_name": "bookmark/BMAD-METHOD-EXP",
+    "html_url": "https://github.com/bookmark/BMAD-METHOD-EXP",
+    "description": null,
+    "fork": false,
+    "pushed_at": "2025-08-10T14:59:38Z",
+    "stargazers_count": 91,
+    "archived": false
+   },
+   {
+    "name": "productmind-skills",
+    "full_name": "ojiudezue/productmind-skills",
+    "html_url": "https://github.com/ojiudezue/productmind-skills",
+    "description": "Open-source Claude Code skills that blend product thinking with engineering rigor. Built for multi-skilled builders.",
+    "fork": false,
+    "pushed_at": "2026-11-19T12:37:30Z",
+    "stargazers_count": 85,
+    "archived": false
+   },
+   {
+    "name": "fde-interview-fieldbook",
+    "full_name": "dataPro-lgtm/fde-interview-fieldbook",
+    "html_url": "https://github.com/dataPro-lgtm/fde-interview-fieldbook",
+    "description": "Source-backed, production-first FDE interview fieldbook with cases, scorecards, and current role research.",
+    "fork": false,
+    "pushed_at": "2026-11-01T12:46:38Z",
+    "stargazers_count": 59,
+    "archived": false
+   },
+   {
+    "name": "learn-ai-native-startup",
+    "full_name": "panaversity/learn-ai-native-startup",
+    "html_url": "https://github.com/panaversity/learn-ai-native-startup",
+    "description": "The AI-Native Founders Academy: build a Universal AI Application and become a one-person unicorn. One product that works inside Claude, ChatGPT and other AI apps as MCP Apps, and on its own as an AI Worker, on a core you own. 54 steps from idea to a company that runs without you. Prepares for PCSF-F.",
+    "fork": false,
+    "pushed_at": "2026-12-13T07:45:39Z",
+    "stargazers_count": 50,
+    "archived": false
+   },
+   {
+    "name": "ai-platform-engineering-handbook",
+    "full_name": "NotHarshhaa/ai-platform-engineering-handbook",
+    "html_url": "https://github.com/NotHarshhaa/ai-platform-engineering-handbook",
+    "description": "Production-grade DevOps, MLOps, and Platform Engineering documentation with real-world AI infrastructure design, automation pipelines, and cloud-native architecture patterns.",
+    "fork": false,
+    "pushed_at": "2026-12-12T16:07:46Z",
+    "stargazers_count": 47,
+    "archived": false
+   },
+   {
+    "name": "agent-shell-hamelech",
+    "full_name": "AdirD/agent-shell-hamelech",
+    "html_url": "https://github.com/AdirD/agent-shell-hamelech",
+    "description": "Reusable skills, commands, and rules for coding agents (Cursor, Claude Code, Codex).",
+    "fork": false,
+    "pushed_at": "2026-10-05T18:45:53Z",
+    "stargazers_count": 46,
+    "archived": false
+   },
+   {
+    "name": "cofounder-team",
+    "full_name": "betahope/cofounder-team",
+    "html_url": "https://github.com/betahope/cofounder-team",
+    "description": "An AI co-founder team for startup founders: sales, product, creative, fundraising and tech, plus pitch deck and application coaches. Works in Claude and ChatGPT.",
+    "fork": false,
+    "pushed_at": "2026-12-04T11:03:03Z",
+    "stargazers_count": 45,
+    "archived": false
+   }
+  ]
+ },
+ {
+  "kind": "repositories",
+  "query": "topic:agent-framework archived:false fork:false",
+  "url": "https://api.github.com/search/repositories?q=topic%3Aagent-framework+archived%3Afalse+fork%3Afalse&per_page=20&sort=stars&order=desc",
+  "at": "2026-12-13T18:15:02.257227+08:00",
+  "total": 3847,
+  "incomplete": false,
+  "items": [
+   {
+    "name": "nanobot",
+    "full_name": "HKUDS/nanobot",
+    "html_url": "https://github.com/HKUDS/nanobot",
+    "description": "Your lightweight open-source personal agent.",
+    "fork": false,
+    "pushed_at": "2026-12-13T10:08:05Z",
+    "stargazers_count": 50732,
+    "archived": false
+   },
+   {
+    "name": "BettaFish",
+    "full_name": "666ghj/BettaFish",
+    "html_url": "https://github.com/666ghj/BettaFish",
+    "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
+    "fork": false,
+    "pushed_at": "2026-12-05T08:59:01Z",
+    "stargazers_count": 42906,
+    "archived": false
+   },
+   {
+    "name": "conductor",
+    "full_name": "conductor-oss/conductor",
+    "html_url": "https://github.com/conductor-oss/conductor",
+    "description": "Durable workflow and agent orchestration. Open-source durable execution for workflows, microservices, and AI agents. Created at Netflix.",
+    "fork": false,
+    "pushed_at": "2026-12-13T07:22:02Z",
+    "stargazers_count": 32581,
+    "archived": false
+   },
+   {
+    "name": "haystack",
+    "full_name": "deepset-ai/haystack",
+    "html_url": "https://github.com/deepset-ai/haystack",
+    "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
+    "fork": false,
+    "pushed_at": "2026-12-11T18:01:15Z",
+    "stargazers_count": 27215,
+    "archived": false
+   },
+   {
+    "name": "agents-towards-production",
+    "full_name": "NirDiamant/agents-towards-production",
+    "html_url": "https://github.com/NirDiamant/agents-towards-production",
+    "description": "End-to-end, code-first tutorials for building production-grade GenAI agents. From prototype to enterprise deployment.",
+    "fork": false,
+    "pushed_at": "2026-11-15T15:18:58Z",
+    "stargazers_count": 22070,
+    "archived": false
+   },
+   {
+    "name": "pydantic-ai",
+    "full_name": "pydantic/pydantic-ai",
+    "html_url": "https://github.com/pydantic/pydantic-ai",
+    "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
+    "fork": false,
+    "pushed_at": "2026-12-13T10:03:14Z",
+    "stargazers_count": 21672,
+    "archived": false
+   },
+   {
+    "name": "rocketride-server",
+    "full_name": "rocketride-org/rocketride-server",
+    "html_url": "https://github.com/rocketride-org/rocketride-server",
+    "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
+    "fork": false,
+    "pushed_at": "2026-12-13T08:53:09Z",
+    "stargazers_count": 19877,
+    "archived": false
+   },
+   {
+    "name": "eigent",
+    "full_name": "eigent-ai/eigent",
+    "html_url": "https://github.com/eigent-ai/eigent",
+    "description": "Eigent Desktop: The Open-Source and Free Alternative to Claude Cowork",
+    "fork": false,
+    "pushed_at": "2026-12-10T10:14:35Z",
+    "stargazers_count": 16006,
+    "archived": false
+   },
+   {
+    "name": "omnigent",
+    "full_name": "omnigent-ai/omnigent",
+    "html_url": "https://github.com/omnigent-ai/omnigent",
+    "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
+    "fork": false,
+    "pushed_at": "2026-12-13T09:39:30Z",
+    "stargazers_count": 11774,
+    "archived": false
+   },
+   {
+    "name": "hive",
+    "full_name": "aden-hive/hive",
+    "html_url": "https://github.com/aden-hive/hive",
+    "description": "Multi-Agent Harness for Production AI",
+    "fork": false,
+    "pushed_at": "2026-12-11T20:06:10Z",
+    "stargazers_count": 11219,
+    "archived": false
+   },
+   {
+    "name": "harness-sdk",
+    "full_name": "strands-agents/harness-sdk",
+    "html_url": "https://github.com/strands-agents/harness-sdk",
+    "description": "Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python & TypeScript - any model, any cloud.",
+    "fork": false,
+    "pushed_at": "2026-12-11T23:00:33Z",
+    "stargazers_count": 9468,
+    "archived": false
+   },
+   {
+    "name": "evolver",
+    "full_name": "EvoMap/evolver",
+    "html_url": "https://github.com/EvoMap/evolver",
+    "description": "The GEP-powered self-evolving engine for AI agents. Auditable evolution with Genes, Capsules, and Events. | evomap.ai",
+    "fork": false,
+    "pushed_at": "2026-12-11T15:46:16Z",
+    "stargazers_count": 8766,
+    "archived": false
+   },
+   {
+    "name": "MiroThinker",
+    "full_name": "MiroMindAI/MiroThinker",
+    "html_url": "https://github.com/MiroMindAI/MiroThinker",
+    "description": "MiroThinker is a deep research agent optimized for complex research and prediction tasks. Our latest models, MiroThinker-1.7, achieves 74.0 and 75.3 on the BrowseComp and BrowseComp Zh, respectively.",
+    "fork": false,
+    "pushed_at": "2026-11-30T14:41:05Z",
+    "stargazers_count": 8465,
+    "archived": false
+   },
+   {
+    "name": "Upsonic",
+    "full_name": "Upsonic/Upsonic",
+    "html_url": "https://github.com/Upsonic/Upsonic",
+    "description": "Build autonomous AI agents in Python.",
+    "fork": false,
+    "pushed_at": "2026-06-18T14:55:50Z",
+    "stargazers_count": 7976,
+    "archived": false
+   },
+   {
+    "name": "agent-native",
+    "full_name": "BuilderIO/agent-native",
+    "html_url": "https://github.com/BuilderIO/agent-native",
+    "description": "A framework for building agentic apps",
+    "fork": false,
+    "pushed_at": "2026-12-13T08:58:09Z",
+    "stargazers_count": 7876,
+    "archived": false
+   },
+   {
+    "name": "open-multi-agent",
+    "full_name": "open-multi-agent/open-multi-agent",
+    "html_url": "https://github.com/open-multi-agent/open-multi-agent",
+    "description": "Self-hosted TypeScript agent runtime with durable approvals and verifiable run records. Own it, approve it, audit it.",
+    "fork": false,
+    "pushed_at": "2026-12-12T01:39:13Z",
+    "stargazers_count": 7109,
+    "archived": false
+   },
+   {
+    "name": "agent-governance-toolkit",
+    "full_name": "microsoft/agent-governance-toolkit",
+    "html_url": "https://github.com/microsoft/agent-governance-toolkit",
+    "description": "AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.",
+    "fork": false,
+    "pushed_at": "2026-12-12T03:00:46Z",
+    "stargazers_count": 6655,
+    "archived": false
+   },
+   {
+    "name": "agentscope-java",
+    "full_name": "agentscope-ai/agentscope-java",
+    "html_url": "https://github.com/agentscope-ai/agentscope-java",
+    "description": "Build distributed, production-grade, long-running agents.",
+    "fork": false,
+    "pushed_at": "2026-12-13T10:08:56Z",
+    "stargazers_count": 6644,
+    "archived": false
+   },
+   {
+    "name": "intentkit",
+    "full_name": "crestalnetwork/intentkit",
+    "html_url": "https://github.com/crestalnetwork/intentkit",
+    "description": "IntentKit is an open-source, self-hosted cloud agent cluster that manages a collaborative team of AI agents for you.",
+    "fork": false,
+    "pushed_at": "2026-12-13T03:43:44Z",
+    "stargazers_count": 6510,
+    "archived": false
+   },
+   {
+    "name": "ai-agents-from-zero",
+    "full_name": "didilili/ai-agents-from-zero",
+    "html_url": "https://github.com/didilili/ai-agents-from-zero",
+    "description": " 🚀 2026 最系统的 AI Agent 速成指南｜智能体实战教程 · 完整学习路径  + 实战项目 + 面试题库 · 对标大模型应用开发工程师岗位 · 覆盖LangChain / LangGraph / Coze / Dify / MCP / skills / LLM / RAG / 提示词 · 企业级部署与微调 · 从0到企业级落地 + 从学习到上线项目 + 面试准备一体化 ",
+    "fork": false,
+    "pushed_at": "2026-11-06T09:59:44Z",
+    "stargazers_count": 6387,
+    "archived": false
+   }
+  ]
+ },
+ {
+  "kind": "code",
+  "query": "human approval repo:langchain-ai/langgraph",
+  "url": "https://api.github.com/search/code?q=human+approval+repo%3Alangchain-ai%2Flanggraph&per_page=8",
+  "at": "2026-12-13T18:15:02.609089+08:00",
+  "total": 3,
+  "incomplete": false,
+  "items": [
+   {
+    "name": "test_tool_node.py",
+    "path": "libs/prebuilt/tests/test_tool_node.py",
+    "sha": "8be5282a4f5bd570ecab09c211eb272972c28b09",
+    "html_url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/prebuilt/tests/test_tool_node.py"
+   },
+   {
+    "name": "test_pregel.py",
+    "path": "libs/langgraph/tests/test_pregel.py",
+    "sha": "64481e286282b0182829c501307631168e633ef8",
+    "html_url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/langgraph/tests/test_pregel.py"
+   },
+   {
+    "name": "test_react_agent.py",
+    "path": "libs/prebuilt/tests/test_react_agent.py",
+    "sha": "c801a96dcd77af5d98d8f440d4775ee9b8ebb20c",
+    "html_url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/prebuilt/tests/test_react_agent.py"
+   }
+  ]
+ },
+ {
+  "kind": "code",
+  "query": "报价 需求分析 工作流 language:Python",
+  "url": "https://api.github.com/search/code?q=%E6%8A%A5%E4%BB%B7+%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90+%E5%B7%A5%E4%BD%9C%E6%B5%81+language%3APython&per_page=8",
+  "at": "2026-12-13T18:15:07.265605+08:00",
+  "total": 14,
+  "incomplete": false,
+  "items": [
+   {
+    "name": "gen_labels_library.py",
+    "path": "scripts/gen_labels_library.py",
+    "sha": "1d4cc40d7a2a338dd78bdce8851b47869603913a",
+    "html_url": "https://github.com/he-yufeng/FindJobs-Agent/blob/8c1b5f7f9d58f517284dd9b4e44880b99c2a7c31/scripts/gen_labels_library.py"
+   },
+   {
+    "name": "03_knowledge_based_salesGPT.py",
+    "path": "chapter06/03_knowledge_based_salesGPT.py",
+    "sha": "43b835d8193c93694f7ef8e91f6d52ff4b2ca5e1",
+    "html_url": "https://github.com/NanoAgentCode/langchain_learning/blob/84568a1e7e8f174bee0b2d12a7cdaa850818e1a6/chapter06/03_knowledge_based_salesGPT.py"
+   },
+   {
+    "name": "harness.py",
+    "path": "app/agent/harness.py",
+    "sha": "2ae6adb0a7d40382e6b829be3a988a5200c67a0d",
+    "html_url": "https://github.com/henryguo017/huawei-cloud-solution-matcher/blob/619b6624a5ec17a65cbec885a4218f58e2fadfc4/app/agent/harness.py"
+   },
+   {
+    "name": "generate_doc.py",
+    "path": "docs/generate_doc.py",
+    "sha": "fe92cb8204ebeeddaa0a9e7801725372c95efc14",
+    "html_url": "https://github.com/shaozheng0503/Shoplive/blob/caca6a4594110967130ca867f4e6185739a131a4/docs/generate_doc.py"
+   },
+   {
+    "name": "tools.py",
+    "path": "app/agent/tools.py",
+    "sha": "a9e160c5cb569d86022cada7e09373f82e542db7",
+    "html_url": "https://github.com/henryguo017/huawei-cloud-solution-matcher/blob/619b6624a5ec17a65cbec885a4218f58e2fadfc4/app/agent/tools.py"
+   },
+   {
+    "name": "04_rag_enhanced_salesGPT.py",
+    "path": "chapter06/04_rag_enhanced_salesGPT.py",
+    "sha": "934c1c97c8a41fa8835f59b01bf6eab02a3a8b5b",
+    "html_url": "https://github.com/NanoAgentCode/langchain_learning/blob/84568a1e7e8f174bee0b2d12a7cdaa850818e1a6/chapter06/04_rag_enhanced_salesGPT.py"
+   },
+   {
+    "name": "generate_thesis_front_ch1.py",
+    "path": "tools/generate_thesis_front_ch1.py",
+    "sha": "55d2a6c63659f231f5e0667306a2ac6f200303c6",
+    "html_url": "https://github.com/qianxiaanran/Imagine-Agent-2.0/blob/50739b97c689feffa35a8c0853ef1efcb3231e51/tools/generate_thesis_front_ch1.py"
+   },
+   {
+    "name": "prompts.py",
+    "path": "src/travel_agent/prompts.py",
+    "sha": "5388b969be2d3fc27ee0f0860c7c1c9d0345cfbb",
+    "html_url": "https://github.com/WuYe3790/Touring-Advice-agent/blob/34bb2d3100da979fb9c9660a16ead435ff3a8b33/src/travel_agent/prompts.py"
+   }
+  ]
+ },
+ {
+  "kind": "code",
+  "query": "UX review proposal workflow language:Python",
+  "url": "https://api.github.com/search/code?q=UX+review+proposal+workflow+language%3APython&per_page=8",
+  "at": "2026-12-13T18:15:10.327732+08:00",
+  "total": 11888,
+  "incomplete": false,
+  "items": [
+   {
+    "name": "models.py",
+    "path": "backend/models.py",
+    "sha": "e90ac323ee68cf492ecd84aaf31aef20a6015973",
+    "html_url": "https://github.com/sup3rus3r/obsidian-ai/blob/121355044d881173f83d86dafd50c22f62ffc069/backend/models.py"
+   },
+   {
+    "name": "models.py",
+    "path": "pdg/models.py",
+    "sha": "6ef079ec955ade22f98e9d78d94a0ebc861ec529",
+    "html_url": "https://github.com/veevia/prototype-production-graph/blob/1b770dc67d061ce45a3b43c2adb291bf4140a491/pdg/models.py"
+   },
+   {
+    "name": "kimicli.py",
+    "path": "kimicli.py",
+    "sha": "304fa7f9b7af06cb0d8c001e754d334e4f674056",
+    "html_url": "https://github.com/Liebmann5/AA/blob/a1daf61789e8486dacd28518e25f2140081652b7/kimicli.py"
+   },
+   {
+    "name": "models.py",
+    "path": "backend/models.py",
+    "sha": "924bf97b8d40efb94af95e5068215d862fe79b3f",
+    "html_url": "https://github.com/Zachrelius/liquid-democracy/blob/72fe9b4664af888031c3505d5f8f0c1c9fd21340/backend/models.py"
+   },
+   {
+    "name": "models.py",
+    "path": "backend/app/models.py",
+    "sha": "73aebf7ef1eed47b1994783d9a0d3feedf2ce941",
+    "html_url": "https://github.com/DebadityaHait/quantheon/blob/2eb87dad628ddcef429fa888b0f6258c0316a2da/backend/app/models.py"
+   },
+   {
+    "name": "round.py",
+    "path": "ocean/core/round.py",
+    "sha": "7a6c634cbe88758da6f1cbda2c95d0cca39d8622",
+    "html_url": "https://github.com/Good-and-Company/ocean/blob/869e9322180addbeac26c9c1fc43f32a03399261/ocean/core/round.py"
+   },
+   {
+    "name": "models_legacy.py",
+    "path": "app/models_legacy.py",
+    "sha": "4b91e0fc65dd4c008f7441d790d8a2f5bde6fb28",
+    "html_url": "https://github.com/zz99mz-212/verso-backend/blob/d95c4102cd3ca928f0a3b152845e7546ce3efea3/app/models_legacy.py"
+   },
+   {
+    "name": "models.py",
+    "path": "backend/models.py",
+    "sha": "653ef7085c5f8889db355d974f574801963e5071",
+    "html_url": "https://github.com/Srujyama/Stryier/blob/2a4518f59010e6ef3f8c66b94fd6cfdf19c202c5/backend/models.py"
+   }
+  ]
+ },
+ {
+  "kind": "code",
+  "query": "human_feedback repo:crewAIInc/crewAI",
+  "url": "https://api.github.com/search/code?q=human_feedback+repo%3AcrewAIInc%2FcrewAI&per_page=8",
+  "at": "2026-12-13T18:15:07.307290+08:00",
+  "total": 2332,
+  "incomplete": false,
+  "items": [
+   {
+    "name": "human_feedback.py",
+    "path": "lib/crewai/src/crewai/flow/human_feedback.py",
+    "sha": "9891531e3f645dbefb4c17677ed711242fd81222",
+    "html_url": "https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/lib/crewai/src/crewai/flow/human_feedback.py"
+   },
+   {
+    "name": "_human_feedback.py",
+    "path": "lib/crewai/src/crewai/flow/dsl/_human_feedback.py",
+    "sha": "8c9dc47a17694d0d667590952a089b15ae23b64c",
+    "html_url": "https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/lib/crewai/src/crewai/flow/dsl/_human_feedback.py"
+   },
+   {
+    "name": "__init__.py",
+    "path": "lib/crewai/src/crewai/flow/__init__.py",
+    "sha": "d1583f9c2ef753c887ea3b0b5385f57f95fe23de",
+    "html_url": "https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/lib/crewai/src/crewai/flow/__init__.py"
+   },
+   {
+    "name": "_utils.py",
+    "path": "lib/crewai/src/crewai/flow/dsl/_utils.py",
+    "sha": "30a51258843b296b33ee07433d7bba041c7fdf40",
+    "html_url": "https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/lib/crewai/src/crewai/flow/dsl/_utils.py"
+   },
+   {
+    "name": "__init__.py",
+    "path": "lib/crewai/src/crewai/flow/dsl/__init__.py",
+    "sha": "b32556705b79c77b98116867ec0ca3e88943c154",
+    "html_url": "https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/lib/crewai/src/crewai/flow/dsl/__init__.py"
+   },
+   {
+    "name": "_outputs.py",
+    "path": "lib/crewai/src/crewai/flow/runtime/_outputs.py",
+    "sha": "2f111f167082d5d79c57bd12b9a28a4f40f34ae2",
+    "html_url": "https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/lib/crewai/src/crewai/flow/runtime/_outputs.py"
+   },
+   {
+    "name": "flow_events.py",
+    "path": "lib/crewai/src/crewai/events/types/flow_events.py",
+    "sha": "1e7216db18b7528a7e7e9af137176fb373b8d8c5",
+    "html_url": "https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/lib/crewai/src/crewai/events/types/flow_events.py"
+   },
+   {
+    "name": "flow_wrappers.py",
+    "path": "lib/crewai/src/crewai/flow/flow_wrappers.py",
+    "sha": "1304c8e99d9339b91942f1a70c25645c39a0b4ce",
+    "html_url": "https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/lib/crewai/src/crewai/flow/flow_wrappers.py"
+   }
+  ]
+ },
+ {
+  "kind": "code",
+  "query": "breakpoint snapshot repo:deepset-ai/haystack",
+  "url": "https://api.github.com/search/code?q=breakpoint+snapshot+repo%3Adeepset-ai%2Fhaystack&per_page=8",
+  "at": "2026-12-13T18:15:08.353793+08:00",
+  "total": 151,
+  "incomplete": false,
+  "items": [
+   {
+    "name": "breakpoints.py",
+    "path": "haystack/dataclasses/breakpoints.py",
+    "sha": "f894c0c0523aade41013d9f5b08fc1173068e0fe",
+    "html_url": "https://github.com/deepset-ai/haystack/blob/ec258fcb9d152cf5cc2fd0e3ce19c053dfd8ec72/haystack/dataclasses/breakpoints.py"
+   },
+   {
+    "name": "pass-agent-breakpoint-and-snapshot-5ac32800899d0bab.yaml",
+    "path": "releasenotes/notes/pass-agent-breakpoint-and-snapshot-5ac32800899d0bab.yaml",
+    "sha": "c486081d56211a56f01d86e2edd1fd8b08fc0692",
+    "html_url": "https://github.com/deepset-ai/haystack/blob/ec258fcb9d152cf5cc2fd0e3ce19c053dfd8ec72/releasenotes/notes/pass-agent-breakpoint-and-snapshot-5ac32800899d0bab.yaml"
+   },
+   {
+    "name": "add-pipeline-snapshot-and-file-path-breakpoint-5b57687210a6516e.yaml",
+    "path": "releasenotes/notes/add-pipeline-snapshot-and-file-path-breakpoint-5b57687210a6516e.yaml",
+    "sha": "df5c8bd8140afaba71bc09c22c84d87731a73cb1",
+    "html_url": "https://github.com/deepset-ai/haystack/blob/ec258fcb9d152cf5cc2fd0e3ce19c053dfd8ec72/releasenotes/notes/add-pipeline-snapshot-and-file-path-breakpoint-5b57687210a6516e.yaml"
+   },
+   {
+    "name": "breakpoint.py",
+    "path": "haystack/core/pipeline/breakpoint.py",
+    "sha": "09925c4fcd2cfbab05e4d28160f14f2ab53535ab",
+    "html_url": "https://github.com/deepset-ai/haystack/blob/ec258fcb9d152cf5cc2fd0e3ce19c053dfd8ec72/haystack/core/pipeline/breakpoint.py"
+   },
+   {
+    "name": "allow-break-point-with-pipeline-snapshot-686cbbecc7ca0ae3.yaml",
+    "path": "releasenotes/notes/allow-break-point-with-pipeline-snapshot-686cbbecc7ca0ae3.yaml",
+    "sha": "e14ce7e876a055ca602a24b0d9ddf1abb4469bb8",
+    "html_url": "https://github.com/deepset-ai/haystack/blob/ec258fcb9d152cf5cc2fd0e3ce19c053dfd8ec72/releasenotes/notes/allow-break-point-with-pipeline-snapshot-686cbbecc7ca0ae3.yaml"
+   },
+   {
+    "name": "pipeline-breakpoints.mdx",
+    "path": "docs-website/docs/concepts/pipelines/pipeline-breakpoints.mdx",
+    "sha": "80fa18a2bccf24dfe27197a05d39f96b88450c01",
+    "html_url": "https://github.com/deepset-ai/haystack/blob/ec258fcb9d152cf5cc2fd0e3ce19c053dfd8ec72/docs-website/docs/concepts/pipelines/pipeline-breakpoints.mdx"
+   },
+   {
+    "name": "pipeline-breakpoints.mdx",
+    "path": "docs-website/versioned_docs/version-3.4/concepts/pipelines/pipeline-breakpoints.mdx",
+    "sha": "80fa18a2bccf24dfe27197a05d39f96b88450c01",
+    "html_url": "https://github.com/deepset-ai/haystack/blob/ec258fcb9d152cf5cc2fd0e3ce19c053dfd8ec72/docs-website/versioned_docs/version-3.4/concepts/pipelines/pipeline-breakpoints.mdx"
+   },
+   {
+    "name": "pipeline-breakpoints.mdx",
+    "path": "docs-website/versioned_docs/version-3.3/concepts/pipelines/pipeline-breakpoints.mdx",
+    "sha": "80fa18a2bccf24dfe27197a05d39f96b88450c01",
+    "html_url": "https://github.com/deepset-ai/haystack/blob/ec258fcb9d152cf5cc2fd0e3ce19c053dfd8ec72/docs-website/versioned_docs/version-3.3/concepts/pipelines/pipeline-breakpoints.mdx"
+   }
+  ]
+ }
+]
